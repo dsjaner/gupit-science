@@ -2,6 +2,11 @@
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
 const mb=$("#mb");
 mb.onclick=()=>{const o=$("#ln").classList.toggle("on");mb.setAttribute("aria-expanded",o)};
+const sub=$(".sub"),sb=$("#sb"),open=o=>{sub.classList.toggle("on",o);sb.setAttribute("aria-expanded",o)};
+sb.onclick=()=>open(!sub.classList.contains("on"));
+document.addEventListener("click",e=>sub.contains(e.target)||open(false));
+sub.addEventListener("focusout",e=>sub.contains(e.relatedTarget)||open(false));
+document.addEventListener("keydown",e=>{if(e.key=="Escape"&&sub.classList.contains("on")){open(false);sb.focus()}});
 all("[data-b]").forEach(b=>b.onclick=()=>{$("#st").innerHTML=SCALE.scaleT(+b.dataset.b);all("[data-b]").forEach(x=>x.setAttribute("aria-pressed",x==b))});
 if($("#q")){let topic="all";
 const run=()=>{const q=$("#q").value.toLowerCase().trim();let n=0;all("#ls li").forEach(l=>{const ok=(topic=="all"||l.dataset.topic==topic)&&l.dataset.text.includes(q);l.hidden=!ok;n+=ok});$("#none").hidden=n>0};

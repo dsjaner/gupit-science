@@ -28,6 +28,12 @@ nav .cta{background:var(--yel);color:var(--black);padding:0 16px}
 @media(max-width:760px){#mb{display:inline-flex;align-items:center;background:none;border:2px solid var(--paper);color:var(--paper);min-height:44px;padding:0 14px;font-weight:700}
 nav .in{flex-wrap:wrap}nav .links{display:none;width:100%;padding-bottom:12px}nav .links.on{display:grid}nav .links a{font-size:18px}nav .cta{justify-self:start}}
 @media(min-width:761px){.links{display:flex;gap:22px}}
+/* the tools under Teachers: on hover or with the arrow button, and always listed in the phone menu */
+.sub.in-sub>a{box-shadow:inset 0 -3px var(--yel)}
+@media(min-width:761px){.sub{position:relative;display:flex;align-items:center}#sb{width:28px;min-height:44px;margin-right:-10px;padding:0;background:none;border:0;color:inherit;cursor:pointer}#sb:before{content:"";display:block;width:8px;height:8px;margin:-4px auto 0;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.menu{display:none;position:absolute;top:100%;left:-16px;min-width:220px;padding:8px 0;background:var(--paper);color:var(--black);box-shadow:0 10px 24px rgba(0,0,0,.35)}.menu a{display:flex;padding:0 16px}.menu a:hover{background:var(--yel)}.menu a[aria-current]{box-shadow:inset 4px 0 var(--red)}.sub.on .menu{display:block}}
+@media(min-width:761px) and (hover:hover){.sub:hover .menu{display:block}}
+@media(max-width:760px){#sb{display:none}.sub,.menu{display:grid}.menu{padding-left:18px;margin-left:4px;border-left:2px solid rgba(251,248,240,.35)}nav .links .menu a{font-size:17px}}
 /* hero */
 .hero{padding:0;min-height:clamp(600px,58vw,760px);overflow:clip;text-align:center}
 .hero>img,.hero>svg.sc{position:absolute}
