@@ -2,7 +2,7 @@
 import fs from "node:fs"; import path from "node:path";
 const D=path.dirname(new URL(import.meta.url).pathname), OUT=path.join(D,"../docs");
 const rd=f=>fs.readFileSync(path.join(D,f),"utf8");
-const {SITE,EMAIL,PACK}=JSON.parse(rd("config.json"));   // public address of the site, contact email or "", classroom pack link or ""
+const {SITE,EMAIL,PACK,FACEBOOK}=JSON.parse(rd("config.json"));   // public address of the site, contact email or "", classroom pack link or ""
 const {TOPICS,EPISODES}=new Function(rd("episodes.js")+";return {TOPICS,EPISODES}")();
 const SCALE=new Function(rd("scale.js")+";return SCALE")();
 const esc=s=>s.replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
@@ -47,7 +47,7 @@ ${dir===null?'<meta name="robots" content="noindex">':`<link rel="canonical" hre
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">${rd("tears.svg")}</svg>
 <nav class="dark" aria-label="Main"><div class="in"><a class="logo" href="${R||"./"}" aria-label="Gupit Science, home">${img("t-gupit.webp",'alt="" width="951" height="258"')}${img("t-science.webp",'alt="" width="1100" height="198"')}</a><button id="mb" aria-expanded="false" aria-controls="ln">Menu</button><div class="links" id="ln">${[["episodes","Episodes"],["about","About"],["work-with-us","Work with us"]].map(([k,v])=>`<a href="${R}${k}/"${cur==k?' aria-current="page"':""}>${v}</a>`).join("")}</div></div></nav>
 <main>${body}</main>
-<footer class="dark band foot"><div class="in"><div><b>Gupit Science</b><p>Big science, cut down to size.</p><p>By Kwento Video Studio</p></div><div><a href="${R}episodes/">Episodes</a><a href="${R}about/">About</a></div><div><a href="${R}work-with-us/">Work with us</a><a href="${R}privacy/">Privacy</a></div></div></footer>
+<footer class="dark band foot"><div class="in"><div><b>Gupit Science</b><p>Big science, cut down to size.</p><p>By Kwento Video Studio</p></div><div><a href="${R}episodes/">Episodes</a><a href="${R}about/">About</a>${FACEBOOK?`<a href="${FACEBOOK}">Facebook</a>`:""}</div><div><a href="${R}work-with-us/">Work with us</a><a href="${R}privacy/">Privacy</a></div></div></footer>
 <script src="${R}scale.js?${ver}"></script><script src="${R}site.js?${ver}"></script></body></html>`;
 const put=(f,s)=>{f=path.join(OUT,f);fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,s)};
 for(const f of fs.readdirSync(OUT))if(!["img","fonts"].includes(f))fs.rmSync(path.join(OUT,f),{recursive:true});
