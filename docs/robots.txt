@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dsjaner.github.io/gupit-science/sitemap.xml
