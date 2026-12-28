@@ -93,3 +93,12 @@ input[type=search],input[type=email]{min-height:50px;padding:0 14px;font-size:16
 body,.band,.scale,.top .strip,.top .lead{background:#fff!important;color:#000!important}.band{padding:0!important}.top h1{transform:none;font-size:30px}.scale{padding:0}.calc td,.calc th{padding:5px 4px;font-size:13px}.calc small{font-size:11px}tr{break-inside:avoid}}
 /* follow-up questions in a story */
 .ask{margin-top:34px}.ask h2{font-size:28px;margin:0 0 10px}.ask table{width:100%;border-collapse:collapse;margin:4px 0 18px}.ask th,.ask td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-top:1px solid color-mix(in srgb,currentColor 35%,transparent)}.ask th{white-space:nowrap;width:8em}
+/* teacher page */
+.try{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,220px);gap:24px clamp(24px,5vw,64px);align-items:center}.try h2,.know h2{margin:0 0 10px}.try p{font-size:18px;max-width:56ch}
+.know{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;margin:40px 0 10px}.know p{margin:0;max-width:56ch}
+.page h2.topic{font-size:clamp(30px,4vw,44px);margin:48px 0 18px}
+.lessons{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.lessons li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;padding:22px 0;border-top:3px solid var(--line);align-items:start}.lessons img{width:100%;aspect-ratio:9/14;object-fit:cover;object-position:50% 25%}.lessons h3 a{text-decoration:none}.lessons h3 a:hover{text-decoration:underline}.lessons p{margin:0 0 6px}.lessons .good{font:400 16px/1.4 var(--type);color:var(--soft);margin:4px 0 10px}.lessons .go{display:flex;flex-wrap:wrap;gap:0 22px}.lessons .go a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+.fb{background:var(--paper);color:var(--black);padding:clamp(20px,3vw,36px);max-width:720px}.fb h2{margin:0 0 10px}
+@media(max-width:900px){.lessons{grid-template-columns:minmax(0,1fr)}}@media(max-width:640px){.try,.know{grid-template-columns:minmax(0,1fr)}.try img{width:130px;margin:auto;order:-1}.lessons li{grid-template-columns:76px minmax(0,1fr);gap:14px}}
+@media print{.lessons li{break-inside:avoid;padding:10px 0}.lessons img,.lessons .go,.try img,.try .btn{display:none!important}.lessons li{grid-template-columns:minmax(0,1fr)}.x-sky{background:#fff!important}}
+.top.x-yellow h1 .strip:nth-of-type(odd){background:var(--paper)}.fb .email{font-size:clamp(16px,3vw,28px)}@media print{.fb{display:none}}
