@@ -28,8 +28,14 @@ const EPISODES = [
     "Dinosaurs do not appear until December 19. By the morning of December 23 they are gone, apart from the birds.",
     "Our own species arrives at about 11:49 at night on December 24. The pyramids, every country, your grandmother and your phone all fit into the last ten seconds."
   ],
-  src: [["USGS: when did dinosaurs live?", "https://pubs.usgs.gov/gip/dinosaurs/when.html"], ["Natural History Museum: oldest known Homo sapiens fossils", "https://www.nhm.ac.uk/discover/news/2017/june/oldest-known-homo-sapiens-fossils-discovered-in-morocco.html"], ["LiveScience: the oldest signs of life", "https://livescience.com/oldest-stromatolites-australia"], ["US National Park Service: when dinosaurs lived", "https://www.nps.gov/subjects/fossils/major-groups-of-dinosaurs.htm"], ["Wikipedia: age of Earth", "https://en.wikipedia.org/wiki/Age_of_Earth"]],
-  calc: "The calendar dates are our own arithmetic, over 115 days." },
+  updated: "2026-12-28",
+  ask: [
+    ["What if Earth's history were 24 hours long?", [
+      "<b>Humans would arrive less than six seconds before midnight.</b> If Earth forms at midnight and now is the next midnight, each hour is about 188 million years and each second is about 52,000 years.",
+      [["12:00 am", "Earth forms"], ["5:42 am", "The oldest widely accepted signs of life, all microbes"], ["9:20 pm", "Plants begin to live on land"], ["10:46 pm", "The oldest known dinosaurs"], ["11:39 pm", "The dinosaurs die out, apart from the birds"], ["11:59:54 pm", "Our own species appears"]],
+      "The pyramids of Egypt, about 4,500 years old, would go up in the last tenth of a second."]]],
+  src: [["USGS: when did dinosaurs live?", "https://pubs.usgs.gov/gip/dinosaurs/when.html"], ["Natural History Museum: oldest known Homo sapiens fossils", "https://www.nhm.ac.uk/discover/news/2017/june/oldest-known-homo-sapiens-fossils-discovered-in-morocco.html"], ["LiveScience: the oldest signs of life", "https://livescience.com/oldest-stromatolites-australia"], ["US National Park Service: when dinosaurs lived", "https://www.nps.gov/subjects/fossils/major-groups-of-dinosaurs.htm"], ["Wikipedia: age of Earth", "https://en.wikipedia.org/wiki/Age_of_Earth"], ["Natural History Museum: when plants moved onto land", "https://nhm.ac.uk/discover/news/2018/february/plant-life-on-earth-is-much-older-than-we-thought.html"]],
+  calc: "The calendar dates and clock times are our own arithmetic, over 115 days and over 24 hours. For the clock we used 4.5 billion years for Earth, 3.43 billion for life, 500 million for land plants, 230 million for the first dinosaurs, 66 million for the last, and 300,000 for our species." },
 
 { id: "if-the-sun-vanished", cut: "c-sun.webp", n: 3, topic: "space", pic: "still-3.webp",
   title: "If the Sun vanished, how long until we knew?",
@@ -102,8 +108,15 @@ const EPISODES = [
     "In March 2021, the Filipino oceanographer Deo Onda and the American explorer Victor Vescovo went all the way down in a submarine built for two. The trip took about four hours.",
     "Then something floated by. A jellyfish? No, it was plastic. They also saw food packaging, old clothes and a teddy bear. It took people thousands of years to get there, and our trash got there first."
   ],
-  src: [["Philippine Daily Inquirer: the dive and the trash", "https://newsinfo.inquirer.net/1414777/emden-deep-yields-dirty-secret-trash"], ["GMA News: plastic mistaken for a jellyfish", "https://www.gmanetwork.com/news/scitech/science/782521/pinoy-scientist-mistakes-plastic-trash-in-emden-deep-for-jellyfish/story"]],
-  calc: "The car on a thumbnail is our own arithmetic, from about one ton on each square centimeter." },
+  updated: "2026-12-28",
+  ask: [
+    ["Is the Philippine Trench deeper than the Mariana Trench?", [
+      "<b>No. The Mariana Trench is deeper by about 890 meters.</b> Its lowest point, the Challenger Deep, is 10,935 meters down. The Philippine Trench reaches 10,045 meters at the Emden Deep, where Onda and Vescovo landed.",
+      "Some references still list the Philippine Trench at 10,540 meters. Even with that number, the Mariana Trench is deeper."]],
+    ["So where does it rank?", [
+      "<b>News reports of the dive called the Emden Deep the third deepest spot on Earth.</b> The Challenger Deep is first. The Horizon Deep in the Tonga Trench is second, at about 10,820 meters."]]],
+  src: [["Philippine Daily Inquirer: the dive and the trash", "https://newsinfo.inquirer.net/1414777/emden-deep-yields-dirty-secret-trash"], ["GMA News: plastic mistaken for a jellyfish", "https://www.gmanetwork.com/news/scitech/science/782521/pinoy-scientist-mistakes-plastic-trash-in-emden-deep-for-jellyfish/story"], ["NOAA: the depth of the Challenger Deep, 2021", "https://repository.library.noaa.gov/view/noaa/33477"], ["Five Deeps Expedition: the Horizon Deep", "https://fivedeeps.com/?p=3560"], ["GMA News: the third deepest spot on Earth", "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/780121/scientist-to-make-history-as-1st-filipino-to-reach-3rd-deepest-spot-on-earth/story/"], ["Wikipedia: Philippine Trench, for the 10,540 meter figure", "https://en.wikipedia.org/wiki/Philippine_Trench"]],
+  calc: "The car on a thumbnail is our own arithmetic, from about one ton on each square centimeter. So is the 890 meters: 10,935 minus 10,045." },
 
 { id: "volcano-that-cooled-the-planet", cut: "c-earth.webp", n: 9, topic: "earth", pic: "still-9.webp",
   title: "The volcano that cooled the whole planet",
@@ -127,7 +140,14 @@ const EPISODES = [
     "A crater this big is not blown out from the top. The volcano empties from below, and then the roof falls in. Geologists call the result a caldera.",
     "It was found by Jenny Anne Barretto and her colleagues while they were studying the sea floor. She named it Apolaki, which means giant lord. The team says it still needs rock samples to be sure, which is why this page says may."
   ],
-  src: [["GNS Science: the discovery", "https://www.gns.cri.nz/news/scientists-discover-what-might-be-the-worlds-largest-known-caldera/"], ["USGS: calderas, craters and the size of Yellowstone's", "https://www.usgs.gov/observatories/yvo/news/caldera-or-craterwhats-difference"]],
+  updated: "2026-12-28",
+  ask: [
+    ["When did Apolaki last erupt?", [
+      "<b>Millions of years ago, and nobody has an exact date for the crater itself.</b> The team that found it says volcanoes in this area were busiest about 48 to 41 million years ago, and the last activity was about 26 million years ago.",
+      "They think the giant crater had already formed by about 41 million years ago. That is after the big dinosaurs died out, and long before there were people."]],
+    ["Is it dangerous?", [
+      "<b>No eruption is expected.</b> In 2019 Renato Solidum, then head of the Philippine volcano agency PHIVOLCS, said the volcano has been quiet for so long that people nearby should not worry."]]],
+  src: [["GNS Science: the discovery", "https://www.gns.cri.nz/news/scientists-discover-what-might-be-the-worlds-largest-known-caldera/"], ["USGS: calderas, craters and the size of Yellowstone's", "https://www.usgs.gov/observatories/yvo/news/caldera-or-craterwhats-difference"], ["Barretto, Wood and Milsom, Marine Geology: the ages of Benham Rise and Apolaki", "https://www.sciencedirect.com/science/article/abs/pii/S0025322719300684"], ["GMA News: PHIVOLCS on Apolaki", "https://www.gmanetwork.com/news/scitech/science/712652/expect-no-eruption-at-world-s-largest-caldera-phivolcs/story"]],
   calc: "The comparison is our own arithmetic: 150 km against 70 km, the longer side of Yellowstone's caldera." },
 
 { id: "everyone-in-one-lime", cut: "c-lime2.webp", n: 11, topic: "atoms", pic: "still-11.webp",
@@ -153,7 +173,16 @@ const EPISODES = [
     "She won the Nobel Prize in Physics in 1903 and in Chemistry in 1911, the first person ever to win two. She died in 1934 of a blood disease that is often caused by radiation.",
     "Radium lasts. After 1,600 years, half of it will still be there. But a little radioactivity is ordinary. Bananas have it, and so do you, in amounts too small to worry about."
   ],
-  src: [["National Library of France: are the notebooks radioactive? (in French)", "https://www.bnf.fr/fr/les-cahiers-de-marie-curie-conserves-la-bnf-sont-ils-radioactifs"], ["Nobel Prize: Marie Curie", "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts"], ["Nobel Prize: questions about Marie Curie", "https://nobelprize.org/prizes/physics/1903/marie-curie/questions-and-answers"], ["Science Museum, London: Marie Curie and radium", "https://blog.sciencemuseum.org.uk/marie-curie-radium"], ["US EPA: radium", "https://epa.gov/radiation/radionuclide-basics-radium"], ["US EPA: natural radioactivity in food", "https://epa.gov/radtown/natural-radioactivity-food"], ["Health Physics Society: are our bodies radioactive?", "https://hps.org/ate_faq/faqradbods/"]] },
+  updated: "2026-12-28",
+  ask: [
+    ["Can you see Marie Curie's notebooks?", [
+      "<b>Yes, the easiest way is online.</b> The National Library of France has put <a href=\"https://gallica.bnf.fr/ark:/12148/btv1b8451521n/f1.item\">her third discovery notebook</a>, from 1898 to 1900, on its free website. The paper ones are only opened for very specific requests.",
+      "Seeing them behind glass is safe. A radiation expert measured two notebooks in a display case and found that ten minutes in front of them gives you about 5,000 times less radiation than you get from nature in a day."]],
+    ["How long will they stay radioactive?", [
+      "<b>For thousands of years.</b> You may read that it will be over in 1,500 years, but radium does not switch off. Half of it is left after 1,600 years, half of that after 3,200, and about a thousandth after 16,000."]],
+    ["Are they kept in lead boxes?", [
+      "<b>Many articles say so, but the library's own pages do not mention it.</b> They describe the most contaminated pages being sealed, and some covers being coated in plastic."]]],
+  src: [["National Library of France: are the notebooks radioactive? (in French)", "https://www.bnf.fr/fr/les-cahiers-de-marie-curie-conserves-la-bnf-sont-ils-radioactifs"], ["Nobel Prize: Marie Curie", "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts"], ["Nobel Prize: questions about Marie Curie", "https://nobelprize.org/prizes/physics/1903/marie-curie/questions-and-answers"], ["Science Museum, London: Marie Curie and radium", "https://blog.sciencemuseum.org.uk/marie-curie-radium"], ["US EPA: radium", "https://epa.gov/radiation/radionuclide-basics-radium"], ["US EPA: natural radioactivity in food", "https://epa.gov/radtown/natural-radioactivity-food"], ["Health Physics Society: are our bodies radioactive?", "https://hps.org/ate_faq/faqradbods/"], ["National Library of France: how the notebooks are protected (in French)", "https://www.bnf.fr/fr/un-heritage-qui-rayonne-les-carnets-de-marie-curie"]] },
 
 { id: "einstein-and-your-map", cut: "c-rider.webp", n: 13, topic: "atoms", pic: "still-13.webp",
   title: "Without Einstein, your dinner would get lost",

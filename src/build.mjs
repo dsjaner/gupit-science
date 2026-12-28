@@ -14,9 +14,10 @@ const tear=(n,c)=>`<svg class="tear" style="color:${c}" aria-hidden="true"><use 
 const img=(f,x="")=>`<img src="${R}img/${f}" ${x}>`;
 const strip=t=>`<span class="strip">${t}</span>`;
 const label=e=>(e.video?(e.special||"Episode "+e.n)+", ":"")+TOPICS[e.topic];
-const text=e=>esc((e.title+" "+e.dek+" "+e.body.join(" ")).toLowerCase());
+const text=e=>esc((e.title+" "+e.dek+" "+e.body.join(" ")+" "+(e.ask||[]).map(a=>a[0]).join(" ")).toLowerCase());
 const card=(e,f=false)=>`<li${f===true?` data-topic="${e.topic}" data-text="${text(e)}"`:""}><a class="card" href="${R}${e.id}/">${img(e.pic.replace(".webp","-s.webp"),'alt="" loading="lazy" width="360" height="640"')}<h3>${e.title}</h3><small>${label(e)}</small></a></li>`;
 const facts=e=>`<ul class="facts">${e.facts.map(f=>`<li><b>${f[0]}</b><span>${f[1]}</span></li>`).join("")}</ul>`;
+const ask=e=>(e.ask||[]).map(([q,a])=>`<section class="ask"><h2>${q}</h2>${a.map(x=>Array.isArray(x)?`<table><tbody>${x.map(r=>`<tr><th scope="row">${r[0]}</th><td>${r[1]}</td></tr>`).join("")}</tbody></table>`:`<p>${x}</p>`).join("")}</section>`).join("");
 const player=e=>`<div class="phone">${e.video?`<video controls playsinline preload="none" poster="${R}img/${e.pic}" src="${R}img/${e.video}" aria-label="${esc(e.title)}"></video>`:img(e.pic,`alt="${esc(SEO[e.id][2])}" width="540" height="960"`)}</div>`;
 const scale=()=>`<section class="scale" aria-label="Solar system scale tool"><h3 style="font-size:26px">Pick a ball to be the Sun</h3><div class="tools">${SCALE.BALLS.map((b,i)=>`<button data-b="${i}" aria-pressed="${i==2}">${b[0]}</button>`).join("")}</div><div id="st" aria-live="polite">${SCALE.scaleT(2)}</div><p style="margin:16px 0 0"><a href="${R}${CALC}/" style="font-weight:700">Use your own size, or fit it to your space</a></p></section>`;
 const head=(cls,h,lead,im,t=1,back="")=>`<header class="band top ${cls} page"><div class="in hd"><div>${back}<h1>${strip(h)}</h1><p class="lead">${lead}</p></div>${im?img(im,'alt=""'):""}</div>${tear(t,"var(--bg)")}</header>`;
@@ -33,7 +34,7 @@ const eps=()=>{const used=Object.entries(TOPICS).filter(([k])=>EPISODES.some(e=>
 
 const COL={space:"dark x-night",earth:"x-sky",atoms:"x-orange",life:"x-teal",air:"x-sky",people:"x-yellow"};
 const art=e=>{const more=EPISODES.filter(x=>x!=e).sort((a,b)=>(b.topic==e.topic)-(a.topic==e.topic)).slice(0,4);
-return `<article>${head(COL[e.topic],e.title,e.dek,e.cut,2,`<a class="back" href="../episodes/">All episodes</a>`)}<div class="band" style="padding-top:24px"><div class="in art"><div class="txt">${facts(e)}${e.body.map(p=>`<p>${p}</p>`).join("")}${e.tool?scale():""}${e.tool&&PACK?`<h2 style="font-size:28px;margin-top:34px">Do this with a class</h2><p>Our printable pack for ages 11 to 14 has two lessons, planet cards at model size, student sheets and a Sun poster. <a href="${PACK}">See the pack on Gumroad</a>, from $5.</p>`:""}<section class="src"><h2 style="font-size:22px">Where this comes from</h2><ul>${e.src.map(s=>`<li><a href="${s[1]}">${s[0]}</a></li>`).join("")}</ul>${e.calc?`<p>${e.calc}</p>`:""}</section></div><aside>${player(e)}</aside></div></div></article><section class="band" style="padding-top:0"><div class="in"><h2 style="font-size:30px;margin-bottom:22px">Cut another one</h2><ul class="grid">${more.map(x=>card(x)).join("")}</ul></div></section>`};
+return `<article>${head(COL[e.topic],e.title,e.dek,e.cut,2,`<a class="back" href="../episodes/">All episodes</a>`)}<div class="band" style="padding-top:24px"><div class="in art"><div class="txt">${facts(e)}${e.body.map(p=>`<p>${p}</p>`).join("")}${ask(e)}${e.tool?scale():""}${e.tool&&PACK?`<h2 style="font-size:28px;margin-top:34px">Do this with a class</h2><p>Our printable pack for ages 11 to 14 has two lessons, planet cards at model size, student sheets and a Sun poster. <a href="${PACK}">See the pack on Gumroad</a>, from $5.</p>`:""}<section class="src"><h2 style="font-size:22px">Where this comes from</h2><ul>${e.src.map(s=>`<li><a href="${s[1]}">${s[0]}</a></li>`).join("")}</ul>${e.calc?`<p>${e.calc}</p>`:""}</section></div><aside>${player(e)}</aside></div></div></article><section class="band" style="padding-top:0"><div class="in"><h2 style="font-size:30px;margin-bottom:22px">Cut another one</h2><ul class="grid">${more.map(x=>card(x)).join("")}</ul></div></section>`};
 
 const CALC="solar-system-scale-calculator";
 const pick=(a,k,on,u)=>`<div class="tools" data-for="${k}"${k=="sun"?"":" hidden"}>${a.map(b=>`<button data-p="${+(b[1]*u).toPrecision(6)}" aria-pressed="${b[0]==on}">${b[0]}</button>`).join("")}</div>`;
@@ -81,7 +82,7 @@ const org={"@type":"Organization",name:"Gupit Science",url:SITE,logo:SITE+"img/i
 const json=o=>`<script type="application/ld+json">${JSON.stringify(o)}</script>`;
 for(const e of EPISODES){const [t,d]=SEO[e.id],u=SITE+e.id+"/",share=`share-${e.id}.jpg`;
 pg(e.id,t,d,art(e),"episodes","article",json({"@context":"https://schema.org","@graph":[
-{"@type":"Article",headline:e.title,description:d,url:u,image:SITE+"img/"+share,datePublished:PUBLISHED,author:org,publisher:org,citation:e.src.map(s=>s[1])},
+{"@type":"Article",headline:e.title,description:d,url:u,image:SITE+"img/"+share,datePublished:PUBLISHED,dateModified:e.updated||PUBLISHED,author:org,publisher:org,citation:e.src.map(s=>s[1])},
 {"@type":"BreadcrumbList",itemListElement:[["Episodes",SITE+"episodes/"],[e.title,u]].map(([name,item],i)=>({"@type":"ListItem",position:i+1,name,item}))},
 ...(e.video?[{"@type":"VideoObject",name:e.title,description:d,thumbnailUrl:SITE+"img/"+share,contentUrl:SITE+"img/"+e.video,uploadDate:POSTED[e.id]+"T12:00:00+08:00",duration:"PT1M5S"}]:[])]}),share)}
 R=new URL(SITE).pathname;
