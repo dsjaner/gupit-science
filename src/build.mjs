@@ -64,5 +64,6 @@ R=new URL(SITE).pathname;
 put("404.html",doc(null,"Page not found | Gupit Science","This page was cut out.",head("dark x-night","This page was cut out","Try the episodes instead.","c-astro.webp")+wrap(`<a class="btn" href="${R}episodes/">See the episodes</a>`),""));
 put("sitemap.xml",`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(u=>`<url><loc>${SITE}${u}</loc></url>`).join("")}</urlset>`);
 put("robots.txt",`User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`);put(".nojekyll","");
+const host=new URL(SITE).hostname; if(!host.endsWith("github.io"))put("CNAME",host+"\n");
 for(const f of ["style.css","site.js","scale.js"])put(f,rd(f));
 console.log(urls.length,"pages");
