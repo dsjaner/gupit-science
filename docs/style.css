@@ -81,3 +81,4 @@ input[type=search],input[type=email]{min-height:50px;padding:0 14px;font-size:16
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 .tool2 .scale{margin:0;background:var(--paper)}.email{font:400 clamp(20px,3vw,28px)/1.4 var(--type);overflow-wrap:anywhere}[hidden]{display:none!important}
+.phone video,.phone img{aspect-ratio:9/16;width:100%;height:auto}
