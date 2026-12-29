@@ -35,6 +35,9 @@ Same graph paper, plus depth. The numbers in the table are an example, not our d
 
 But we can’t map those numbers yet, because the sea was moving up and down while we were measuring. The same spot can give you one depth in the morning and another in the afternoon, even if the seafloor did not move at all. So we apply a tidal correction. We note what time each measurement was collected, check how high the tide was at that time, and take that part out.
 
+![Low tide on the shore of Pag-asa Island. One person walks beside a shallow channel, next to a part of the reef flat that is out of the water](blog-low-tide-pag-asa.webp)
+Low tide at Pag-asa Island. Part of the reef flat is out of the water.
+
 **The science: tides.** The sea surface rises and falls during the day, so the same spot looks deeper at high tide. At Pag-asa the tidal range measured in 2017 was 0.86 meters. Say the seafloor is flat and really 10 meters deep. At high tide the sonar reads 10.43 meters, and at low tide it reads 9.57. Skip the correction and your map shows a step that isn’t there. Take the tide out, and it is flat again. [Learn why tides happen](https://gupitscience.com/astronomy/moon-phases-eclipses-and-tides/)
 
 ![A boat at high tide and at low tide over the same flat seafloor. Without tidal correction the map shows a false step. With tidal correction the seafloor is flat at 10 meters](blog-tidal-correction.webp)
