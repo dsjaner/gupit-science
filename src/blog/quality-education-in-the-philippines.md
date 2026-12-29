@@ -2,7 +2,7 @@ title: Quality education in the Philippines: what the numbers say
 seo: Quality Education in the Philippines: Key Statistics
 date: 2026-12-29
 summary: How Filipino students are doing, why science education matters, and what school is like in the province versus Metro Manila.
-pic: c-earth.webp
+pic: b-earth.webp
 by: Researched and drafted with help from AI, then checked by Denise, founder of Gupit Science.
 
 About two in three Filipino 15-year-olds are below the basic level in science. In math, it's closer to four in five. That's the short version. The longer version has some good news in it too, so stay with me.

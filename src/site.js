@@ -33,3 +33,13 @@ all("[data-u]").forEach(b=>b.onclick=()=>{us=b.dataset.u=="us";draw()});
 all("[data-p]").forEach(b=>b.onclick=()=>{m=+b.dataset.p;draw()});
 $("#cp").onclick=()=>print();
 }
+if(document.querySelector("#fq")){
+// Search box on the students page. Runs in the visitor's browser and sends nothing anywhere.
+const $=s=>document.querySelector(s),I=JSON.parse($("#fi").textContent),low=s=>s.toLowerCase();
+const skip=new Set("the and are was were what why how who when where which does did can could would should for from with that this its our you your about into have has had not but there they them than then is it in on of to do we if an be as at or by me my so tell explain".split(" "));
+const has=(t,w)=>(" "+low(t).replace(/[^\p{L}\p{N}]+/gu," ")).includes(" "+w);
+const run=()=>{const q=$("#fq").value.trim(),ws=[...new Set(low(q).split(/[^\p{L}\p{N}]+/u).filter(w=>w.length>1&&!skip.has(w)).map(w=>w.length>4?w.replace(/(ies|es|s|y)$/,""):w))];
+const r=ws.length?I.map(x=>{let n=0,p=0;for(const w of ws){const v=has(x[1],w)?6:has(x[3],w)?3:has(x[4],w)?1:0;n+=v>0;p+=v}return {x,n,p}}).filter(o=>o.n>=Math.ceil(ws.length/2)&&o.n>0).sort((a,b)=>b.n-a.n||b.p-a.p).slice(0,6):[];
+$("#fr").replaceChildren(...r.map(({x})=>{const li=document.createElement("li"),h=document.createElement("h3"),a=document.createElement("a"),s=document.createElement("small"),p=document.createElement("p");a.href="../"+x[0]+"/";a.textContent=x[1];h.append(a);s.textContent=x[2];p.textContent=x[3];li.append(h,s,p);return li}));
+$("#fs").textContent=!q?"Search every story, article and experiment on this site.":r.length&&r[0].n<ws.length?"Nothing on exactly that yet, but these come close."+($("#ask")?" You can also ask us below.":""):r.length?(r.length==1?"1 page":r.length+" pages")+" to read":ws.length?"We don't have that one yet."+($("#ask")?" Ask us below, and it might become our next story.":""):"Type a topic, like gravity or atoms."};
+$("#fq").oninput=run}
