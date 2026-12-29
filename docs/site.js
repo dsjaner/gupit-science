@@ -2,11 +2,12 @@
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
 const mb=$("#mb");
 mb.onclick=()=>{const o=$("#ln").classList.toggle("on");mb.setAttribute("aria-expanded",o)};
-const sub=$(".sub"),sb=$("#sb"),open=o=>{sub.classList.toggle("on",o);sb.setAttribute("aria-expanded",o)};
+all(".sub").forEach(sub=>{const sb=sub.querySelector(".sb"),open=o=>{sub.classList.toggle("on",o);sb.setAttribute("aria-expanded",o)};
 sb.onclick=()=>open(!sub.classList.contains("on"));
 document.addEventListener("click",e=>sub.contains(e.target)||open(false));
 sub.addEventListener("focusout",e=>sub.contains(e.relatedTarget)||open(false));
-document.addEventListener("keydown",e=>{if(e.key=="Escape"&&sub.classList.contains("on")){open(false);sb.focus()}});
+document.addEventListener("keydown",e=>{if(e.key=="Escape"&&sub.classList.contains("on")){open(false);sb.focus()}})});
+all("[data-print]").forEach(b=>b.onclick=()=>print());
 all("[data-b]").forEach(b=>b.onclick=()=>{$("#st").innerHTML=SCALE.scaleT(+b.dataset.b);all("[data-b]").forEach(x=>x.setAttribute("aria-pressed",x==b))});
 if($("#q")){let topic="all";
 const run=()=>{const q=$("#q").value.toLowerCase().trim();let n=0;all("#ls li").forEach(l=>{const ok=(topic=="all"||l.dataset.topic==topic)&&l.dataset.text.includes(q);l.hidden=!ok;n+=ok});$("#none").hidden=n>0};
@@ -41,5 +42,5 @@ const has=(t,w)=>(" "+low(t).replace(/[^\p{L}\p{N}]+/gu," ")).includes(" "+w);
 const run=()=>{const q=$("#fq").value.trim(),ws=[...new Set(low(q).split(/[^\p{L}\p{N}]+/u).filter(w=>w.length>1&&!skip.has(w)).map(w=>w.length>4?w.replace(/(ies|es|s|y)$/,""):w))];
 const r=ws.length?I.map(x=>{let n=0,p=0;for(const w of ws){const v=has(x[1],w)?6:has(x[3],w)?3:has(x[4],w)?1:0;n+=v>0;p+=v}return {x,n,p}}).filter(o=>o.n>=Math.ceil(ws.length/2)&&o.n>0).sort((a,b)=>b.n-a.n||b.p-a.p).slice(0,6):[];
 $("#fr").replaceChildren(...r.map(({x})=>{const li=document.createElement("li"),h=document.createElement("h3"),a=document.createElement("a"),s=document.createElement("small"),p=document.createElement("p");a.href="../"+x[0]+"/";a.textContent=x[1];h.append(a);s.textContent=x[2];p.textContent=x[3];li.append(h,s,p);return li}));
-$("#fs").textContent=!q?"Search every story, article and experiment on this site.":r.length&&r[0].n<ws.length?"Nothing on exactly that yet, but these come close."+($("#ask")?" You can also ask us below.":""):r.length?(r.length==1?"1 page":r.length+" pages")+" to read":ws.length?"We don't have that one yet."+($("#ask")?" Ask us below, and it might become our next story.":""):"Type a topic, like gravity or atoms."};
+$("#fs").textContent=!q?"Search every lesson, experiment and article on this site.":r.length&&r[0].n<ws.length?"Nothing on exactly that yet, but these come close."+($("#ask")?" You can also ask us below.":""):r.length?(r.length==1?"1 page":r.length+" pages")+" to read":ws.length?"We don't have that one yet."+($("#ask")?" Ask us below, and it might become our next story.":""):"Type a topic, like gravity or atoms."};
 $("#fq").oninput=run}
