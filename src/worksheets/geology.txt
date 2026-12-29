@@ -38,7 +38,7 @@ P The same fossil lizard is found in Africa and South America. What does it sugg
 P Name three signs that a volcano may erupt. | For example more small quakes, swelling ground, more gas
 W You feel strong shaking on the beach. Write what you do in the next 10 minutes. | Drop, cover and hold during the shaking, then go to high ground right away, without waiting for a warning. Stay there until officials say it is safe.
 W People still farm on the slopes of volcanoes. Why, and what would make it safer? | The soil is rich and it is home. Hazard maps, alerts, practiced routes and good roads help.
-@ Air, ocean and climate
+@ Weather and climate
 M Weather happens mostly in the | troposphere | stratosphere | mesosphere | thermosphere
 M Seasons are caused by | Earth's tilt | distance from the Sun | the Moon | clouds
 M Warm air rises because it is | less dense | heavier | drier | cleaner
@@ -50,10 +50,10 @@ P Air at 30 °C can hold 30 g/m³ of vapor. It has 24 g/m³. Find the relative h
 P Air cools 6.5 °C per km. The coast is 30 °C. How warm is a town at 1,500 m? | About 20 °C | 30-1.5*6.5=20.25
 P Thunder comes 9 s after lightning. How far is the storm? (Sound: 340 m/s) | About 3 km | 9*340=3060
 P Rain of 50 mm falls on a 60 m² roof. How many liters can you collect? | 3,000 L | 60*50=3000
-P Sea level rises 4 mm a year. How much is that in 50 years? | 20 cm | 4*50/10=20
+P It rained 12, 0, 30, 6 and 2 mm in five days. Find the average per day. | 10 mm | (12+0+30+6+2)/5=10
 P Carbon dioxide was about 280 ppm before factories and about 420 ppm in the early 2020s. Find the percent rise. | 50% | 140/280*100=50
-P A sonar sound comes back in 4 s. How deep is the sea? (1,500 m/s) | 3,000 m | 4*1500/2=3000
-P Seawater has 35 g of salt per kg. How much salt is in 20 kg? | 700 g | 35*20=700
+P A storm moves at 20 km/h and is 480 km away. How many hours until it arrives? | 24 hours | 480/20=24
+P Dry air is about 78% nitrogen. How many liters of nitrogen are in 50 L of it? | 39 L | 0.78*50=39
 P It is summer in Canada. What season is it in Australia? | Winter
 P Which side of a mountain is wetter, the side facing the wind or the other? Why? | The side facing the wind. Air rises there, cools, and drops its rain.
 W One cold week doesn't cancel global warming. Explain it to a neighbor. | Weather is a few days in one place. Climate is the average of many years, over large areas.

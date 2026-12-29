@@ -640,7 +640,7 @@ Q A zircon has ²⁰⁶Pb/²³⁸U = 0.50. With λ = 1.551 × 10⁻¹⁰, how ol
 Q The slope is zero. What does that tell you? | The rock is very young, or was just reset.
 Q Why is zircon so useful? | It takes in uranium but rejects lead when it forms, and it is very tough.
 S w https://pubs.usgs.gov/gip/geotime/radiometric.html USGS: Radiometric time scale ; w https://pubs.usgs.gov/gip/geotime/age.html USGS: Age of the Earth ; w https://www.nps.gov/subjects/geology/radiometric-age-dating.htm National Park Service: Radiometric dating
-@ marine-geology-and-sediments | geology | College marine geology | Marine geology: what seafloor mud remembers
+@ marine-geology-and-sediments | oceanography | College marine geology | Marine geology: what seafloor mud remembers
 A few meters of mud from the deep sea can hold a million years of climate.
 & Sediment falls everywhere in the ocean, but not the same kind or at the same speed. Read the layers and you can tell where the coast was, how warm the water was and which way the currents ran.
 ## What covers the seafloor

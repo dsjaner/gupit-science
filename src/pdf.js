@@ -8,6 +8,6 @@ await Promise.all([0,1,2,3].map(async w=>{const p=await b.newPage();for(let i=w;
 await p.pdf({path:path.join(OUT,fs_[i].replace(".html",".pdf")),format:"A4",tagged:true,margin:{top:"13mm",bottom:"15mm",left:"15mm",right:"15mm"},displayHeaderFooter:true,headerTemplate:"<span></span>",footerTemplate:foot,printBackground:true})}}));
 await b.close();
 const all=fs.readdirSync(T).map(f=>f.replace(".html",".pdf"));
-for(const s of ["math","physics","chemistry","biology","human-body","geology","astronomy"]){if(only&&!only.startsWith(s))continue;const order=JSON.parse(fs.readFileSync(path.join(OUT,"order.json")))[s].map(f=>path.join(OUT,f));
+for(const s of ["math","physics","chemistry","biology","human-body","geology","oceanography","astronomy"]){if(only&&!only.startsWith(s))continue;const order=JSON.parse(fs.readFileSync(path.join(OUT,"order.json")))[s].map(f=>path.join(OUT,f));
 execFileSync("python3",["-c","import sys,pypdf\nw=pypdf.PdfWriter()\nfor f in sys.argv[2:]: w.append(f)\nw.compress_identical_objects()\nw.write(sys.argv[1])",path.join(OUT,`all-${s}-worksheets.pdf`),...order])}
 fs.rmSync(path.join(OUT,"order.json"));fs.rmSync(T,{recursive:true});console.log(all.length,"units")})();

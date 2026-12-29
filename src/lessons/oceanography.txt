@@ -1,0 +1,285 @@
+@ why-the-sea-is-salty-salinity-and-density | 8,11 | Earth and Space Science 2 | Why the sea is salty: salinity, temperature and density
+Rivers taste fresh, yet they are where most of the ocean's salt came from.
+& Rain is slightly acidic. It wears down rock, and rivers carry tiny amounts of dissolved minerals to the sea. The water leaves again by evaporating. The salt stays.
+& <b>Salinity</b> is how much salt is dissolved in the water. The ocean averages about 35 grams in every kilogram, or 3.5%.
+## What is in the salt
+| Dissolved in seawater | Share of the ions
+| Chloride and sodium | About 85%
+| Magnesium and sulfate | About 10%
+| Everything else | The small rest
+Some salt also comes from hot vents and volcanoes on the seafloor.
+## What changes salinity
+| Makes it saltier | Makes it fresher
+| Evaporation | Rain
+| Sea ice forming (the salt is left behind) | Rivers
+| | Melting ice
+## Why oceanographers care
+Cold water is denser than warm water, and salty water is denser than fresh water. Denser water sinks. A layer where temperature drops quickly with depth is called a <b>thermocline</b>, and it works like a lid between the warm top and the cold deep.
+= salinity (g/kg) = grams of salt ÷ kilograms of seawater | Colder or saltier means denser, and denser water goes under.
+? You boil away 2 kg of seawater and 70 g of salt is left. What was the salinity?
+- 70 g ÷ 2 kg = 35 g/kg.
+- That is 3.5%, a typical ocean value.
+Q How much salt is in 5 kg of average seawater? | 175 g, because 5 × 35 = 175.
+Q Two waters have the same temperature. One is 33 g/kg and one is 36 g/kg. Which one sinks? | The 36 g/kg water. It is saltier, so it is denser.
+Q Why is the sea near a big river mouth less salty? | The river keeps adding fresh water.
+L The egg that floats halfway | A tall glass, water, salt, a spoon and a raw egg | Put the egg in plain water and watch. ; Take it out and stir in salt, one spoon at a time, until the egg floats. ; Fill another glass half with the salty water, then pour plain water very gently down a spoon on top. ; Lower the egg in slowly. | Spoons of salt, Egg sinks or floats | The egg sinks in fresh water and floats in salty water, so it stops where the two layers meet. The ocean stacks its water the same way. | Wash your hands after touching raw egg.
+T Give groups three unlabeled waters, fresh, a little salty and very salty, and let them put them in order with a floating straw weighted with clay.
+T Have students explain why the Dead Sea is easy to float in, using only the words mass, volume and density.
+M Salt does not make the sea "heavier" just because salt is heavy. What counts is how much mass fits in the same volume.
+S u https://oceanservice.noaa.gov/facts/whysalty.html NOAA: Why is the ocean salty? ; u https://oceanservice.noaa.gov/facts/coldocean.html NOAA: Why does the ocean get colder at depth?
+@ ocean-zones-light-and-pressure | 8,11 | Earth and Space Science 2, Physics 2 | Ocean zones: light, pressure and life in the deep
+Below 1,000 meters, the only light is the light animals make themselves.
+& Two things change as you go down. <b>Light</b> runs out, and <b>pressure</b> piles up. Every animal down there is an answer to those two problems.
+## The five zones
+| Zone | Depth | What it is like
+| Sunlight | 0 to 200 m | Enough light for photosynthesis
+| Twilight | 200 to 1,000 m | Dim, and temperature drops the most here
+| Midnight | 1,000 to 4,000 m | No sunlight, about 4 °C
+| Abyssal | 4,000 to 6,000 m | Near freezing
+| Hadal | Below 6,000 m | Trenches, down to about 11,000 m
+## Which colors go deep
+Water soaks up red light first and blue light last. That is why the deep looks blue, and why many deep animals are red: with no red light to bounce back, they look black.
+## Pressure
+Every 10 meters of seawater adds about one more atmosphere, as much as all the air above you.
+| Depth | Pressure, counting the air
+| Surface | 1 atm
+| 10 m | About 2 atm
+| 200 m | About 21 atm
+| 4,000 m | About 400 atm
+Fish don't get crushed, because their bodies are mostly water, and water barely squeezes. Air spaces are what get crushed.
+= pressure (atm) ≈ 1 + depth in meters ÷ 10 | The 1 is the air above the sea. The rest is water.
+? A camera works up to 30 atm. How deep can it go?
+- 30 = 1 + depth ÷ 10, so depth ÷ 10 = 29.
+- Depth = 290 m. It can reach the twilight zone, not the bottom of it.
+Q What is the pressure at 50 m? | About 6 atm: 1 + 50 ÷ 10.
+Q Why are there no seaweeds growing at 2,000 m? | There is no sunlight for photosynthesis.
+Q A balloon of air is pulled down to 10 m. What happens to its volume? | It becomes about half, because the pressure doubles.
+L Deep water pushes harder | A plastic bottle, a nail, tape, water and a ruler | With an adult, make three small holes in a line: low, middle and high. ; Cover them with tape and fill the bottle. ; Stand it over a basin and pull the tape off in one go. ; Measure how far each stream shoots. | Hole height, Distance of stream | The lowest hole has the most water above it, so water leaves it fastest. | An adult makes the holes.
+T Run a string 11 meters long down a hallway, one centimeter for each 10 meters of ocean, and have students mark the zones on it.
+T Give each group one deep animal and ask how it finds food, finds a mate and hides without sunlight.
+M Pressure depends on depth, not on how wide the water is. A thin pipe 10 m deep has the same pressure at the bottom as a wide lake 10 m deep.
+S u https://www.noaa.gov/jetstream/ocean/layers-of-ocean NOAA: Layers of the ocean ; u https://oceanservice.noaa.gov/facts/light_travel.html NOAA: How far does light travel in the ocean? ; u https://oceanexplorer.noaa.gov/facts/deep-habitat.html NOAA: What conditions exist for life in the deep ocean?
+@ ocean-acidification-and-the-carbon-cycle | 11,12 | Earth and Space Science 4, Chemistry 4 | Ocean acidification: what carbon dioxide does to the sea
+The ocean takes in about 30% of the carbon dioxide we release. That helps the air, and changes the water.
+& Carbon dioxide dissolves in seawater, the same way it does in a soft drink. There it makes a weak acid, <b>carbonic acid</b>.
+& The surface ocean's pH has dropped by about 0.1 since the industrial revolution. It sounds tiny. It means about 30% more acidity, because pH counts in powers of ten.
+## The chemistry
+| Step | What happens
+| 1 | CO₂ + H₂O → H₂CO₃ (carbonic acid)
+| 2 | H₂CO₃ → H⁺ + HCO₃⁻ (bicarbonate)
+| 3 | H⁺ + CO₃²⁻ → HCO₃⁻, so carbonate is used up
+Corals, oysters and many plankton need that carbonate to build with calcium carbonate, CaCO₃.
+## Then, now, later
+| Time | Average surface pH
+| Before factories | About 8.2
+| Now | About 8.1
+| 2100, if emissions keep going | About 7.8
+## Who feels it
+| Living thing | What can happen
+| Oysters, corals | Harder to build shells and skeletons
+| Sea butterflies (pteropods) | Shells slowly dissolved in a 45-day test at year 2100 conditions
+| Animals that eat them | Less food
+= acidity change = 10^(old pH − new pH) | Each whole pH step is ten times. Small steps still count.
+? The pH drops from 8.2 to 8.1. How much more H⁺ is there?
+- 10^(8.2 − 8.1) = 10^0.1.
+- 10^0.1 is about 1.26, so about 26% more. From more exact numbers, scientists say about 30%.
+Q Is seawater an acid now? | No. At about 8.1 it is still basic. It is moving toward the acid side.
+Q How much more H⁺ is there at pH 7.8 than at 8.1? | About 2 times, because 10^0.3 is about 2.
+Q Why does more CO₂ make it harder to build a shell? | The extra H⁺ joins with carbonate, so less is left for shells.
+L Your breath in the sea | Purple cabbage water, two clear cups, a straw and a pinch of baking soda | Pour cabbage water in both cups and add a tiny pinch of baking soda to each, until it turns bluish. ; Keep one cup as it is. ; Blow gently through the straw into the other for two minutes. ; Compare the colors. | Minutes, Color of cup A, Color of cup B | The carbon dioxide in your breath makes carbonic acid, so the color moves back toward purple. | Blow out only. Don't drink the water.
+T Leave pieces of eggshell in vinegar and in water for a day and compare. Say clearly that vinegar is far stronger than any ocean will be.
+T Have students plot pH 8.2, 8.1 and 7.8 on one graph and the acidity on another, and discuss why the graphs look so different.
+M Acidification is not the same as warming. They share a cause, carbon dioxide, but one is chemistry and the other is heat.
+S u https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification NOAA: Ocean acidification ; u https://oceanacidification.noaa.gov/what-is-ocean-acidification/ NOAA Ocean Acidification Program
+@ ocean-currents-waves-tides-and-coasts | 11 | Earth and Space Science 2, Earth and Space Science 4 | Ocean currents, waves, tides and changing coasts
+A lost toy duck can cross an ocean. Thousands once did.
+& In 1992, a cargo of bath toys fell into the Pacific, and people found them for years on far shores. Scientists used them to check their maps of currents.
+## What moves the sea
+| Movement | Driven by
+| Surface currents | Wind, bent by Earth's spin (<b>Coriolis effect</b>)
+| Deep currents | Density: cold, salty water sinks
+| Waves | Wind
+| Tides | Gravity of the Moon, and less so the Sun
+| Upwelling | Wind moves surface water away and cold, rich water rises. Good fishing
+## Ocean zones
+| Zone | Depth | Light
+| Sunlight | 0 to 200 m | Enough for photosynthesis
+| Twilight | 200 to 1,000 m | Dim
+| Midnight | Below 1,000 m | None
+## Tides
+| Moon phase | Tide | Range
+| New and full | Spring | Large
+| Quarters | Neap | Small
+The Philippines has mixed tides: some days have two highs, others have one.
+## Coasts change
+| Worn away | Built up
+| Sea cliffs, caves, arches | Beaches, sandbars, spits
+Seawalls protect one spot but can take sand from the beach beside it. Mangroves, reefs and seagrass break waves for free.
+## Rip currents
+If one pulls you out, stay calm, float and swim along the shore, not straight back against it. Wave for help.
+= wave speed = wavelength ÷ period | Water in a wave mostly goes in circles. The energy travels, not the water.
+? Waves come every 8 seconds and are 96 m apart. How fast are they moving?
+- 96 ÷ 8 = 12 m/s, or about 43 km/h.
+Q High tide today is at 9:00 AM. About when is it tomorrow? | About 9:50 AM. The Moon has moved along its orbit.
+Q Why do deep currents sink near the poles? | Water there is cold, and ice leaves salt behind, so it is denser.
+Q Name two reasons a beach could be shrinking. | Sand taken by mining or blocked by walls, stronger waves, sinking land or rising sea level.
+L Two waters | A clear container, warm water, ice water, salt and two food colors | Fill the container with room temperature water and let it settle. ; Make cold, salty blue water and warm red water. ; Pour each slowly down opposite sides. ; Draw what happens. | Time, Blue goes, Red goes | The cold, salty water sinks and slides along the bottom. The warm water stays on top. That is how the deep ocean moves.
+T Give teams tide tables and moon dates for one month and have them find the pattern.
+T Build a beach in a tray, make waves with a ruler, and test a seawall against sticks that stand for mangroves.
+M Seasons and distance from the Sun do not cause tides. The Moon does most of the work.
+S u https://oceanservice.noaa.gov/education/tutorial_currents/welcome.html NOAA: Ocean currents ; u https://oceanservice.noaa.gov/education/tutorial_tides/welcome.html NOAA: Tides and water levels ; u https://oceanservice.noaa.gov/facts/ripcurrent.html NOAA: What is a rip current?
+@ deep-ocean-circulation-and-upwelling | 11 | Earth and Space Science 2, Earth and Space Science 4 | The ocean conveyor belt: deep currents and upwelling
+Some of the water off your coast last touched the air about a thousand years ago.
+& Wind pushes the top of the sea. Deeper down, water moves because of <b>density</b>. Cold, salty water sinks near the poles and creeps along the bottom of the whole ocean.
+& Scientists call it <b>thermohaline circulation</b>. Thermo is heat, haline is salt.
+## One trip around
+| Step | What happens
+| 1. Cool | Water near Greenland and Norway loses heat to the air
+| 2. Salt up | Sea ice forms and leaves its salt behind
+| 3. Sink | The dense water drops and flows south
+| 4. Spread | It passes Antarctica, then enters the Indian and Pacific Oceans
+| 5. Rise | It slowly warms, comes up and heads back
+## How slow is it?
+| Current | Speed
+| Conveyor belt | A few centimeters per second
+| Wind and tidal currents | Tens to hundreds of centimeters per second
+It is slow, but huge. It moves more than 100 times the flow of the Amazon River.
+## Upwelling
+Where wind pushes surface water away from a coast, deep water rises to replace it. It brings nutrients from below, plankton grow, and fish follow. That is why some of the best fishing in the world is in cold, green water, not clear blue water.
+= time = distance ÷ speed | One trip takes about 1,000 years.
+? Deep water moves at 2 cm/s. How far does it go in a day?
+- A day has 86,400 seconds.
+- 2 × 86,400 = 172,800 cm, or about 1.7 km.
+Q Why does sea ice make the water around it sink? | Ice leaves the salt behind, so the water left is saltier and denser.
+Q At 2 cm/s, about how far does water go in a year? | About 630 km, because 1.73 km × 365 is about 631.
+Q A coast has cold, green water and many fish. What is probably happening? | Upwelling. Deep water is bringing up nutrients.
+L Blue ice | A clear container, warm water, ice cubes with blue food color and a few drops of red | Fill the container with warm water and let it settle. ; Put one drop of red at one end. ; Lower a blue ice cube in at the other end. ; Watch from the side for five minutes and draw what you see. | Minute, Where blue is, Where red is | Cold blue water falls off the ice and runs along the bottom, and the warmer water stays on top. | None needed. Wipe up spills.
+T Let students act it out: they walk slowly as cold water, crouch when they sink, and stand when they warm up.
+T Give out a world map and have groups draw where they think water sinks and rises, then compare with NOAA's.
+M The conveyor belt is not a river with walls. It is an average of many slow movements, and the real paths wander.
+S u https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor2.html NOAA: The global conveyor belt ; u https://oceanservice.noaa.gov/facts/conveyor.html NOAA: What is the global ocean conveyor belt? ; u https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-currents NOAA: Ocean currents
+@ how-scientists-map-the-seafloor-with-sonar | 8,11 | Earth and Space Science 2, Physics 2 | How scientists map the seafloor with sonar
+As of 2026, we have mapped less than a third of the ocean floor in detail.
+& You can't photograph the deep sea from the surface, because light doesn't get there. Sound does. <b>Sonar</b> sends a ping, waits for the echo and turns the time into a depth.
+& A map of seafloor depth is called <b>bathymetry</b>.
+## Two kinds of sonar
+| Kind | Sees | Good for
+| Single beam | One spot, right under the boat | Small boats, simple surveys
+| Multibeam | A wide fan on both sides | Big areas, fine detail
+The strength of the echo helps too. Hard rock sends back a loud one, and soft mud a quiet one.
+## From ping to map
+| Step | What you do
+| 1 | Drive in straight lines, then cross them to check
+| 2 | Save position and depth for every ping
+| 3 | Take out the tide, so all depths start from the same level
+| 4 | Fill in the gaps and draw the map
+Longitude is your X, latitude is your Y and depth is your Z.
+## What you find down there
+| Feature | What it is
+| Continental shelf | The shallow edge of the land
+| Continental slope | The drop to the deep
+| Abyssal plain | Flat, and most of the ocean floor
+| Mid-ocean ridge | A mountain range more than 65,000 km long
+| Trench | The deepest cuts, where one plate goes under another
+= depth = speed of sound × time ÷ 2 | Sound goes about 1,500 m/s in seawater. Divide by 2, because the ping goes down and back.
+? The echo returns after 0.4 seconds. How deep is it?
+- 1,500 × 0.4 = 600 m. That is the whole trip.
+- 600 ÷ 2 = 300 m deep.
+Q The echo takes 6 s. How deep is the sea there? | 4,500 m, because 1,500 × 6 ÷ 2 = 4,500.
+Q The sonar reads 12.4 m while the tide is 0.6 m above the reference level. What is the corrected depth? | 11.8 m.
+Q Why do survey boats cross their own lines? | The depths should match where the lines meet. If they don't, something is wrong.
+L Map a floor you can't see | A shoebox with a lid, clay or stones, a thin stick and graph paper | One group builds a hidden seafloor in the box and closes it. ; Make a grid of small holes in the lid. ; The other group lowers the stick in each hole and writes the depth. ; Color the depths on graph paper, then open the box. | Hole, Depth (cm) | More holes make a better map. With few holes you miss the hills in between, which is what happens when survey lines are far apart. | Watch your fingers when making the holes.
+T Clap near a big wall and time the echo with a phone. Students find the distance, using 340 m/s in air.
+T Give half the class every second hole and half the class every hole, then compare the maps.
+M Maps of the whole seafloor online look finished. Most of that detail is estimated from satellites, and has not been measured by a ship.
+S u https://oceanexplorer.noaa.gov/technology/sonar-multibeam/ NOAA: Multibeam sonar ; u https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-floor-features NOAA: Ocean floor features ; u https://iho.int/en/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year IHO: 28.7% of the seafloor mapped, April 2026
+@ sea-level-rise-how-it-is-measured | 9,11 | Earth and Space Science 4 | Sea level: how we measure it and why it changes
+Twenty thousand years ago, the sea was about 120 meters lower than it is today.
+& Sea level is an average, taken over waves, tides and seasons. It changes because the amount of water changes, because water swells when it warms, or because the land itself moves.
+## Why it is rising now
+| Cause | How it works
+| Melting ice on land | Glaciers and ice sheets add water
+| Warming water | Warm water takes up more space
+| Water from the ground | Pumped wells end up in the sea
+## How we measure it
+| Tool | Measures | Watch out for
+| Tide gauge | Sea against the land beside it | The land may be moving too
+| Satellite | Height of the sea from space | Records start only in 1993
+| Old reefs and sediments | Where the sea used to be | You need their age
+Satellites measured a rise of about 3.4 mm a year on average since 1993.
+## Global or relative
+<b>Relative</b> sea level is what you see on your own shore: the sea and the land together. If the land sinks 6 mm a year while the sea rises 4, your coast sees 10.
+= relative rise = sea rise + land sinking | If the land goes up, take that part away.
+? The sea rises 3.4 mm a year. How much is that in 30 years?
+- 3.4 × 30 = 102 mm.
+- That is about 10 cm, if the speed stays the same.
+Q The sea rises 4 mm a year and a city sinks 11 mm a year. What does the coast see? | 15 mm a year.
+Q Does melting sea ice raise the sea much? | Hardly. It already floats. Ice on land is what adds water.
+Q A graph of sea level against time goes flat for a while. What was the speed? | Close to zero. The slope of the line is the speed.
+L Two kinds of ice | Two equal glasses, water, ice cubes, a small rock and a marker | Put ice floating in one glass. ; In the other, put a rock that stands above the water and rest the same amount of ice on it. ; Mark both water levels. ; Wait for the ice to melt and mark them again. | Glass, Level before, Level after | The floating ice hardly changes the level. The ice on the rock raises it. | None needed.
+T Give groups real tide gauge records for two cities and ask why one rises faster than the other.
+T Draw the sea 10, 50 and 120 meters lower on a map of your country and see which islands join up.
+M Water is not rising the same amount everywhere. Currents, gravity and moving land make some coasts rise faster than the average.
+S u https://sealevel.nasa.gov/understanding-sea-level/global-sea-level/overview NASA: Global sea level ; u https://www.climate.gov/news-features/understanding-climate/climate-change-global-sea-level NOAA Climate.gov: Global sea level ; u https://doi.org/10.56899/152.01.22 Philippine Journal of Science: Reefs that recorded old sea levels
+@ plankton-and-the-ocean-food-web | 8,12 | Biology 4 | Plankton: the drifters that feed the ocean
+About half of the oxygen made on Earth comes from the ocean, mostly from things you need a microscope to see.
+& <b>Plankton</b> means drifter. It is anything that can't swim against a current, from single cells to big jellyfish.
+& <b>Phytoplankton</b> make food from sunlight. <b>Zooplankton</b> eat them. Almost everything else in the sea depends on those two.
+## Who eats whom
+| Level | Example | Energy left of 10,000
+| Producers | Phytoplankton | 10,000
+| First eaters | Copepods, krill | 1,000
+| Small fish | Sardines | 100
+| Big fish | Tuna | 10
+| Top hunters | Sharks | 1
+Only about a tenth of the energy moves up each time. The rest is used to live and lost as heat.
+## What phytoplankton need
+| Need | Where it comes from
+| Sunlight | The top 200 m
+| Carbon dioxide | Dissolved from the air
+| Nutrients | Rivers, dust and upwelling
+Too many nutrients cause a <b>bloom</b>. When it dies and rots, the oxygen in the water can run out and fish die.
+## The daily commute
+Every night, many zooplankton swim up to eat in the dark, then go back down before sunrise to hide.
+= energy at the next level ≈ energy at this level ÷ 10 | It is a rule of thumb. Real food webs range widely.
+? A bay makes 50,000 kg of phytoplankton. About how much tuna can that support, three steps up?
+- ÷ 10 three times: 50,000 → 5,000 → 500 → 50.
+- About 50 kg of tuna.
+Q Is a jellyfish plankton? | Yes. It drifts, and it can't swim against a strong current.
+Q Why is clear tropical water often poor in fish? | Few nutrients, so few phytoplankton at the bottom of the food web.
+Q If the ocean makes half the oxygen, do we breathe half from the sea? | Not really. Sea life uses about as much oxygen as the ocean makes.
+L Sinking contest | A tall clear jar, water, clay, toothpicks and a timer | Give everyone the same small amount of clay. ; Build a plankton that sinks as slowly as possible. ; Drop each one and time it. ; Improve the shape and try again. | Design, Seconds to sink | Flat shapes and spikes sink slowly. Many real plankton have spines for the same reason: they need to stay near the light. | None needed.
+T Hand out the energy pyramid with blanks and let groups fill it in for a food web from your nearest market.
+T Collect pond or sea water in a clear bottle and look at drops with a phone lens or microscope.
+M Plankton does not mean tiny. It means drifting. Some jellyfish are longer than a car, and they still count.
+S u https://oceanservice.noaa.gov/facts/ocean-oxygen.html NOAA: How much oxygen comes from the ocean? ; u https://oceanacidification.noaa.gov/ocean-acidification-research/ocean-acidification-biological-response/plankton/ NOAA: Plankton
+@ coral-reefs-mangroves-and-seagrass | 8,12 | Biology 4, Earth and Space Science 4 | Coral reefs, mangroves and seagrass
+A coral reef is a city built by animals the size of a grain of rice.
+& A coral is an animal, a <b>polyp</b>, that builds a skeleton of calcium carbonate. Tiny algae live inside it, make food from sunlight and share it. The coral gives them a home.
+& About a quarter of all marine species live in, on or around coral reefs.
+## Three neighbors
+| Habitat | What it is | What it does for the coast
+| Coral reef | Animals that build rock | Breaks waves offshore
+| Seagrass | Flowering plants under water | Holds the sand, feeds turtles and dugongs
+| Mangrove | Trees that live in salt water | Holds the mud, shelters young fish
+Many fish grow up in mangroves and seagrass, then move to the reef.
+## What a healthy coast gives you
+| Service | How much
+| Wave protection | A healthy reef can absorb up to 97% of a wave's energy
+| Carbon storage | Mangroves and coastal wetlands take in carbon about 10 times faster than mature tropical forests
+| Food | Nurseries for fish and shrimp
+Most of the carbon is in the soil, so cutting mangroves can release what took centuries to store.
+## Bleaching
+When the water stays too warm, corals lose their algae and turn white. A bleached coral is starving, not dead yet. If the heat passes soon, it can recover.
+= wave energy left = wave energy × (1 − share absorbed) | A reef doesn't stop the sea. It takes the punch out of it.
+? A wave carries 200 units of energy. The reef absorbs 97%. How much reaches the shore?
+- 1 − 0.97 = 0.03.
+- 200 × 0.03 = 6 units.
+Q Is coral a plant, an animal or a rock? | An animal. It builds the rock, and plant-like algae live inside it.
+Q Why do reef-building corals live in shallow, clear water? | Their algae need sunlight.
+Q A damaged reef absorbs only 60%. How much of 200 units gets through? | 80 units.
+L Roots against waves | A tray, sand, water, sticks or straws and a ruler | Build a sloping beach at one end and add water. ; Push the ruler ten times to make waves and mark how much sand moved. ; Rebuild it and plant many sticks in front as mangroves. ; Make ten waves again and compare. | Setup, Sand moved (cm) | The sticks slow the water, so the beach keeps more of its sand. | Mop up spills so nobody slips.
+T Give groups roles, such as fisher, resort owner, mayor and turtle, and let them decide what to do with a stretch of coast.
+T Compare satellite pictures of the same mangrove area in different years and estimate the change with graph paper.
+M Not every white coral is dead, and not every coral is stone. Soft corals bend with the water.
+S u https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems NOAA: Coral reef ecosystems ; u https://coast.noaa.gov/states/fast-facts/coral-reefs.html NOAA: Coral reef facts ; u https://oceanservice.noaa.gov/ecosystems/coastal-blue-carbon/ NOAA: Coastal blue carbon

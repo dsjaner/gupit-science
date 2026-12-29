@@ -1,0 +1,80 @@
+@ Seawater
+M The average salinity of the ocean is about | 35 g per kg | 3.5 g per kg | 350 g per kg | 100 g per kg
+M Most of the salt in the ocean came from | rocks on land | rain | fish | the Moon
+M Which water sinks? | Cold and salty | Warm and fresh | Warm and salty | Cold and fresh
+M A layer where temperature drops fast with depth is a | thermocline | trench | current | tide
+M Which color of light goes deepest in clear ocean water? | Blue | Red | Orange | Yellow
+M The sunlight zone reaches down to about | 200 m | 20 m | 2,000 m | 11,000 m
+M When carbon dioxide dissolves in seawater, it forms | carbonic acid | salt | oxygen | sand
+P How much salt is in 20 kg of average seawater? | 700 g | 35*20=700
+P You boil away 4 kg of seawater and 132 g of salt is left. Find the salinity. | 33 g/kg | 132/4=33
+P How many kilograms of seawater hold 1,050 g of salt at 35 g/kg? | 30 kg | 1050/35=30
+P Find the pressure at 90 m, counting the air. | About 10 atm | 1+90/10=10
+P A watch is safe up to 6 atm. How deep can it go? | About 50 m | (6-1)*10=50
+P How many times more pressure is there at 90 m than at the surface? | About 10 times | (1+90/10)/1=10
+P The surface ocean goes from pH 8.1 to 7.8. About how many times more H⁺ is there? | About 2 times | 10**0.3=1.995
+P The deepest trench is about 10,994 m. How many of that is below the sunlight zone (200 m)? | 10,794 m | 10994-200=10794
+P Will salinity go up or down after a week of heavy rain at sea? | Down. The rain adds fresh water.
+P Is seawater at pH 8.1 an acid or a base? | A base, because it is above 7.
+W Many deep-sea animals are red. Explain why that hides them. | Red light doesn't reach the deep, so there is no red light to bounce back. The animal looks black.
+W A friend says the ocean will turn into acid. What would you say? | The pH is dropping, but it is still basic. The problem is that more H⁺ leaves less carbonate for shells.
+@ Currents, waves and tides
+M Surface currents are pushed mostly by | wind | fish | earthquakes | ships
+M Deep currents move because of differences in | density | color | sound | light
+M Tides are caused mostly by the pull of the | Moon | wind | clouds | seafloor
+M In deep water, a wave moves | energy across the sea | all the water across the sea | the seafloor | the air only
+M Upwelling brings up water that is | cold and full of nutrients | warm and clear | fresh | boiling
+M When sea ice forms, the water left behind gets | saltier | fresher | warmer | lighter
+M The biggest difference between high and low tide comes during a | spring tide | neap tide | low tide | red tide
+P A current moves 0.5 m/s. How far does it carry a bottle in one hour? | 1,800 m | 0.5*3600=1800
+P Deep water moves 3 cm/s. How far does it go in a day? | About 2.6 km | 3*86400/100000=2.592
+P High tide is 1.6 m and low tide is 0.4 m. Find the tidal range. | 1.2 m | 1.6-0.4=1.2
+P High tide is at 6:10 AM and the next one is 12 h 25 min later. What time is it? | 6:35 PM
+P Eight waves pass a post in 40 s. Find the period. | 5 s | 40/8=5
+P Waves are 30 m apart and one passes every 5 s. Find their speed. | 6 m/s | 30/5=6
+P A ship goes 20 km/h in still water. With a current of 4 km/h behind it, how long is a 120 km trip? | 5 hours | 120/(20+4)=5
+P The same ship goes back against the current. How long does it take? | 7.5 hours | 120/(20-4)=7.5
+P A tsunami crosses 3,600 km of ocean at 720 km/h. How long does it take? | 5 hours | 3600/720=5
+P A bottle drifts 90 km in 5 days. Find its average speed in km per day. | 18 km per day | 90/5=18
+W Why is some of the best fishing in cold, green water? | Deep water comes up with nutrients. Plankton grow, small fish eat them and bigger fish follow.
+W You want to walk on a reef flat safely. Which part of the tide do you choose, and what do you watch for? | Go as the tide is falling and leave before it turns. Watch the time, the waves and the weather, and don't step on living coral.
+@ Seafloor and sea level
+M Sonar measures depth with | sound | light | heat | magnets
+M A map of seafloor depth is called | bathymetry | biography | geometry | salinity
+M A multibeam sonar sees | a wide fan of seafloor | one spot only | only fish | only the surface
+M The deepest parts of the ocean are | trenches | shelves | ridges | reefs
+M Which one raises sea level the most when it melts? | Ice on land | Floating sea ice | Ice cubes at sea | Fog
+M When seawater warms, it | takes up more space | shrinks | gets saltier | freezes
+M A tide gauge measures the sea against | the land beside it | the Moon | a satellite | a ship
+P A sonar echo comes back in 4 s. How deep is the sea? (1,500 m/s) | 3,000 m | 4*1500/2=3000
+P An echo comes back in 0.1 s. How deep is it? | 75 m | 0.1*1500/2=75
+P The sea is 1,200 m deep. How long does the echo take? | 1.6 s | 1200*2/1500=1.6
+P A reading is 18.3 m when the tide is 0.8 m above the reference level. Find the corrected depth. | 17.5 m | 18.3-0.8=17.5
+P Sea level rises 4 mm a year. How much is that in 50 years? | 20 cm | 4*50/10=20
+P The sea rises 3 mm a year and a coast sinks 7 mm a year. How much does the coast see in 10 years? | 10 cm | (3+7)*10/10=10
+P The sea rises 3 mm a year and the land goes up 5 mm a year. What does the coast see? | The sea seems to fall 2 mm a year | 3-5=-2
+P The sea rose about 120 m in 12,000 years. Find the average speed in mm per year. | 10 mm a year | 120000/12000=10
+P A survey boat goes 9 km/h along 36 km of lines. How long does it take? | 4 hours | 36/9=4
+P Two lines cross. One says 42.0 m and the other 42.3 m. Find the difference in cm. | 30 cm | (42.3-42)*100=30
+W Your sonar map has a step in a flat area. The lines were done at different times of day. What could be wrong? | The tide was not taken out. High tide makes the same seafloor look deeper.
+W Two cities by the same sea see different rises. How is that possible? | The land under one of them may be sinking or going up. Currents can make a difference too.
+@ Life in the sea
+M Plankton are living things that | drift | are always tiny | live on land | are all plants
+M Phytoplankton get energy from | sunlight | sand | small fish | salt
+M About how much energy passes to the next level of a food web? | 10% | 50% | 90% | 100%
+M A coral is | an animal | a rock | a plant | a shell
+M Corals turn white when they lose their | algae | bones | sand | eyes
+M Mangroves are special because they are trees that | live in salt water | have no roots | grow in the deep sea | eat fish
+M About how many marine species live around coral reefs? | A quarter | All | One in a hundred | None
+P Phytoplankton hold 20,000 units of energy. How much reaches small fish, two steps up? | About 200 units | 20000/100=200
+P How much phytoplankton does it take to make 3 kg of tuna, three steps up? | About 3,000 kg | 3*1000=3000
+P A reef absorbs 97% of a wave with 500 units of energy. How much is left? | 15 units | 500*0.03=15
+P A damaged reef absorbs 70% of the same wave. How much is left? | 150 units | 500*0.3=150
+P A coral grows 2 cm a year. How long to grow 1 m? | 50 years | 100/2=50
+P A reef survey found coral on 45 of 150 points. Find the coral cover. | 30% | 45/150*100=30
+P A town plants 2,000 mangroves and 65% live. How many is that? | 1,300 | 2000*0.65=1300
+P Plankton double every day. You start with 500. How many are there after 4 days? | 8,000 | 500*2**4=8000
+P Put in order, from the bottom of the food web: tuna, copepod, phytoplankton, sardine. | Phytoplankton, copepod, sardine, tuna
+P Name two things phytoplankton need to grow. | Any two: sunlight, carbon dioxide, nutrients.
+W A bay turns green, then fish die. What may have happened? | Too many nutrients made plankton bloom. When it died and rotted, the oxygen ran out.
+W Someone wants to cut the mangroves to build a resort. What would the town lose? | A nursery for fish, protection from waves, soil held by the roots and the carbon stored in the mud.

@@ -30,7 +30,11 @@ anatomy:[["Structure and movement","body-organization-and-tissues skeletal-syste
 ["Defense and reproduction","lymphatic-and-immune-system reproductive-system-and-development","molecular-biology-gene-regulation"]],
 geology:[["Rocks and the land","minerals-and-how-to-identify-them rocks-and-minerals weathering-erosion-and-soil rivers-floods-and-groundwater energy-and-mineral-resources","marine-geology-and-sediments geochemistry-isochron-dating"],
 ["Inside Earth","plate-tectonics plate-boundaries-and-the-philippine-archipelago earthquakes-and-faults seismic-waves-and-the-interior-of-earth volcanoes geologic-time-and-fossils","geophysics-isostasy-and-seismic-waves geochemistry-isochron-dating"],
-["Air, ocean and climate","atmosphere-winds-and-clouds typhoons-weather-and-climate ocean-currents-waves-tides-and-coasts el-nino-and-la-nina climate-change-causes-and-evidence natural-hazards-and-disaster-readiness","marine-geology-and-sediments differential-equations"]],
+["Weather and climate","atmosphere-winds-and-clouds typhoons-weather-and-climate el-nino-and-la-nina climate-change-causes-and-evidence natural-hazards-and-disaster-readiness","marine-geology-and-sediments differential-equations"]],
+oceanography:[["Seawater","why-the-sea-is-salty-salinity-and-density ocean-zones-light-and-pressure ocean-acidification-and-the-carbon-cycle","marine-geology-and-sediments"],
+["Currents, waves and tides","ocean-currents-waves-tides-and-coasts deep-ocean-circulation-and-upwelling","marine-geology-and-sediments differential-equations"],
+["Seafloor and sea level","how-scientists-map-the-seafloor-with-sonar sea-level-rise-how-it-is-measured","marine-geology-and-sediments geophysics-isostasy-and-seismic-waves"],
+["Life in the sea","plankton-and-the-ocean-food-web coral-reefs-mangroves-and-seagrass","marine-geology-and-sediments"]],
 astronomy:[["Earth, Moon and planets","day-night-and-seasons moon-phases-eclipses-and-tides the-solar-system origin-of-the-solar-system gravity-and-orbits satellites-and-space-technology habitable-planets-and-the-search-for-life","orbital-mechanics"],
 ["Stars, galaxies and the universe","stars-and-light-years telescopes-light-and-spectra life-cycle-of-stars galaxies-and-the-milky-way big-bang-and-the-expanding-universe","astrophysics-stellar-structure cosmology-expansion-and-dark-energy"]]};
 // Senior high school subjects, as named in the DepEd draft guides

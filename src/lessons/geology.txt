@@ -269,43 +269,6 @@ T Run a tabletop drill: every five minutes, hand out a new bulletin and let grou
 T Have students weigh a go bag and argue over what to remove to get it to a weight a child can carry.
 M A stronger typhoon is not always the deadliest. Slow storms with heavy rain and storm surge can kill more people than wind.
 S u https://www.phivolcs.dost.gov.ph/ PHIVOLCS ; u https://www.pagasa.dost.gov.ph/learning-tools/tropical-cyclone-wind-signal PAGASA: Wind signals ; u https://www.undrr.org/terminology/disaster-risk UNDRR: Disaster risk
-@ ocean-currents-waves-tides-and-coasts | 11 | Earth and Space Science 2, Earth and Space Science 4 | Ocean currents, waves, tides and changing coasts
-A lost toy duck can cross an ocean. Thousands once did.
-& In 1992, a cargo of bath toys fell into the Pacific, and people found them for years on far shores. Scientists used them to check their maps of currents.
-## What moves the sea
-| Movement | Driven by
-| Surface currents | Wind, bent by Earth's spin (<b>Coriolis effect</b>)
-| Deep currents | Density: cold, salty water sinks
-| Waves | Wind
-| Tides | Gravity of the Moon, and less so the Sun
-| Upwelling | Wind moves surface water away and cold, rich water rises. Good fishing
-## Ocean zones
-| Zone | Depth | Light
-| Sunlight | 0 to 200 m | Enough for photosynthesis
-| Twilight | 200 to 1,000 m | Dim
-| Midnight | Below 1,000 m | None
-## Tides
-| Moon phase | Tide | Range
-| New and full | Spring | Large
-| Quarters | Neap | Small
-The Philippines has mixed tides: some days have two highs, others have one.
-## Coasts change
-| Worn away | Built up
-| Sea cliffs, caves, arches | Beaches, sandbars, spits
-Seawalls protect one spot but can take sand from the beach beside it. Mangroves, reefs and seagrass break waves for free.
-## Rip currents
-If one pulls you out, stay calm, float and swim along the shore, not straight back against it. Wave for help.
-= wave speed = wavelength ÷ period | Water in a wave mostly goes in circles. The energy travels, not the water.
-? Waves come every 8 seconds and are 96 m apart. How fast are they moving?
-- 96 ÷ 8 = 12 m/s, or about 43 km/h.
-Q High tide today is at 9:00 AM. About when is it tomorrow? | About 9:50 AM. The Moon has moved along its orbit.
-Q Why do deep currents sink near the poles? | Water there is cold, and ice leaves salt behind, so it is denser.
-Q Name two reasons a beach could be shrinking. | Sand taken by mining or blocked by walls, stronger waves, sinking land or rising sea level.
-L Two waters | A clear container, warm water, ice water, salt and two food colors | Fill the container with room temperature water and let it settle. ; Make cold, salty blue water and warm red water. ; Pour each slowly down opposite sides. ; Draw what happens. | Time, Blue goes, Red goes | The cold, salty water sinks and slides along the bottom. The warm water stays on top. That is how the deep ocean moves.
-T Give teams tide tables and moon dates for one month and have them find the pattern.
-T Build a beach in a tray, make waves with a ruler, and test a seawall against sticks that stand for mangroves.
-M Seasons and distance from the Sun do not cause tides. The Moon does most of the work.
-S u https://oceanservice.noaa.gov/education/tutorial_currents/welcome.html NOAA: Ocean currents ; u https://oceanservice.noaa.gov/education/tutorial_tides/welcome.html NOAA: Tides and water levels ; u https://oceanservice.noaa.gov/facts/ripcurrent.html NOAA: What is a rip current?
 @ atmosphere-winds-and-clouds | 9,11 | Earth and Space Science 4 | The atmosphere, winds and clouds
 The air above one square meter of ground weighs about 10 tonnes, like two elephants.
 & Air pushes about 101,000 newtons on each square meter. You don't feel it because the pressure inside you matches.

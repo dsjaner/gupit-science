@@ -277,3 +277,18 @@ P Use matchsticks with the heads removed, or cut straws. Any floor with lines wo
 D Pick up every toothpick after, before someone steps on one.
 V sJVivjuMfWA | Pi and Buffon's Matches | Numberphile | about 10 minutes
 K math/averages-and-probability
+
+@ deep-current-in-a-dish | oceanography | 25 | Make a deep ocean current in a dish
+Cold blue water sneaks under warm red water, the same way it does at the bottom of the real ocean.
+N a clear dish or baking pan, water, ice, a little salt, and blue and red food color
+- Fill the dish halfway with room-temperature water. Let it sit until it stops moving.
+- Mix a cup of icy water with a spoon of salt and some blue color. Mix another cup of warm water with red.
+- Ask the class where each color will go. Have them draw it.
+- Pour the blue slowly into one end and the red slowly into the other end.
+- Look from the side. The blue runs along the bottom and the red stays on top.
+W Cold water is denser than warm water, and salt makes it denser still. Near the poles, seawater gets cold and salty, sinks, and creeps along the bottom of the whole ocean. One trip takes about 1,000 years.
+A If the water near Greenland stopped sinking, what would change?
+P No food color? Use coffee for one color. A clear food container or a cut plastic bottle works as the dish.
+D Use warm water, not hot. Wipe up spills.
+V aB-gBvX-524 | Ocean Currents Activity | Ocean First Institute | 3:41
+K oceanography/deep-ocean-circulation-and-upwelling
