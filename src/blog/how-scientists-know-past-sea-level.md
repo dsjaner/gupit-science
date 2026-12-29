@@ -94,4 +94,4 @@ So if you’re a student and you’re wondering if this kind of work is for you,
 
 ## Source
 
-[Development of Pag-asa Reefs, West Philippine Sea](https://doi.org/10.56899/152.01.22) (2023), Philippine Journal of Science 152(1), 291 to 306.
+Janer and others (2023), [Development of Pag-asa Reefs, West Philippine Sea](https://doi.org/10.56899/152.01.22), Philippine Journal of Science 152(1), 291 to 306.
