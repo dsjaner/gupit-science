@@ -51,7 +51,7 @@ q:[["Find the mean and median of 5, 6, 7, 8 and 34. Which describes the group be
 lab:{t:"Do real dice obey the math?",need:"Two dice, or six numbered papers in each of two cups",steps:["Guess how many times each total from 2 to 12 will appear in 50 rolls.","Roll 50 times and tally the totals.","Draw a bar chart.","Add the results of every group in class and draw it again."],cols:["Total","My guess","Tally","Count"],see:"One group's chart looks messy. The whole class together looks much closer to a triangle with its peak at 7."},
 cls:["Have half the class flip a coin 50 times, and the other half invent 50 flips. Try to spot the fakes. Real flips have longer streaks than most people dare to write.","Bring a news story that uses an average. Ask what the median might say instead."],
 mix:"After four heads in a row, tails is not \"due\". The coin has no memory, so it is still 1/2.",
-up:"This grows into sampling, confidence intervals and hypothesis tests, which every research paper leans on.",src:["os-mean","os-prob"],see:[["blog/quality-education-in-the-philippines","See statistics used in a real article"]]},
+up:"This grows into sampling, confidence intervals and hypothesis tests, which every research paper leans on.",src:["os-mean","os-prob"],see:[["birthday-paradox","Does your class have birthday twins?"]]},
 
 {id:"speed-velocity-and-acceleration",s:"physics",g:["7","8"],t:"Speed, velocity and acceleration",seo:"Speed, velocity and acceleration: formulas, graphs and practice",
 lead:"How fast, which way, and how quickly that is changing. Three questions describe any motion.",
