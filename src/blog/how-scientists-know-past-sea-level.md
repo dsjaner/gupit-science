@@ -4,7 +4,6 @@ date: 2026-12-30
 summary: A seafloor survey around Pag-asa Island, explained with the speed, slope and graphs you learned in school. Sonar, tides and 20,000 years of sea level.
 pic: b-star.webp
 share: share-sea-level-article.jpg
-by: Written by Denise, founder of Gupit Science, with drafting help from AI.
 
 This research sounds complicated. It has sonar, coral reefs and 20,000 years of history in it. But the ideas that hold it together are ones you already met in school: speed, slope and a graph with time at the bottom.
 
@@ -32,14 +31,14 @@ Once we got to the lab, all that time on the water would turn into something ver
 **The science: coordinates.** It is the same X and Y you plot in class. On a map, longitude is your X, because it goes left and right, and latitude is your Y, because it goes up and down. Then add depth as Z. X, Y and Z are three numbers, so now you have three dimensions. That is all an XYZ file is.
 
 ![Left, a point on graph paper with X and Y axes. Right, a boat at sea where longitude is X, latitude is Y and depth is Z. Below, three example rows of an XYZ file](blog-xyz-latitude-longitude-depth.webp)
-Same graph paper, plus depth. The numbers in the table are an example, not our data.
+Same graph paper, plus depth. The numbers in the table are an example, not our data. Image made by Claude (AI).
 
 But we can’t map those numbers yet, because the sea was moving up and down while we were measuring. The same spot can give you one depth in the morning and another in the afternoon, even if the seafloor did not move at all. So we apply a tidal correction. We note what time each measurement was collected, check how high the tide was at that time, and take that part out.
 
 **The science: tides.** The sea surface rises and falls during the day, so the same spot looks deeper at high tide. At Pag-asa the tidal range measured in 2017 was 0.86 meters. Say the seafloor is flat and really 10 meters deep. At high tide the sonar reads 10.43 meters, and at low tide it reads 9.57. Skip the correction and your map shows a step that isn’t there. Take the tide out, and it is flat again. [Learn why tides happen](https://gupitscience.com/astronomy/moon-phases-eclipses-and-tides/)
 
 ![A boat at high tide and at low tide over the same flat seafloor. Without tidal correction the map shows a false step. With tidal correction the seafloor is flat at 10 meters](blog-tidal-correction.webp)
-The boat goes up and down with the tide. The seafloor doesn’t. The tide is drawn bigger than it is, so you can see it.
+The boat goes up and down with the tide. The seafloor doesn’t. The tide is drawn bigger than it is, so you can see it. Image made by Claude (AI).
 
 After we correct the tides, we generate the bathymetry data by mapping. We plot all the points, and the computer fills in the gaps between our lines. For the deeper areas, we used a more detailed map from NAMRIA, the country’s mapping agency. This is the part where a list of numbers becomes a place, with flat areas, slopes and cliffs that nobody can see from the boat.
 
@@ -78,7 +77,7 @@ That is what the staircase is. Where the line on the graph goes almost flat, the
 Here is the part I find really interesting. The first picture is a graph, with time at the bottom. The second is an actual place, the seafloor beside the island. They are two different things, but the graph mimics the shape of the seafloor. Follow the dotted lines from 1 to 4: every time the graph goes flat, there is a flat step under the water.
 
 ![An XY graph of sea level over the last 20,000 years, and under it a drawing of an island with palm trees and the seafloor going down in four steps. Each flat part of the graph lines up with a flat step on the seafloor](blog-sea-level-graph-and-seafloor.webp)
-Simplified drawing. The depths of the steps are from our paper, and their widths are not to scale. The sea level line follows Liu and others (2004), the record used in the paper. The deeper steps sit lower than the pauses because the ground has been sinking.
+Simplified drawing. The depths of the steps are from our paper, and their widths are not to scale. The sea level line follows Liu and others (2004), the record used in the paper. The deeper steps sit lower than the pauses because the ground has been sinking. Image made by Claude (AI).
 
 So when you look at the seafloor around Pag-asa, you are looking at a graph of the sea’s speed, built by corals. If you can find the slope of a line, you can follow this research.
 
