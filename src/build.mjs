@@ -15,7 +15,10 @@ const SCALE=new Function(rd("scale.js")+";return SCALE")();
 const esc=s=>s.replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
 let R="";
 const tear=(n,c)=>`<svg class="tear" style="color:${c}" aria-hidden="true"><use href="#t${n}"/></svg>`;
-const img=(f,x="")=>`<img src="${R}img/${f}" ${x}>`;
+// Picture descriptions for the cut-outs and story pictures, used wherever a picture has none of its own
+const ALT={"c-sun":"Paper cut-out of the Sun","c-jupiter":"Paper cut-out of the planet Jupiter","c-earth":"Paper cut-out of planet Earth","c-moon":"Paper cut-out of the Moon","c-astro":"Paper cut-out of an astronaut","c-everest":"Paper cut-out of Mount Everest","c-ball":"Paper cut-out of a basketball","c-tv":"Paper cut-out of a grandmother beside an old television full of static","c-sat":"Paper cut-out of a satellite","c-dino":"Paper cut-out of a dinosaur","c-atom":"Paper cut-out of an atom","c-hand":"Paper cut-out of an open hand","c-crater":"Paper cut-out of a round crater","c-curie":"Paper cut-out of Marie Curie","c-lime2":"Paper cut-out of a lime slice","c-jelly":"Paper cut-out of a pink jellyfish","c-rider":"Paper cut-out of a food delivery rider on a scooter","t-gupit-s":"Gupit","t-science-s":"Science"};
+const altOf=f=>{const k=f.replace(/\.webp$/,""),e=EPISODES.find(e=>e.pic.replace(".webp","")==k.replace(/-s$/,""));return ALT[k]||(e?SEO[e.id][2]:"")};
+const img=(f,x="")=>`<img src="${R}img/${f}" ${x.replace('alt=""',()=>`alt="${esc(altOf(f))}"`)}>`;
 const strip=t=>`<span class="strip">${t}</span>`;
 const label=e=>(e.video?(e.special||"Episode "+e.n)+", ":"")+TOPICS[e.topic];
 const text=e=>esc((e.title+" "+e.dek+" "+e.body.join(" ")+" "+(e.ask||[]).map(a=>a[0]).join(" ")).toLowerCase());
