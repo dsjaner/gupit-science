@@ -52,8 +52,21 @@ const set=o=>{box.classList.toggle("full",o);document.documentElement.classList.
 b.onclick=()=>{const o=!box.classList.contains("full");set(o);if(o)box.requestFullscreen?.().catch(()=>{});else if(document.fullscreenElement)document.exitFullscreen()};
 document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&box.classList.contains("full"))set(false);else dispatchEvent(new Event("resize"))});
 document.addEventListener("keydown",e=>{if(e.key=="Escape"&&box.classList.contains("full"))set(false)})}
-{const t=document.querySelector(".slide");if(t){const n=t.children.length,at=()=>Math.round(t.scrollLeft/(t.clientWidth+20)),say=document.querySelector("#sln");
-const go=i=>{busy=Date.now()+1200;t.scrollTo({left:((i+n)%n)*(t.clientWidth+20)})};let i=0,to,busy=0;
-const show=()=>{say.textContent=t.children[i].dataset.n+", "+(i+1)+" of "+n};
-document.querySelector("#nx").onclick=()=>{i=(i+1)%n;go(i);show()};document.querySelector("#pv").onclick=()=>{i=(i-1+n)%n;go(i);show()};
-t.addEventListener("scroll",()=>{clearTimeout(to);to=setTimeout(()=>{if(Date.now()>busy&&i!=at()){i=at();show()}},160)});addEventListener("resize",()=>{t.style.scrollBehavior="auto";go(i);t.style.scrollBehavior=""});show()}}
+document.querySelectorAll(".sld").forEach(box=>{const t=box.querySelector(".slide"),n=t.children.length,w=()=>t.clientWidth+20,say=box.querySelector(".sln");let i=0,to,busy=0;
+const go=()=>{busy=Date.now()+1200;t.scrollTo({left:i*w()})},show=()=>{say.textContent=t.children[i].dataset.n+", "+(i+1)+" of "+n},step=d=>{i=(i+d+n)%n;go();show()};
+box.querySelector(".anx").onclick=()=>step(1);box.querySelector(".apv").onclick=()=>step(-1);
+t.addEventListener("scroll",()=>{clearTimeout(to);to=setTimeout(()=>{const a=Math.round(t.scrollLeft/w());if(Date.now()>busy&&i!=a){i=a;show()}},160)});
+addEventListener("resize",()=>{t.style.scrollBehavior="auto";go();t.style.scrollBehavior=""});show()});
+{const box=document.querySelector("#path");if(box)fetch(box.dataset.src).then(r=>r.json()).then(D=>{
+// The flow chart on the students page. Each answer adds the next question under it. Nothing is saved or sent.
+const flow=box.querySelector("#flow"),R=box.dataset.r;flow.textContent="";
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const add=(node,from)=>{while(from&&flow.lastElementChild!=from)flow.lastElementChild.remove();flow.append(node);return node};
+const ask=(q,opts,from)=>{const d=el("div","nd"),p=el("div","pts");d.append(el("h3","",q),p);d.setAttribute("role","group");d.setAttribute("aria-label",q);
+opts.forEach(([t,f])=>{const b=el("button","",t);b.setAttribute("aria-pressed",false);b.onclick=()=>{[...p.children].forEach(x=>x.setAttribute("aria-pressed",x==b));const nx=f(d);nx&&nx.scrollIntoView({block:"nearest"})};p.append(b)});return add(d,from)};
+const end=(h,links,more,from)=>{const d=el("div","nd end"),u=el("ul");d.setAttribute("role","status");d.append(el("h3","",h),u);links.forEach(([a,t])=>{const l=el("li"),k=el("a","",t);k.href=R+a+"/";l.append(k);u.append(l)});
+const m=el("p");more.forEach(([a,t])=>{const k=el("a","btn k",t);k.href=R+a;m.append(k)});d.append(m);return add(d,from)};
+const subj=(list,name,done)=>from=>ask("Which subject?",D.s.filter(s=>list.some(l=>l[2]==s[0])).map(s=>[s[1],f=>done(s,list.filter(l=>l[2]==s[0]),f)]),from);
+const high=(lv,say)=>subj(D.l.filter(l=>l[3].includes(lv)),say,(s,a,f)=>end(`${s[1]} for ${say}`,a,[["worksheets/"+D.w[s[0]],"Download the worksheets"],["experiments/#"+s[0],"Try an experiment"]],f));
+const basics=subj(D.l,"",(s,a,f)=>end(s[1]+", from the start",a,[["deeper/#"+s[0],"Then go deeper"]],f)),college=subj(D.c,"",(s,a,f)=>end(s[2],a,[[s[0]+"/","Review the basics"]],f));
+ask("Are you in college?",[["Yes",f=>ask("Do you want to review the basics first?",[["Yes, start easy",basics],["No, college level",college]],f)],["Not yet",f=>ask("What grade are you in?",[...["7","8","9","10"].map(g=>["Grade "+g,high(g,"Grade "+g)]),["Senior high",high("s","senior high")]],f)],["Done with school, just curious",f=>end("Then start with a story",D.y,[["episodes/","All the stories"],["simulations/","Play with a simulation"]],f)]])}).catch(()=>{})}
