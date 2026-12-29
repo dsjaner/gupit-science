@@ -1,0 +1,765 @@
+@ calculus-limits-and-derivatives | math | College calculus 1 | Limits and derivatives: calculus from the definition
+A derivative is a slope at a single point. Making that idea honest took mathematicians about 150 years.
+& Newton and Leibniz used infinitely small steps that worked but could not be defended. Limits fixed that. They never ask what happens <i>at</i> the point, only what happens close to it.
+## The definition, in plain words
+We say f(x) goes to L as x goes to a if you can keep f(x) as close to L as you like, just by keeping x close enough to a. In symbols, for every ε > 0 there is a δ > 0 such that 0 < |x − a| < δ makes |f(x) − L| < ε.
+## Rules worth knowing cold
+| Rule | Statement
+| Power | (xⁿ)′ = n xⁿ⁻¹
+| Product | (fg)′ = f′g + fg′
+| Quotient | (f/g)′ = (f′g − fg′) ÷ g²
+| Chain | f(g(x))′ = f′(g(x)) · g′(x)
+| Exponential, log | (eˣ)′ = eˣ, (ln x)′ = 1/x
+| Trig | (sin x)′ = cos x, (cos x)′ = −sin x, (tan x)′ = sec²x
+## What it is for
+| Problem | Tool
+| Best size, cost or angle | Set f′ = 0, then check f″ and the ends
+| 0/0 or ∞/∞ | L'Hôpital: take the derivative of top and bottom
+| Two changing quantities | Related rates, with the chain rule on time
+| A number you can't solve for | Newton's method: x − f(x)/f′(x), repeated
+## Where it breaks
+A function can be continuous and still have no derivative. |x| has a corner at 0. Weierstrass built one with a corner everywhere.
+= f′(x) = lim (h → 0) [f(x + h) − f(x)] ÷ h | Continuous does not imply differentiable. Differentiable does imply continuous.
+? A closed can must hold 330 cm³. What radius uses the least metal?
+- Surface: S = 2πr² + 2πrh, and h = 330 ÷ (πr²). So S = 2πr² + 660 ÷ r.
+- S′ = 4πr − 660 ÷ r² = 0, so r³ = 660 ÷ 4π = 52.5.
+- r = 3.74 cm and h = 7.49 cm. The best can is as tall as it is wide.
+- Real cans are taller, because the lid is thicker and hands have to hold them.
+Q Differentiate sin(3x²). | 6x cos(3x²)
+Q Find the limit of (1 − cos x) ÷ x² as x → 0. | 1/2
+Q Do one step of Newton's method for √2, starting at 1.5 with f = x² − 2. | 1.5 − 0.25 ÷ 3 = 1.41667. The true value is 1.41421.
+S k 2-5-the-precise-definition-of-a-limit ; k 3-6-the-chain-rule ; k 4-7-applied-optimization-problems ; k 4-9-newtons-method
+@ calculus-integrals-and-the-fundamental-theorem | math | College calculus 1 and 2 | Integrals and the fundamental theorem of calculus
+Adding up infinitely many slices sounds impossible. One theorem turns it into two substitutions.
+& The definite integral is a limit of sums of thin rectangles. The <b>fundamental theorem</b> says that this adding up is the reverse of taking slopes. Two ideas that look unrelated turn out to be one.
+## The theorem, both halves
+| Part | Statement
+| 1 | If F(x) = ∫ₐˣ f(t) dt, then F′(x) = f(x)
+| 2 | ∫ₐᵇ f(x) dx = F(b) − F(a), where F′ = f
+## Techniques
+| You see | Try
+| A function and its derivative | Substitution
+| A product, such as x eˣ | By parts: ∫u dv = uv − ∫v du
+| √(a² − x²) | x = a sin θ
+| A fraction of polynomials | Partial fractions
+| Nothing works, such as e^(−x²) | Numbers: Simpson's rule
+## What you can compute
+| Quantity | Integral
+| Area between curves | ∫(top − bottom) dx
+| Volume of a solid turned around the x-axis | ∫π y² dx
+| Arc length | ∫√(1 + y′²) dx
+| Work | ∫F dx
+| Average value | 1 ÷ (b − a) × ∫f dx
+## Going to infinity
+∫₁^∞ 1/x² dx = 1, but ∫₁^∞ 1/x dx has no limit. Spin y = 1/x around the axis from 1 onward and you get a horn with a volume of π and an endless surface. You could fill it with paint but never paint it.
+= ∫ₐᵇ f(x) dx = F(b) − F(a) | f must be continuous on [a, b].
+? How much work does it take to lift a 1 kg mass from the ground to very far away?
+- W = ∫ GMm ÷ r² dr, from R to ∞.
+- = GMm ÷ R = gRm, because g = GM ÷ R².
+- 9.81 × 6.371 × 10⁶ × 1 = 6.25 × 10⁷ J, or 62.5 MJ for each kilogram.
+- Set that equal to ½v² and you get escape velocity, 11.2 km/s.
+Q Find ∫ x eˣ dx. | x eˣ − eˣ + C
+Q Find the average of sin x from 0 to π. | 2/π, about 0.637
+Q Does ∫₀¹ 1/√x dx exist? | Yes. It is 2, even though the function shoots up at 0.
+S k 5-3-the-fundamental-theorem-of-calculus ; k 6-5-physical-applications ; k2 3-1-integration-by-parts ; k2 3-7-improper-integrals
+@ calculus-taylor-series | math | College calculus 2 | Taylor series: turning hard functions into polynomials
+Your calculator does not know what a sine is. It only knows how to add and multiply.
+& Near a point, a smooth function looks like a line. Look closer and it looks like a parabola, then a cubic. A <b>Taylor series</b> carries that on forever by matching every derivative at one point.
+## The ones to remember, around 0
+| Function | Series | Works for
+| eˣ | 1 + x + x²/2! + x³/3! + … | All x
+| sin x | x − x³/3! + x⁵/5! − … | All x
+| cos x | 1 − x²/2! + x⁴/4! − … | All x
+| ln(1 + x) | x − x²/2 + x³/3 − … | −1 < x ≤ 1
+| 1/(1 − x) | 1 + x + x² + … | |x| < 1
+## Will it settle?
+| Test | Use it when
+| Ratio | There are factorials or powers
+| Comparison | It looks like a series you know
+| Integral | Terms come from a falling function
+| Alternating | Signs switch and terms shrink to 0
+## How wrong are you?
+If you stop at degree n, the error is at most M|x − a|ⁿ⁺¹ ÷ (n + 1)!, where M is the largest size of the next derivative in between.
+## A surprise
+Put ix into the series for eˣ and sort the terms. You get e^(ix) = cos x + i sin x. At x = π, that is e^(iπ) + 1 = 0.
+= f(x) = Σ f⁽ⁿ⁾(a) (x − a)ⁿ ÷ n! | Some smooth functions do not equal their own series. e^(−1/x²) at 0 is the classic one.
+? Why can physicists write sin θ ≈ θ for a pendulum, and when does it fail?
+- The next term is θ³/6.
+- At 10° (0.1745 rad), θ³/6 = 0.00089, an error of about 0.5%.
+- At 45° (0.785 rad), it is 0.081, about 11% of sin θ. The simple formula no longer holds.
+Q Use three terms of eˣ to estimate e^0.1. | 1.105. The true value is 1.10517.
+Q What is the radius of convergence of Σ xⁿ/n!? | Infinite.
+Q Find the limit of (sin x − x) ÷ x³ as x → 0. | −1/6
+S k2 6-3-taylor-and-maclaurin-series ; k2 6-4-working-with-taylor-series ; k2 5-6-ratio-and-root-tests
+@ differential-equations | math | College calculus and differential equations | Differential equations: rules that write the future
+You rarely know where something will be. You often know how fast it is changing.
+& A <b>differential equation</b> relates a quantity to its own rate of change. Solving it means finding the function that obeys the rule. One starting value picks out one future.
+## Types you will meet first
+| Type | Form | How to solve
+| Separable | dy/dx = f(x)g(y) | Put y on one side, x on the other, integrate
+| Linear, first order | y′ + P(x)y = Q(x) | Multiply by e^(∫P dx)
+| Second order, constant numbers | ay″ + by′ + cy = 0 | Try e^(rt), solve ar² + br + c = 0
+| None of these | | Step through it by computer: Euler, Runge-Kutta
+## Same equation, different worlds
+| System | Equation | Solution
+| Radioactive decay | N′ = −kN | N₀e^(−kt)
+| Cooling coffee | T′ = −k(T − room) | Falls toward room temperature
+| Limited population | P′ = rP(1 − P/K) | S curve that levels at K
+| Spring with friction | mx″ + cx′ + kx = 0 | See below
+## Three ways a spring stops
+| c² against 4mk | Behavior
+| Less | Swings, and dies out
+| Equal | Fastest return with no swing. Car shocks aim near this
+| More | Creeps back
+## When knowing the rule is not enough
+Some systems, such as weather, are <b>chaotic</b>. A tiny change at the start grows exponentially, so forecasts lose skill after about two weeks no matter how good the computer is.
+= dP/dt = rP(1 − P/K) → P = K ÷ (1 + Ae^(−rt)) | A = (K − P₀) ÷ P₀.
+? A pond has room for 1,000 tilapia. It starts with 100 and r = 0.5 a month. When does it reach 500?
+- A = 900 ÷ 100 = 9.
+- 500 = 1,000 ÷ (1 + 9e^(−0.5t)), so 9e^(−0.5t) = 1.
+- t = ln 9 ÷ 0.5 = 4.39 months.
+- It grows fastest at that moment, which is where a steady harvest takes the most: rK/4 = 125 fish a month.
+Q Solve y′ = 3y with y(0) = 2. | y = 2e^(3t)
+Q Solve y″ + 9y = 0. | y = A cos 3t + B sin 3t
+Q Coffee at 90 °C in a 30 °C room reaches 60 °C in 10 minutes. When is it 45 °C? | 20 minutes. The gap halves every 10 minutes.
+S k2 4-3-separable-equations ; k2 4-4-the-logistic-equation ; k3 7-1-second-order-linear-equations ; k3 7-3-applications
+@ linear-algebra-and-eigenvalues | math | College linear algebra | Linear algebra: vectors, matrices and eigenvalues
+Google began as one very large eigenvector.
+& A matrix is a machine that moves space. It can stretch, turn, shear and flatten, but it keeps lines straight and the origin fixed. Most vectors get knocked off their direction. The few that do not are <b>eigenvectors</b>, and the stretch is the <b>eigenvalue</b>.
+## Ideas in one line each
+| Idea | Meaning
+| Span | Everywhere you can reach by adding multiples of some vectors
+| Independent | None of them is a mix of the others
+| Basis | An independent set that spans the space
+| Rank | How many dimensions are left after the matrix acts
+| Null space | What gets squashed to zero
+| Determinant | How much volume is scaled
+Rank + size of null space = number of columns.
+## Finding eigenvalues
+Solve det(A − λI) = 0. For a 2 × 2 matrix, that is λ² − (trace)λ + (determinant) = 0.
+## Why anyone cares
+| Field | What the eigenvalues tell you
+| Engineering | The frequencies at which a bridge shakes
+| Data | The directions with the most variation (PCA)
+| Ecology | Whether a population grows
+| Quantum physics | The energies you can measure
+| Web search | Which page matters most
+## A word of care
+Not every matrix has enough eigenvectors to form a basis. Symmetric real ones always do, and theirs are at right angles.
+= Av = λv | If λ is the largest in size, Aⁿ stretches almost everything toward its v.
+? Each year, 10% of people in the city move to the province and 20% of those in the province move to the city. Where does it settle?
+- The matrix has rows (0.9, 0.2) and (0.1, 0.8).
+- Trace 1.7, determinant 0.70. λ² − 1.7λ + 0.7 = 0 gives λ = 1 and 0.7.
+- For λ = 1: 0.1c = 0.2p, so c = 2p. Two thirds end up in the city.
+- The difference from that shrinks by 0.7 a year, from any start.
+Q Find the eigenvalues of rows (2, 1) and (1, 2). | 3 and 1
+Q A 3 × 5 matrix has rank 3. How big is its null space? | 2 dimensions
+Q What are the eigenvalues of a 90° turn in the plane? | i and −i. No real vector keeps its direction.
+S w https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html MIT, Gilbert Strang: Introduction to Linear Algebra ; w https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/ MIT OpenCourseWare 18.06: Linear Algebra ; w https://textbooks.math.gatech.edu/ila/ Georgia Tech: Interactive Linear Algebra
+@ statistics-inference-and-bayes | math | College statistics | Statistical inference: confidence intervals, power and Bayes
+A test that is 99% accurate can still be wrong most of the time it says yes.
+& You see a sample and want to know about everyone. Inference is how you say what you learned <b>and</b> how unsure you are.
+## Distributions and when to use them
+| Distribution | Counts or measures | Mean | Variance
+| Binomial | Successes in n tries | np | np(1 − p)
+| Poisson | Rare events in a stretch of time | λ | λ
+| Exponential | Waiting time | 1/λ | 1/λ²
+| Normal | Sums of many small effects | μ | σ²
+## What a 95% interval means
+If you repeated the study many times, about 95% of the intervals would contain the true value. It does not say that this one has a 95% chance.
+## Planning: power
+Power is the chance of catching an effect that is there. It rises with sample size, effect size and a looser α. To compare two means with 80% power at α = 0.05, you need about 16σ² ÷ Δ² in each group.
+## Habits that mislead
+| Habit | Why
+| Testing 20 things and reporting one | One in 20 passes by luck
+| Stopping when p < 0.05 | It inflates false alarms
+| "Not significant" means "no effect" | You may have had too few people
+| Reporting p without the effect size | With a big enough n, tiny effects pass
+= P(A ∣ B) = P(B ∣ A) P(A) ÷ P(B) | Bayes' theorem. The base rate, P(A), matters as much as the test.
+? One in 1,000 people has a disease. A test catches 99% of them and gives a false alarm for 1% of healthy people. You test positive. How likely is it that you have it?
+- Of 100,000 people, 100 are sick and 99 of them test positive.
+- Of the 99,900 healthy, 999 test positive.
+- 99 ÷ (99 + 999) = 9%.
+- A second, independent test would raise it to about 91%.
+Q 40 of 100 people say yes. Give a 95% interval. | 0.40 ± 0.096, or about 30% to 50%
+Q Three quakes a year on average, Poisson. What is the chance of none? | e⁻³, about 5%
+Q How many people in each group to detect half a standard deviation? | About 64, from 16 ÷ 0.25
+S i 8-1-a-single-population-mean-using-the-normal-distribution ; i 4-6-poisson-distribution ; i 9-2-outcomes-and-the-type-i-and-type-ii-errors ; w https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf American Statistical Association: Statement on p-values
+@ classical-mechanics-with-calculus | physics | College physics 1 | Mechanics with calculus: drag, energy and rotation
+High school physics ignores the air. A skydiver can't.
+& F = ma is a differential equation. Once a force depends on speed or place, algebra runs out and calculus takes over.
+## What changes from high school
+| High school | College
+| v = u + at | a = dv/dt, for any force
+| W = Fd | W = ∫F · dr
+| PE = mgh | U = −GMm ÷ r, and F = −dU/dx
+| Στ = Iα for simple shapes | I = ∫r² dm
+| Momentum is conserved | F = dp/dt, even when mass changes
+## Falling with drag
+At high speed, drag is about ½ρC_dAv². The fall ends its speeding up when drag equals weight: v_t = √(2mg ÷ (ρC_dA)). On the way, v = v_t tanh(gt ÷ v_t).
+## Moments of inertia
+| Shape | I about its center
+| Hoop | MR²
+| Solid cylinder | ½MR²
+| Solid sphere | ⅖MR²
+| Thin rod | ML²/12
+| Move the axis by d | Add Md² (parallel axis theorem)
+## Rockets
+With mass streaming out at speed u, momentum gives Δv = u ln(m₀ ÷ m). To reach orbit, with Δv near 9.4 km/s and u near 3.5, m₀/m must be about 15. That is why rockets are mostly fuel.
+## Another way in
+The <b>Lagrangian</b>, L = T − U, gives the same motion from energies alone: d/dt(∂L/∂q̇) = ∂L/∂q. It makes hard problems, such as a double pendulum, much easier to set up.
+= a rolling object: a = g sin θ ÷ (1 + I/MR²) | Mass and radius cancel. Only the shape matters.
+? A hoop, a cylinder and a ball roll down the same ramp without slipping. Who wins?
+- 1 + I/MR² is 2 for the hoop, 1.5 for the cylinder and 1.4 for the ball.
+- So a is 0.50, 0.67 and 0.71 of g sin θ.
+- The ball wins and the hoop is last, whatever they weigh.
+Q Find the terminal speed of an 80 kg skydiver: C_d = 1.0, A = 0.7 m², ρ = 1.2. | About 43 m/s, or 155 km/h
+Q A force F = 3x² N pushes from x = 0 to 2 m. How much work is that? | 8 J
+Q A rod turns about its end, not its center. What is I? | ML²/3
+S u1 6-4-drag-force-and-terminal-speed ; u1 9-7-rocket-propulsion ; u1 10-5-calculating-moments-of-inertia ; u1 11-1-rolling-motion
+@ electromagnetism-maxwells-equations | physics | College physics 2 | Maxwell's equations: all of electricity and magnetism
+Four lines on a page predicted radio, and told Maxwell what light is.
+& Every rule you learned about charge, magnets and circuits is a special case of four equations. They say where fields come from and how changing one makes the other.
+## The four
+| Name | Integral form | In words
+| Gauss | ∮E · dA = Q ÷ ε₀ | Charges make electric field
+| Gauss, magnetism | ∮B · dA = 0 | No one has found a lone magnetic pole
+| Faraday | ∮E · dl = −dΦ_B/dt | A changing magnetic field makes an electric one
+| Ampère-Maxwell | ∮B · dl = μ₀I + μ₀ε₀ dΦ_E/dt | Currents and changing electric fields make magnetic ones
+## Fields from symmetry
+| Source | Field
+| Point or outside a sphere | Q ÷ (4πε₀r²)
+| Long line of charge | λ ÷ (2πε₀r)
+| Large flat sheet | σ ÷ (2ε₀), the same at any distance
+| Long straight wire | B = μ₀I ÷ (2πr)
+| Long coil | B = μ₀nI
+## Maxwell's own piece
+Between the plates of a charging capacitor there is no current, yet the magnetic field is still there. The last term, the <b>displacement current</b>, fixes that. Combine it with Faraday's law in empty space and you get a wave.
+## AC circuits
+| Part | Opposition | Voltage and current
+| Resistor | R | In step
+| Inductor | ωL | Voltage leads by 90°
+| Capacitor | 1 ÷ ωC | Current leads by 90°
+Together: Z = √(R² + (ωL − 1/ωC)²). At ω = 1 ÷ √(LC), they cancel and the circuit rings. That is how a radio picks a station.
+= c = 1 ÷ √(μ₀ε₀) | Two numbers measured with wires and jars give the speed of light.
+? Work out c from μ₀ = 4π × 10⁻⁷ and ε₀ = 8.854 × 10⁻¹² (SI units).
+- μ₀ε₀ = 1.2566 × 10⁻⁶ × 8.854 × 10⁻¹² = 1.1127 × 10⁻¹⁷.
+- Square root: 3.3356 × 10⁻⁹.
+- c = 2.998 × 10⁸ m/s.
+Q Find B at 5 cm from a wire with 10 A. | 4 × 10⁻⁵ T, close to Earth's own field
+Q What L tunes to 1.0 MHz with C = 100 pF? | About 253 μH
+Q What is the electric field inside a metal at rest? | Zero. Charges move until it is.
+S u2 16-1-maxwells-equations-and-electromagnetic-waves ; u2 6-2-explaining-gausss-law ; u2 15-3-rlc-series-circuits-with-ac ; u2 12-5-amperes-law
+@ statistical-mechanics-and-entropy | physics | College thermal physics | Entropy from counting: statistical mechanics
+Time runs forward because there are far more ways to be messy than tidy.
+& A cup of water has about 10²⁵ molecules. Nobody can follow them, so we count possibilities. A <b>microstate</b> is one exact arrangement. A <b>macrostate</b> is what you can see. The one you see is the one with the most ways to happen.
+## Two definitions, one quantity
+| Who | Definition
+| Clausius | dS = δQ_rev ÷ T
+| Boltzmann | S = k_B ln Ω, where Ω is the number of microstates
+## Laws in this language
+| Law | Says
+| Zeroth | Temperature is what becomes equal
+| First | dU = δQ − δW
+| Second | An isolated system moves to where there are more microstates
+| Third | A perfect crystal at 0 K has one arrangement, so S = 0
+## The Boltzmann factor
+At temperature T, a state with energy E is found with a chance in proportion to e^(−E/k_BT). It explains why the air gets thinner with height, why reactions speed up when hot, and how fast molecules move.
+| Speed of a gas molecule | Formula | Nitrogen at 300 K
+| Most likely | √(2k_BT/m) | 422 m/s
+| Average | √(8k_BT/πm) | 476 m/s
+| Root mean square | √(3k_BT/m) | 517 m/s
+## Heat engines and what they can't do
+No engine between T_h and T_c beats the Carnot limit, 1 − T_c/T_h. Real power plants reach a good part of it, not all.
+= S = k_B ln Ω | It is carved on Boltzmann's grave in Vienna.
+? A gas of 1 mole expands freely to twice its volume. How much does its entropy rise?
+- Each molecule has twice as many places to be, so Ω grows by 2^N.
+- ΔS = k_B N ln 2 = R ln 2 = 8.314 × 0.693 = 5.76 J/K.
+- The chance that all of it goes back by luck is 1 in 2^(6 × 10²³). Don't wait.
+Q How many ways can 4 coins show 2 heads, and 4 heads? | 6 and 1
+Q What is the best efficiency between 800 K and 300 K? | 62.5%
+Q How high do you go for air to thin to 1/e? Use k_BT/mg with T = 288 K and m = 4.81 × 10⁻²⁶ kg. | About 8.4 km
+S u2 4-6-entropy ; u2 4-7-entropy-on-a-microscopic-scale ; u2 2-4-distribution-of-molecular-speeds ; u2 4-5-the-carnot-cycle
+@ quantum-mechanics-schrodinger-equation | physics | College modern physics | Quantum mechanics: the Schrödinger equation
+An electron in a box can have some energies and never the ones in between.
+& A particle is described by a <b>wavefunction</b>, ψ. Its square, |ψ|², gives the chance of finding it at each place. The Schrödinger equation says how ψ behaves, as F = ma does for a ball.
+## The rules, briefly
+| Rule | Means
+| State | ψ holds everything that can be known
+| Measurement | You get one of a set of allowed values
+| Chances | |ψ|² per unit of length
+| After measuring | The state is the one you found
+| Uncertainty | Δx Δp ≥ ħ ÷ 2
+## A box
+Trap a particle between two walls. ψ must be zero at both, so only whole numbers of half waves fit: E_n = n²h² ÷ (8mL²). Nothing about energy was forced to be discrete. The walls did it.
+| System | Energies
+| Box | n²h² ÷ (8mL²)
+| Spring (harmonic oscillator) | (n + ½)hf, never zero
+| Hydrogen | −13.6 eV ÷ n²
+## Four numbers for an electron
+| Number | Values | Sets
+| n | 1, 2, 3, … | Energy, size
+| ℓ | 0 to n − 1 | Shape: s, p, d, f
+| m_ℓ | −ℓ to ℓ | Direction
+| m_s | ±½ | Spin
+No two electrons in an atom share all four. That one rule, <b>Pauli's exclusion</b>, builds the periodic table.
+## Tunneling
+ψ does not drop to zero at a wall it can't climb. It fades. If the wall is thin, a particle can appear on the other side. The Sun shines because of it, and flash memory depends on it.
+= −(ħ² ÷ 2m) ψ″ + Vψ = Eψ | One dimension, not changing with time.
+? What color of light lifts an electron from n = 1 to 2 in a box 1.0 nm long?
+- E₁ = h² ÷ (8mL²) = (6.626 × 10⁻³⁴)² ÷ (8 × 9.109 × 10⁻³¹ × 10⁻¹⁸) = 6.02 × 10⁻²⁰ J, or 0.376 eV.
+- ΔE = (4 − 1) × 0.376 = 1.13 eV.
+- λ = 1240 ÷ 1.13 = about 1,100 nm, in the infrared. A smaller box shifts it to visible light, and that is how quantum dots get their colors.
+Q How much energy frees an electron from hydrogen's n = 2 level? | 3.4 eV
+Q How many electrons fit in n = 3? | 18
+Q An electron is known to within 0.1 nm. What is its smallest speed uncertainty? | About 5.8 × 10⁵ m/s
+S u3 7-3-the-schrodinger-equation ; u3 7-4-the-quantum-particle-in-a-box ; u3 7-6-the-quantum-tunneling-of-particles-through-potential-barriers ; u3 8-1-the-hydrogen-atom
+@ chemical-thermodynamics-and-equilibrium | chemistry | College general and physical chemistry | Chemical thermodynamics: free energy and equilibrium
+Diamonds are not forever. Thermodynamics says they should turn into graphite. Kinetics says not in your lifetime.
+& <b>Gibbs free energy</b> tells you which way a reaction can go at constant temperature and pressure. It says nothing about how fast.
+## The web of relations
+| Relation | Connects
+| ΔG = ΔH − TΔS | Heat and disorder
+| ΔG = ΔG° + RT ln Q | Standard values and your real mix
+| ΔG° = −RT ln K | Free energy and equilibrium
+| ΔG° = −nFE° | Free energy and voltage
+| ln(K₂/K₁) = −(ΔH°/R)(1/T₂ − 1/T₁) | How K moves with temperature (van 't Hoff)
+## Signs
+| ΔH | ΔS | Goes forward
+| − | + | At every temperature
+| − | − | When it is cold enough
+| + | + | When it is hot enough
+| + | − | Never on its own
+## Coupling
+Cells run reactions that would not go alone by tying them to ATP. ATP splitting gives ΔG°′ of about −30.5 kJ/mol, and about −50 in a real cell, because Q is far from equilibrium.
+## Real solutions
+Ions crowd each other, so chemists use <b>activity</b>, not concentration. In seawater, that changes answers a great deal.
+= ΔG° = −RT ln K | At 25 °C, every 5.7 kJ/mol changes K by a factor of 10.
+? N₂ + 3H₂ ⇌ 2NH₃ has ΔH° = −92.2 kJ and ΔS° = −198.7 J/K. Find K at 298 K, and the temperature where K = 1.
+- ΔG° = −92.2 − 298(−0.1987) = −33.0 kJ.
+- ln K = 33,000 ÷ (8.314 × 298) = 13.3, so K = about 6 × 10⁵.
+- K = 1 when T = ΔH ÷ ΔS = 92,200 ÷ 198.7 = 464 K, if the two stay constant.
+- Factories run hotter than that and pay for it with pressure, because a cold reaction is too slow.
+Q A cell with n = 2 has E° = 1.10 V. Find ΔG°. | −212 kJ/mol
+Q K = 1 × 10⁻⁵ at 298 K. Find ΔG°. | +28.5 kJ/mol
+Q Q is smaller than K. Which way does the reaction go? | Forward. ΔG = RT ln(Q/K) is negative.
+S c 16-4-free-energy ; c 17-4-potential-free-energy-and-equilibrium ; c 13-3-shifting-equilibria-le-chateliers-principle
+@ chemical-kinetics-rate-laws | chemistry | College general chemistry | Chemical kinetics: rate laws, half-life and Arrhenius
+You can't read a rate law off a balanced equation. You have to go to the lab.
+& Rate = k[A]ᵐ[B]ⁿ. The powers come from experiments, because the overall equation hides the steps that really happen.
+## Integrated rate laws
+| Order | Law | Straight-line plot | Half-life
+| 0 | [A] = [A]₀ − kt | [A] against t | [A]₀ ÷ 2k
+| 1 | ln[A] = ln[A]₀ − kt | ln[A] against t | 0.693 ÷ k, constant
+| 2 | 1/[A] = 1/[A]₀ + kt | 1/[A] against t | 1 ÷ (k[A]₀)
+## Mechanisms
+A mechanism is a list of single steps that add to the overall reaction. The slowest step sets the rate. If a short-lived substance builds up and disappears at the same speed, use the <b>steady-state</b> approximation.
+## Temperature
+k = A e^(−Ea/RT). Plot ln k against 1/T and the slope is −Ea/R.
+## What a catalyst does
+It offers another path with a lower Ea. It speeds both directions equally, so K does not change.
+| Kind | Example
+| Same phase | Chlorine atoms breaking ozone
+| Different phase | Platinum in a car's exhaust
+| Enzyme | Catalase
+= ln(k₂/k₁) = −(Ea/R)(1/T₂ − 1/T₁) | Use kelvin and joules.
+? A reaction doubles its rate from 25 to 35 °C. Find Ea.
+- ln 2 = 0.693. 1/298 − 1/308 = 1.0895 × 10⁻⁴.
+- Ea = 0.693 × 8.314 ÷ 1.0895 × 10⁻⁴ = 52,900 J/mol, about 53 kJ/mol.
+- "Doubles every 10 degrees" is true only for reactions near this value.
+Q k = 0.0200 s⁻¹, first order. Find the half-life. | 34.7 s
+Q Doubling [A] makes the rate 4 times faster, and doubling [B] does nothing. Write the rate law. | Rate = k[A]²
+Q A first-order drug has a 6-hour half-life. How much is left after a day? | 1/16, about 6%
+S c 12-4-integrated-rate-laws ; c 12-5-collision-theory ; c 12-6-reaction-mechanisms ; c 12-7-catalysis
+@ molecular-orbital-theory | chemistry | College inorganic chemistry | Molecular orbitals: why oxygen sticks to a magnet
+Pour liquid oxygen between strong magnets and it hangs there. Lewis structures can't tell you why.
+& In <b>molecular orbital theory</b>, electrons belong to the whole molecule. Atomic orbitals combine as waves. When they add, you get a <b>bonding</b> orbital of lower energy. When they cancel, you get an <b>antibonding</b> one, marked with *.
+## Three theories of bonding
+| Theory | Good at | Weak at
+| VSEPR | Shapes | Energies, magnetism
+| Valence bond, hybrid orbitals | Organic structures | Shared electrons over many atoms
+| Molecular orbital | Magnetism, color, spectra | Quick sketches
+## Hybrid orbitals
+| Groups around the atom | Hybrid | Angle | Example
+| 2 | sp | 180° | CO₂
+| 3 | sp² | 120° | Ethene
+| 4 | sp³ | 109.5° | Methane
+## Filling O₂
+For O₂ and F₂ the order is σ2s, σ*2s, σ2p, π2p (two), π*2p (two), σ*2p. Oxygen has 12 valence electrons. The last two go into the two π* orbitals, one each, with the same spin. Two unpaired electrons make it magnetic.
+| Molecule | Bond order | Unpaired | Bond energy (kJ/mol)
+| N₂ | 3 | 0 | 945
+| O₂ | 2 | 2 | 498
+| F₂ | 1 | 0 | 159
+| He₂ | 0 | 0 | It does not form an ordinary bond
+## Color
+The gap between the highest filled orbital and the lowest empty one sets what light is absorbed. Long chains of alternating double bonds have a small gap. That is why carotene is orange.
+= bond order = (bonding − antibonding) ÷ 2 | Higher means shorter and stronger.
+? Is O₂⁺ more tightly bound than O₂?
+- O₂ has 8 bonding and 4 antibonding electrons: (8 − 4) ÷ 2 = 2.
+- O₂⁺ loses one from π*: (8 − 3) ÷ 2 = 2.5.
+- Yes. Taking an electron away makes the bond stronger.
+Q Find the bond order of He₂⁺. | 1/2. It exists, weakly.
+Q What is the hybrid of carbon in ethyne, C₂H₂? | sp
+Q Is N₂ attracted to a magnet? | No. It has no unpaired electrons.
+S c 8-2-hybrid-atomic-orbitals ; c 8-4-molecular-orbital-theory
+@ organic-reaction-mechanisms | chemistry | College organic chemistry | Organic mechanisms: SN1, SN2, E1 and E2
+Organic chemistry is not a thousand reactions to memorize. It is electrons moving from where they are rich to where they are poor.
+& A curved arrow shows a <b>pair</b> of electrons moving. A <b>nucleophile</b> gives a pair. An <b>electrophile</b> accepts it. Most of first-year organic is deciding who is who.
+## Swap or eliminate
+| | SN2 | SN1 | E2 | E1
+| Steps | 1 | 2 | 1 | 2
+| Rate depends on | Both | Only the substrate | Both | Only the substrate
+| Likes | Methyl, primary carbon | Tertiary | Strong base | Tertiary, heat
+| Nucleophile or base | Strong nucleophile | Weak is fine | Strong, often bulky base | Weak base
+| Solvent | Polar aprotic (acetone, DMSO) | Polar protic (water, alcohol) | Varies | Polar protic
+| Shape | Flips | Mixed | H and leaving group opposite | Mixed
+## Why tertiary carbons go through SN1
+Their carbocation is steadier, because nearby C–H bonds share electrons with the empty orbital. The same crowding blocks a nucleophile from behind, so SN2 fails.
+## Mirror molecules
+A carbon with four different groups is <b>chiral</b>. The two forms can act differently in the body, because receptors are chiral too. Name them R or S: rank the groups by atomic number, point the lowest away, and read the turn.
+## Aromatic rings
+Benzene is flat, in a ring, with 4n + 2 shared electrons (6). It gives up that stability only briefly, so it swaps groups instead of adding them.
+= electrons flow from nucleophile to electrophile | Arrows start at electrons, never at an atom without them.
+? 1-bromobutane with sodium iodide in acetone. What happens?
+- Primary carbon, strong nucleophile that is a weak base, polar aprotic solvent: SN2.
+- Iodide attacks from behind and bromide leaves, giving 1-iodobutane.
+- NaBr does not dissolve in acetone. It falls out as a solid, and that pulls the reaction forward.
+Q (CH₃)₃CBr in water: SN1 or SN2? | SN1
+Q (S)-2-bromobutane reacts by SN2 with a group that keeps the ranking order. What is the product? | (R), because the shape flips
+Q Is a flat ring with 4 shared electrons aromatic? | No. 4 does not fit 4n + 2.
+S o 11-2-the-sn2-reaction ; o 11-4-the-sn1-reaction ; o 11-7-elimination-reactions-zaitsevs-rule ; o 5-5-sequence-rules-for-specifying-configuration
+@ biochemistry-enzyme-kinetics | biology | College biochemistry | Enzyme kinetics: Michaelis-Menten and inhibition
+Two numbers describe an enzyme well enough to design a drug against it.
+& An enzyme binds its substrate, then turns it into product: E + S ⇌ ES → E + P. Add more substrate and the speed rises, then levels off, because every enzyme is busy.
+## The two numbers
+| Number | Means
+| V_max | Top speed with all enzyme busy = k_cat[E]
+| K_M | Substrate level that gives half of V_max
+k_cat ÷ K_M says how good an enzyme is. The best, such as catalase and acetylcholinesterase, come close to the limit set by how fast molecules can meet, about 10⁸ to 10⁹ M⁻¹s⁻¹.
+## Kinds of inhibitors
+| Kind | Binds | V_max | Apparent K_M
+| Competitive | Active site | Same | Up
+| Uncompetitive | Only ES | Down | Down
+| Pure noncompetitive | E and ES equally | Down | Same
+| Irreversible | For good, as aspirin does | Down | Depends
+Enough substrate can beat a competitive inhibitor. It can't beat the others.
+## Reading the lines
+Plot 1/v against 1/[S] and you get a line: slope K_M/V_max, crossing at 1/V_max. It is easy to read and bad for errors, so fit the curve itself with a computer.
+## When the curve is an S
+Hemoglobin and many control enzymes work in teams. Binding one makes the next easier. The Hill equation describes it. For hemoglobin, n is about 2.8.
+= v = V_max[S] ÷ (K_M + [S]) | It assumes steady state, little product and much more substrate than enzyme.
+? An enzyme has V_max = 100 μM/s and K_M = 50 μM. Find v at 10, 50 and 500 μM.
+- 10: 1,000 ÷ 60 = 16.7 μM/s.
+- 50: 5,000 ÷ 100 = 50 μM/s, half, as the definition says.
+- 500: 50,000 ÷ 550 = 90.9 μM/s. Ten times K_M is still not full speed.
+Q What [S] gives 80% of V_max? | 4 K_M
+Q A drug raises K_M and leaves V_max alone. What kind is it? | Competitive
+Q V_max is 200 μM/s with 0.01 μM enzyme. Find k_cat. | 20,000 each second
+S b 6-5-enzymes ; w https://www.ncbi.nlm.nih.gov/books/NBK22530/ NCBI Bookshelf, Biochemistry (Berg): Enzymes can be inhibited
+@ molecular-biology-gene-regulation | biology | College molecular biology | Gene regulation: how a cell decides what to be
+Your neurons and your liver cells carry the same DNA. The difference is what they read.
+& Cells save energy by making only what they need. Control happens at every step from DNA to finished protein, but the first switch, starting transcription, matters most.
+## The lac operon in <i>E. coli</i>
+| Lactose | Glucose | Repressor | CAP helper | Genes
+| No | Yes | On DNA | Off | Off
+| No | No | On DNA | Bound | Off
+| Yes | Yes | Released | Off | Low
+| Yes | No | Released | Bound | High
+The cell eats glucose first and lactose only when it must. Two signals, one decision.
+## In cells with a nucleus
+| Level | How
+| Chromatin | Acetyl groups on histones loosen it. Methyl groups on DNA usually silence it
+| Transcription | Factors bind enhancers, sometimes far away, and DNA loops
+| Splicing | One gene, many mRNAs. The human genome has about 20,000 protein-coding genes and far more proteins
+| mRNA | MicroRNAs block it or mark it for destruction
+| Protein | Tags such as phosphate switch it, and ubiquitin sends it to be broken down
+## Tools
+| Tool | Tells you
+| RT-qPCR | How much of one mRNA there is
+| RNA-seq | All of them, even cell by cell
+| Western blot | One protein
+| ChIP-seq | Where a protein sits on DNA
+| CRISPR | What breaks when you cut a gene
+## When control fails
+Many cancers come from it: a gas pedal stuck down (<b>oncogene</b>, such as <i>RAS</i>) or broken brakes (<b>tumor suppressor</b>, such as <i>TP53</i>). Usually, one bad copy is enough for the first kind and both copies must fail for the second.
+= fold change = 2^(−ΔΔCt) | In qPCR, one cycle earlier means twice as much starting material.
+? A gene's Ct is 24 in treated cells and 27 in control. A reference gene is 18 in both. What changed?
+- ΔCt treated = 6. ΔCt control = 9.
+- ΔΔCt = −3.
+- 2³ = 8 times more mRNA after treatment.
+Q <i>E. coli</i> can't make a working repressor. What happens to the lac genes? | They stay on without lactose, and are high when glucose is absent.
+Q Does methylating a gene's promoter usually turn it up or down? | Down
+Q A repressor-binding site on DNA is lost on one plasmid copy only. Which genes are affected? | Only those on the same piece of DNA. It acts in cis.
+S b 16-2-prokaryotic-gene-regulation ; b 16-3-eukaryotic-epigenetic-gene-regulation ; b 16-4-eukaryotic-transcription-gene-regulation ; b 16-7-cancer-and-gene-regulation
+@ population-genetics-and-selection | biology | College evolution and genetics | Population genetics: selection, drift and gene flow
+Evolution has an equation, and it fits on one line.
+& Start with a world where nothing happens: random mating, no selection, mutation, migration or luck. Allele shares then stay still (<b>Hardy-Weinberg</b>). Each broken assumption is a force you can measure.
+## The forces
+| Force | Change in one generation
+| Selection against a recessive | Δq = −spq² ÷ (1 − sq²)
+| Mutation from A to a, at rate u | Δp = −up
+| Migration at rate m | Δp = m(p_migrants − p)
+| Drift | Random, variance pq ÷ 2N_e
+## Selection or luck?
+Selection wins when 4N_e s is much larger than 1. In small groups, even a harmful allele can become the only one. A new neutral mutation has a 1 in 2N chance of doing so, and takes about 4N_e generations when it does.
+## Balance
+| Case | Settles at
+| Harmful recessive, new mutations | q = √(u/s)
+| Heterozygote is best | q = s₁ ÷ (s₁ + s₂), where s₁ is against AA and s₂ against aa
+The second one explains sickle cell: one copy protects against severe malaria.
+## How we see it today
+F_ST compares groups: 0 is mixed, 1 is fully separate. Among people, it is about 0.1 to 0.15, so most human variation is found <b>within</b> any population.
+= Δp = pq[p(w₁₁ − w₁₂) + q(w₁₂ − w₂₂)] ÷ w̄ | w is the fitness of each genotype and w̄ is their average.
+? In a malaria zone, AA has fitness 0.89, AS has 1.0 and SS has 0.2. What share of alleles is S?
+- s₁ = 0.11 and s₂ = 0.80.
+- q = 0.11 ÷ 0.91 = 0.12.
+- So 2pq = 21% are carriers and about 1.5% are born with sickle cell disease. Those shares are close to what is seen in parts of Africa.
+Q A disease hits 1 in 10,000 and is recessive. What share are carriers? | About 2%
+Q N_e = 50. What is the drift variance if p = 0.5? | 0.0025
+Q Why is it so hard to remove a rare recessive allele by selection? | Nearly all copies hide in healthy carriers.
+S b 19-2-population-genetics ; b 19-3-adaptive-evolution ; b 19-1-population-evolution
+@ physiology-membrane-potential | anatomy | College physiology | Membrane potential: Nernst, Goldman and the nerve impulse
+Every thought you have is sodium falling through a hole.
+& Pumps keep potassium high inside a neuron and sodium high outside. Open a channel for one ion and it runs down its slope until the voltage it builds stops it. That voltage is its <b>Nernst potential</b>.
+## Typical mammal neuron
+| Ion | Inside (mM) | Outside (mM) | Nernst at 37 °C
+| K⁺ | 140 | 5 | −89 mV
+| Na⁺ | 15 | 145 | +61 mV
+| Cl⁻ | 10 | 110 | −64 mV
+| Ca²⁺ | 0.0001 | 2 | +132 mV
+## Many ions at once
+The <b>Goldman equation</b> weighs each one by how easily it crosses. At rest, potassium leaks most, so the cell sits near −70 mV, close to potassium but not at it.
+## One impulse, step by step
+| Phase | Channels | Voltage heads to
+| Rising | Na⁺ open | +61
+| Falling | Na⁺ plug, K⁺ open | −89
+| Undershoot | K⁺ slow to close | −89
+| Rest | Leaks, and the pump over time | −70
+The <b>refractory period</b>, when sodium channels are plugged, keeps the signal going one way.
+## Faster wires
+| Way | Speed grows with
+| Thicker axon (squid) | About √diameter
+| Myelin (you) | About diameter, so thin fibers can be fast
+## In the clinic
+Local anesthetics block sodium channels. Pufferfish poison does too. High potassium in the blood pushes rest closer to threshold and can stop the heart.
+= E = (RT/zF) ln([out]/[in]) = (61.5 ÷ z) log₁₀([out]/[in]) mV | At 37 °C.
+? Blood potassium rises from 5 to 10 mM. What happens to E_K?
+- Before: 61.5 × log(5/140) = −89 mV.
+- After: 61.5 × log(10/140) = −70.5 mV.
+- The resting voltage drifts up. Many sodium channels plug and stay plugged, so the heart's signal weakens and its rhythm can fail.
+Q Find the Nernst potential for Na⁺ with 150 outside and 15 inside. | +61.5 mV
+Q How many ions does the Na⁺/K⁺ pump move for each ATP? | 3 Na⁺ out and 2 K⁺ in
+Q A drug opens only Cl⁻ channels. Does the cell fire more or less easily? | Less. It holds the voltage near −64 to −70 mV.
+S a 12-4-the-action-potential ; b 35-2-how-neurons-communicate ; w https://www.ncbi.nlm.nih.gov/books/NBK538338/ NCBI Bookshelf, StatPearls: Physiology, resting potential
+@ physiology-blood-flow-and-the-kidney | anatomy | College physiology | Blood flow, pressure and kidney filtration
+Narrow an artery by half and its flow does not halve. It drops to one sixteenth.
+& Blood flow follows a rule like Ohm's law: flow = pressure difference ÷ resistance. Resistance depends on the vessel's radius to the fourth power, so tiny muscles in tiny arteries control nearly everything.
+## The parallel with circuits
+| Circuit | Circulation
+| Voltage | Pressure difference
+| Current | Cardiac output
+| Resistance | Vessel resistance
+| Branches | Organs, in parallel
+## Heart as a pump
+| Quantity | Rest | Hard exercise, trained
+| Heart rate | 70 | 190
+| Stroke volume | 70 mL | 160 mL
+| Output | 4.9 L/min | About 30 L/min
+The <b>Frank-Starling</b> law: the more the heart fills, the harder it squeezes. That keeps left and right in balance without any nerve.
+## In a capillary
+Fluid moves by the balance of pressure and protein pull: J = K[(P_c − P_i) − σ(π_c − π_i)]. Low blood protein, or high vein pressure, and ankles swell.
+## In the kidney
+| Measure | Formula
+| Clearance of X | C = U × V ÷ P
+| Filtration rate (GFR) | Clearance of something filtered and not reabsorbed, such as inulin
+| Filtered load | GFR × P
+| Reabsorbed | Filtered load − U × V
+U is the level in urine, P in plasma and V the urine flow.
+= Q = πΔP r⁴ ÷ (8ηL) | Poiseuille's law, for smooth flow in a stiff tube. Real blood is only roughly like this.
+? Urine creatinine is 100 mg/dL, plasma 1.0 mg/dL and urine flow 1.1 mL/min. Estimate GFR.
+- C = 100 × 1.1 ÷ 1.0 = 110 mL/min.
+- That is in the normal range for a young adult. Creatinine is secreted a little, so this reads slightly high.
+Q A vessel's radius shrinks 20%. What share of flow is left, at the same pressure? | 0.8⁴ = 41%
+Q Mean pressure is 93 mmHg, vein pressure 3 and output 5 L/min. Find total resistance. | 18 mmHg·min/L
+Q Plasma glucose is 400 mg/dL, GFR 125 mL/min, and the most that can be reabsorbed is 375 mg/min. How much spills into urine? | 125 mg/min, from 500 − 375
+S a 20-2-blood-flow-blood-pressure-and-resistance ; a 19-4-cardiac-physiology ; a 25-5-physiology-of-urine-formation
+@ geophysics-isostasy-and-seismic-waves | geology | College geophysics | Geophysics: isostasy, gravity and seismic waves
+Mountains float. Scrape off the top and the rest rises.
+& Over thousands of years, the mantle flows. Crust sits on it like wood on water: thick or light crust stands high, with a deep root below. This balance is <b>isostasy</b>.
+## Two models
+| Model | Says mountains are high because
+| Airy | The crust is thicker there
+| Pratt | The rock is less dense there
+Real places mix the two. Stiff plates also bend under loads such as volcanoes and ice.
+## Wave speeds
+| Wave | Speed
+| P | √((K + 4G/3) ÷ ρ)
+| S | √(G ÷ ρ)
+K resists squeezing and G resists shearing. A liquid has G = 0, so there are no S waves. Speeds rise with depth because K and G grow faster than density does.
+## How we see inside
+| Method | Finds
+| Refraction | Layer depth, such as the Moho
+| Reflection | Fine layers, oil and gas
+| Tomography | Hot and cold mantle, sinking slabs
+| Free oscillations | Whole-Earth density
+| Gravity | Dense or missing mass
+## Size of an earthquake
+Moment M₀ = G × area × slip. Magnitude M_w = ⅔(log₁₀ M₀ − 9.1), in newton meters.
+= root = height × ρ_crust ÷ (ρ_mantle − ρ_crust) | Airy model. With 2.8 and 3.3, the root is 5.6 times the height.
+? A fault 100 km by 20 km slips 3 m. With G = 3 × 10¹⁰ Pa, find the magnitude.
+- M₀ = 3 × 10¹⁰ × 2 × 10⁹ × 3 = 1.8 × 10²⁰ N·m.
+- log₁₀ = 20.26. M_w = ⅔ × 11.16 = 7.4.
+- Double the slip and it is only 7.6. The scale hides how large the difference is.
+Q How deep is the root below a 4 km mountain? | About 22 km, with the numbers above
+Q Erosion removes 1 km of rock. How much lower does the top get, at balance? | About 0.15 km, from 1 − 2.8/3.3
+Q K = 1.3 × 10¹¹, G = 8 × 10¹⁰, ρ = 3,300. Find the P speed. | About 8.5 km/s
+S w https://pubs.usgs.gov/gip/interior/ USGS: The Interior of the Earth ; w https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity USGS: Magnitude, energy release and shaking ; w https://opentextbc.ca/physicalgeology2ed/chapter/9-4-isostasy/ Physical Geology, BCcampus: Isostasy
+@ geochemistry-isochron-dating | geology | College geochemistry | Isochron dating: finding an age without knowing the start
+How do you read a clock if nobody wrote down when it started?
+& Simple dating assumes a rock began with none of the daughter isotope. Usually that is false. The <b>isochron</b> method avoids the guess by using several minerals from the same rock.
+## How it works
+When magma cools, every mineral takes strontium with the same ⁸⁷Sr/⁸⁶Sr, but different amounts of rubidium. ⁸⁷Rb then decays to ⁸⁷Sr. Minerals with more rubidium gain more. Plot the ratios and they fall on a line. Its slope gives the age. Where it crosses the axis is the starting ratio you never had to assume.
+## Systems and what they are for
+| System | Half-life (years) | Good for
+| U-Pb in zircon | 4.47 billion and 704 million | The oldest crust, precise ages
+| Rb-Sr | 49.6 billion | Old igneous and metamorphic rock
+| Sm-Nd | 106 billion | Mantle history, meteorites
+| K-Ar and Ar-Ar | 1.25 billion | Volcanic layers
+| C-14 | 5,730 | Up to about 50,000 years
+| Be-10 | 1.39 million | How long a surface was exposed
+## Check the clock
+Uranium gives two clocks in one crystal. If both agree, the point lies on a curve called <b>concordia</b>. If lead leaked out, the points fall on a line that crosses the curve twice: often once at formation and once at the disturbance.
+## What can go wrong
+Reheating resets it. Weathering adds or removes atoms. Mixing two sources can draw a false line. That is why geologists report several methods and an error.
+= (⁸⁷Sr/⁸⁶Sr) = (⁸⁷Sr/⁸⁶Sr)₀ + (⁸⁷Rb/⁸⁶Sr)(e^(λt) − 1) | y = b + mx. The slope is e^(λt) − 1.
+? An isochron has a slope of 0.0660, and λ = 1.397 × 10⁻¹¹ per year. How old is the rock?
+- e^(λt) = 1.0660.
+- t = ln(1.0660) ÷ λ = 0.0639 ÷ 1.397 × 10⁻¹¹.
+- t = 4.57 billion years. A slope like this is what meteorites give.
+Q A zircon has ²⁰⁶Pb/²³⁸U = 0.50. With λ = 1.551 × 10⁻¹⁰, how old is it? | About 2.61 billion years
+Q The slope is zero. What does that tell you? | The rock is very young, or was just reset.
+Q Why is zircon so useful? | It takes in uranium but rejects lead when it forms, and it is very tough.
+S w https://pubs.usgs.gov/gip/geotime/radiometric.html USGS: Radiometric time scale ; w https://pubs.usgs.gov/gip/geotime/age.html USGS: Age of the Earth ; w https://www.nps.gov/subjects/geology/radiometric-age-dating.htm National Park Service: Radiometric dating
+@ marine-geology-and-sediments | geology | College marine geology | Marine geology: what seafloor mud remembers
+A few meters of mud from the deep sea can hold a million years of climate.
+& Sediment falls everywhere in the ocean, but not the same kind or at the same speed. Read the layers and you can tell where the coast was, how warm the water was and which way the currents ran.
+## What covers the seafloor
+| Kind | From | Where | Speed, for each 1,000 years
+| Terrigenous | Land, by rivers | Near coasts | Centimeters to meters
+| Calcareous ooze | Shells of tiny plankton | Shallower than the CCD | 1 to 3 cm
+| Siliceous ooze | Diatoms, radiolarians | Under rich surface water | Under 1 to 1 cm
+| Red clay | Wind dust | Deepest places | About 0.1 cm
+The <b>carbonate compensation depth</b>, about 4 to 5 km, is where shells dissolve as fast as they arrive. Below it, there is no chalky mud.
+## Sinking
+Small grains follow Stokes' law. A sand grain of 0.2 mm takes days to reach 4 km, but clay would take decades or more alone. Much of it falls faster because animals pack it into pellets and clumps.
+## Fast flows
+Earthquakes and floods set off <b>turbidity currents</b>, underwater avalanches of mud. Each leaves a layer that goes from coarse to fine. In 1929, one near Newfoundland broke telegraph cables one after another, which let scientists work out its speed.
+## Reading climate
+| Clue | Tells you
+| δ¹⁸O in shells | Ice on land and temperature
+| Mg/Ca | Temperature
+| Kinds of foraminifera | Warm or cold water, depth
+| Grain size | Current strength
+| Magnetic reversals | Age
+= w = (ρ_s − ρ_f) g d² ÷ (18μ) | Stokes' law, for small round grains (under about 0.1 mm) in calm water.
+? How long does a 2 μm clay grain take to sink 4,000 m? Use Δρ = 1,600 kg/m³ and μ = 1.4 × 10⁻³ Pa·s.
+- w = 1,600 × 9.81 × (2 × 10⁻⁶)² ÷ (18 × 1.4 × 10⁻³) = 2.5 × 10⁻⁶ m/s.
+- t = 4,000 ÷ 2.5 × 10⁻⁶ = 1.6 × 10⁹ s, about 51 years.
+- Yet clay is often found under the waters it came from. Pellets explain why.
+Q A core has 6 m of ooze laid down at 2 cm in 1,000 years. How much time is that? | 300,000 years
+Q Grains twice as wide sink how many times faster, in Stokes' law? | 4
+Q You find chalky ooze under red clay at 5,500 m. What happened? | The seafloor was once above the CCD. It cooled, sank and moved away from the ridge.
+S w https://oceanexplorer.noaa.gov/ NOAA Ocean Exploration ; w https://opentextbc.ca/physicalgeology2ed/chapter/18-3-sea-floor-sediments/ Physical Geology, BCcampus: Sea-floor sediments ; w https://rwu.pressbooks.pub/webboceanography/chapter/12-6-sediment-distribution/ Introduction to Oceanography, Webb: Sediment distribution
+@ astrophysics-stellar-structure | astronomy | College astrophysics | Stellar structure: how a star holds itself up
+The middle of the Sun is about 15 million degrees, and you can estimate that with a pencil.
+& A star is a ball of gas in balance. At every depth, pressure has to carry the weight of everything above. From that, plus how gas behaves and how energy moves, you get almost the whole life of a star.
+## The four equations
+| Idea | Equation
+| Mass | dm/dr = 4πr²ρ
+| Balance | dP/dr = −Gmρ ÷ r²
+| Energy made | dL/dr = 4πr²ρε
+| Energy carried | dT/dr, by radiation or by convection
+## Why the Sun shines so slowly
+Protons repel, and even at 15 million K they rarely get close enough. Quantum tunneling lets a few through. The first step also needs the weak force, so a proton waits billions of years on average. That is why the Sun has lasted.
+| Path | Runs in | Depends on temperature
+| Proton-proton chain | The Sun and smaller | About T⁴
+| CNO cycle | Heavier than about 1.3 Suns | About T¹⁷
+## Scaling laws
+| Relation | For
+| L ∝ M^3.5 | Main sequence stars
+| Lifetime ∝ M ÷ L ∝ M^(−2.5) | Same
+| L = 4πR²σT⁴ | Any star
+## Endings
+Without fusion, electrons that refuse to share a state hold a white dwarf up, but only to about <b>1.4 Suns</b>, the Chandrasekhar limit. Above it, neutrons do the job, to roughly 2 to 3 Suns. Beyond that, nothing known stops it.
+= R_s = 2GM ÷ c² | The size of a black hole. About 3 km for each Sun of mass.
+? Estimate the temperature at the center of the Sun.
+- Balance roughly gives P_c ~ GMρ/R, and the gas law gives P_c = ρk_BT ÷ (0.6 m_p).
+- So T ~ 0.6 GMm_p ÷ (k_BR).
+- = 0.6 × 6.67 × 10⁻¹¹ × 1.99 × 10³⁰ × 1.67 × 10⁻²⁷ ÷ (1.38 × 10⁻²³ × 6.96 × 10⁸) = 1.4 × 10⁷ K.
+- Detailed models say 1.57 × 10⁷. The rough answer being this close is partly luck.
+Q A star has 4 times the Sun's temperature and the same radius. How many times brighter is it? | 256
+Q How wide is a black hole of 10 Suns? | About 59 km across
+Q The Sun gives off 3.83 × 10²⁶ W. How much mass does it lose each second? | About 4.3 × 10⁹ kg
+S s 16-3-the-solar-interior-theory ; s 16-2-mass-energy-and-the-theory-of-relativity ; s 23-1-the-death-of-low-mass-stars ; s 24-5-black-holes
+@ cosmology-expansion-and-dark-energy | astronomy | College astrophysics | Cosmology: the Friedmann equation and dark energy
+One equation holds the past and the future of everything, and we don't know what most of it is made of.
+& Assume the universe looks the same from everywhere and in every direction. Put that into general relativity, and what is left is one function of time, the <b>scale factor</b> a(t). Today a = 1. Light that left when a was 0.5 arrives with its wavelength doubled.
+## What dilutes, and how
+| Stuff | Density falls as | Ruled
+| Radiation | a⁻⁴ | The first 50,000 years or so
+| Matter | a⁻³ | Until about 5 billion years ago, when the balance shifted
+| Dark energy | Does not change, as far as we can tell | Now
+## Today's recipe
+| Part | Share | How we know
+| Dark energy | 68 to 69% | Supernovae, galaxy patterns, CMB
+| Dark matter | 26 to 27% | Galaxy spins, lensing, CMB
+| Ordinary matter | 5% | Light elements, CMB
+## Open questions
+| Question | Status
+| How fast is it expanding? | About 67 from the early universe, about 73 from nearby stars. The gap is called the Hubble tension
+| Is dark energy constant? | Recent galaxy surveys hint that it may be changing. Not settled
+| What is dark matter? | No particle found so far
+## Distances get strange
+Redshift gives a. How far that is depends on the whole history of expansion. The edge of what we can see is about 46 billion light-years away, more than 13.8, because space stretched while the light was on its way.
+= (ȧ/a)² = (8πG/3)ρ − kc²/a² + Λc²/3 | 1 + z = 1 ÷ a. In a flat universe, k = 0.
+? What density makes the universe flat, with H₀ = 70 km/s/Mpc?
+- H₀ = 70,000 ÷ 3.086 × 10²² = 2.27 × 10⁻¹⁸ per second.
+- ρ_c = 3H₀² ÷ (8πG) = 3 × 5.15 × 10⁻³⁶ ÷ (1.677 × 10⁻⁹) = 9.2 × 10⁻²⁷ kg/m³.
+- That is about 5.5 hydrogen atoms in each cubic meter.
+Q A galaxy has z = 3. How big was the universe then, compared with now? | 1/4
+Q Estimate the age as 1/H₀, with H₀ = 70. | About 14.0 billion years
+Q How hot was the background light at z = 1,100? | About 3,000 K, from 2.725 × 1,101
+S s 29-1-the-age-of-the-universe ; s 29-2-a-model-of-the-universe ; s 29-5-what-is-the-universe-really-made-of ; w https://science.nasa.gov/universe/overview/ NASA: The universe
+@ orbital-mechanics | astronomy | College physics and astronomy | Orbital mechanics: transfers, energy and escape
+To catch up with something ahead of you in orbit, you brake.
+& Close to one big body, orbits are ellipses, and two numbers run everything: energy and angular momentum. Energy sets the size. Together they set the shape.
+## Energy decides the path
+| Total energy | Path
+| Negative | Ellipse or circle
+| Zero | Parabola: just escapes
+| Positive | Hyperbola: flies away
+## Kepler's laws and why they hold
+| Law | Comes from
+| Ellipses | Gravity falls as 1/r²
+| Equal areas in equal times | Angular momentum is conserved
+| T² ∝ a³ | T² = 4π²a³ ÷ (GM)
+## Hohmann transfer
+The cheapest two-burn path between circles is half an ellipse that touches both. Burn once to stretch the orbit and again to round it.
+| Trip | Total Δv (km/s)
+| Ground to low orbit | About 9.4, with losses
+| Low orbit to geostationary, same plane | 3.9
+| Low orbit to escape | 3.2
+## Braking to catch up
+Slow down and you drop to a smaller, faster orbit. You go around sooner and gain. Then you rise again.
+## Three bodies
+There is no general formula, but there are five points, L1 to L5, where a small body can stay in step with two big ones. The Webb telescope circles L2, 1.5 million km from Earth.
+= v² = GM(2/r − 1/a) | The vis-viva equation. For a circle, r = a. To escape, a = ∞.
+? Find the first burn from a 300 km orbit to geostationary height. GM = 3.986 × 10¹⁴.
+- r₁ = 6.678 × 10⁶ m, r₂ = 4.2164 × 10⁷ m, a = 2.442 × 10⁷ m.
+- Circle: v = √(GM/r₁) = 7,726 m/s.
+- Ellipse at r₁: √(GM(2/r₁ − 1/a)) = 10,152 m/s.
+- Burn: about 2,430 m/s. The second one, high up, takes about 1,470.
+Q Find Earth's escape speed at the surface. | 11.2 km/s
+Q How long is that transfer? | Half of T = 2π√(a³/GM), or about 5.3 hours
+Q A comet has a = 100 AU. How long is its year? | 1,000 years
+S u1 13-4-satellite-orbits-and-energy ; u1 13-5-keplers-laws-of-planetary-motion ; s 3-6-gravity-with-more-than-two-bodies

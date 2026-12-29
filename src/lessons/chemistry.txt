@@ -1,0 +1,690 @@
+@ measurement-density-and-significant-figures | 11 | Chemistry 1 | Measurement, density and significant figures
+Every number in a lab has a limit. Good scientists write down only the digits they can trust.
+& <b>Mass</b> is how much matter there is. <b>Volume</b> is how much space it takes up. <b>Density</b> compares the two, and it does not change when you cut the object in half.
+& <b>Accurate</b> means close to the true value. <b>Precise</b> means your repeated results are close to each other. You can be precise and still wrong, like a scale that always reads 5 g too high.
+## Counting significant figures
+| Rule | Example | Count
+| Digits 1 to 9 always count | 24.7 | 3
+| Zeros between them count | 3.05 | 3
+| Zeros in front do not count | 0.0042 | 2
+| Zeros at the end count if there is a decimal point | 2.500 | 4
+## Using them in a calculation
+Multiplying or dividing: keep as many significant figures as the weakest number has. Adding or subtracting: keep as many decimal places as the weakest number has.
+= density = mass ÷ volume | Water is about 1.00 g/mL. Less dense than that floats, more dense sinks.
+? A stone has a mass of 54.0 g. It raises the water in a cylinder from 30.0 mL to 50.0 mL. What is its density?
+- Volume of the stone = 50.0 − 30.0 = 20.0 mL.
+- Density = 54.0 ÷ 20.0 = 2.70 g/mL.
+- Both numbers have three significant figures, so the answer has three too.
+Q How many significant figures are in 0.0306? | Three: 3, 0 and 6. The zeros in front only place the decimal point.
+Q Write 0.00045 in scientific notation. | 4.5 × 10⁻⁴.
+Q Oil has a density of 0.92 g/mL. What is the mass of 250 mL? | 230 g. Mass = 0.92 × 250 = 230.
+L Will it float? | A kitchen scale, a measuring cup, water, and five small solid things such as a stone, a coin stack, a carrot, a candle and an eraser | Guess which ones float. ; Weigh each one dry. ; Read the water level, drop it in, and read again. Push floaters just under with a thin stick. ; Divide mass by volume, then test your guess. | Object, Mass (g), Volume (mL), Density (g/mL), Floats? | Everything under 1.00 g/mL floats in fresh water. Carrots are very close, so they may surprise you.
+T Have five groups measure the same object, write all results on the board, and argue about which set is precise and which is accurate.
+T Give a calculator answer like 2.6666667 and ask how many of those digits the ruler really earned.
+M More decimal places do not make a result better. They only claim more than you measured.
+S c 1-4-measurements ; c 1-5-measurement-uncertainty-accuracy-and-precision
+@ matter-mixtures-and-separation | 7,11 | Chemistry 1 | Matter, mixtures and how to separate them
+Seawater, brass, blood and air are all mixtures. The trick is finding the one property that pulls them apart.
+& <b>Pure substances</b> have one fixed makeup. They are <b>elements</b>, such as oxygen, or <b>compounds</b>, such as water. <b>Mixtures</b> are two or more substances together, each keeping its own properties.
+& A <b>homogeneous</b> mixture looks the same all through, like salt water. In a <b>heterogeneous</b> mixture you can find different parts, like sand in water.
+& A <b>physical change</b> keeps the substance the same, like melting. A <b>chemical change</b> makes a new substance, like rusting.
+## Ways to separate a mixture
+| Method | Uses a difference in | Example
+| Filtration | Particle size | Sand from water
+| Evaporation | Boiling point | Salt from seawater
+| Distillation | Boiling point, and you keep the liquid | Fresh water from seawater
+| Decanting | Density | Water poured off settled rice starch
+| Magnet | Magnetism | Iron filings from sand
+| Chromatography | How well each part sticks to the paper | Inks and dyes
+## Physical or chemical?
+Signs of a chemical change include gas forming, a new color, a solid appearing in a clear liquid, and heat or light. None of these alone is proof. Boiling makes bubbles too, and it is physical.
+= element → compound → mixture | Compounds need a chemical change to split. Mixtures do not.
+? How would you separate a mix of salt, sand and iron filings?
+- Pull out the iron with a magnet wrapped in plastic.
+- Add water. The salt dissolves and the sand does not. Filter out the sand.
+- Let the water evaporate. The salt stays behind.
+Q Is brass an element, a compound or a mixture? | A homogeneous mixture of copper and zinc, called an alloy.
+Q Burning paper: physical or chemical? | Chemical. Ash, smoke and gases are new substances.
+Q Why can't you filter salt out of salt water? | Dissolved salt is split into ions that are far smaller than the holes in the paper.
+L Hidden colors in a marker | Water-based markers, a coffee filter or tissue, a glass and water | Draw a dot 2 cm from the edge of a paper strip. ; Hang the strip so only the end touches the water. The dot stays above it. ; Wait until the water climbs near the top. ; Dry the strip and compare markers. | Marker, Colors that appear, Which color moved farthest | Black ink is often several dyes. The dye that likes water more than paper travels farther.
+T Give each group a different "disaster mix" (rice, salt, sand, paper clips) and score them on how much of each part they recover.
+T Read ten changes aloud, such as frying an egg or crushing ice. Students stand for chemical and sit for physical, then defend it.
+M Dissolving sugar is physical, not chemical. Evaporate the water and the sugar is still there.
+S c 1-2-phases-and-classification-of-matter ; c 1-3-physical-and-chemical-properties
+@ electron-configuration-and-quantum-numbers | 11 | Chemistry 1 | Electron configuration and orbitals
+Electrons do not circle the nucleus like planets. They fill up spaces in a set order, and that order explains the whole periodic table.
+& Planck and Einstein found that energy comes in packets. Bohr used that idea to give electrons fixed energy levels. Schrödinger's equation then replaced neat orbits with <b>orbitals</b>, regions where an electron is likely to be found.
+& Each level has <b>sublevels</b>: s, p, d and f. Each orbital holds at most two electrons.
+## How many electrons fit
+| Sublevel | Orbitals | Most electrons
+| s | 1 | 2
+| p | 3 | 6
+| d | 5 | 10
+| f | 7 | 14
+## Three rules for filling
+<b>Aufbau:</b> fill the lowest energy first: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p. <b>Pauli:</b> two electrons in one orbital must have opposite spins. <b>Hund:</b> in orbitals of equal energy, put one electron in each before you pair them.
+## Quantum numbers
+| Symbol | Tells you | Values
+| n | Energy level | 1, 2, 3 and so on
+| l | Shape: s, p, d, f | 0 to n − 1
+| m<sub>l</sub> | Which orbital | −l to +l
+| m<sub>s</sub> | Spin | +½ or −½
+= 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ | The small raised numbers are electrons. They add up to the atomic number.
+? Write the electron configuration of sulfur, atomic number 16.
+- Place 16 electrons in order: 1s² uses 2, 2s² makes 4, 2p⁶ makes 10.
+- 3s² makes 12. Four are left for 3p.
+- Answer: 1s² 2s² 2p⁶ 3s² 3p⁴, or [Ne] 3s² 3p⁴. The outer level has 6 valence electrons.
+Q What element is 1s² 2s² 2p³? | Nitrogen. The electrons add up to 7.
+Q How many unpaired electrons does nitrogen have? | Three. By Hund's rule, each 2p orbital gets one.
+Q Why does potassium start 4s before 3d? | In that atom, 4s is lower in energy than 3d, so it fills first.
+L Electron apartment | Paper, a pen and 20 small seeds in two colors for spin up and spin down | Draw boxes for 1s, 2s, 2p (three boxes), 3s, 3p (three boxes) and 4s. ; Pick an element up to calcium and count out its electrons. ; Fill the boxes using the three rules. ; Trade papers and name the element. | Element, Atomic number, Unpaired electrons, Valence electrons | Elements in the same column end with the same outer pattern. That is why they behave alike.
+T Give four wrong configurations on the board, each breaking one rule, and have students name the rule.
+T Ask groups to build the periodic table's blocks (s, p, d, f) from configurations alone, with no table in sight.
+M An orbital is not a path. It is a region where the electron is likely to be.
+S c 6-4-electronic-structure-of-atoms-electron-configurations ; c 6-3-development-of-quantum-theory
+@ periodic-trends | 8,11 | Chemistry 1 | Periodic trends: size, ionization energy and electronegativity
+You can predict how an element behaves just from where it sits on the table.
+& Two things control most trends. One is how many protons pull on the outer electrons. The other is how many inner electrons block that pull, called <b>shielding</b>.
+& Going <b>across</b> a period, protons are added but the outer level stays the same, so the pull gets stronger. Going <b>down</b> a group, new levels are added, so the outer electrons sit farther away.
+## The trends
+| Property | Left to right | Top to bottom
+| Atomic radius | Gets smaller | Gets bigger
+| Ionization energy (energy to remove an electron) | Goes up | Goes down
+| Electronegativity (pull on shared electrons) | Goes up | Goes down
+| Metallic character | Goes down | Goes up
+## Ions change size
+A positive ion is smaller than its atom because it lost electrons. A negative ion is bigger because the extra electrons push each other apart.
+= stronger pull on electrons = smaller atom | Fluorine has the highest electronegativity. Francium and cesium are at the other end.
+? Put Na, Cl and K in order from smallest to largest atom.
+- Na and Cl are in period 3. Cl is farther right, so Cl is smaller.
+- K is below Na, so K is bigger than Na.
+- Order: Cl, Na, K.
+Q Which has the higher first ionization energy, Li or Ne? | Neon. It is at the right end of the same period and has a full outer level.
+Q Which is larger, Cl or Cl⁻? | Cl⁻. The extra electron adds repulsion, so the ion spreads out.
+Q Why does potassium react faster with water than sodium? | Its outer electron is farther away and better shielded, so it leaves more easily.
+L Graph the pattern | Graph paper and a periodic table that lists atomic radius | List the first 20 elements and their atomic radius. ; Plot atomic number across and radius up. ; Join the points. ; Mark where each new period begins. | Element, Atomic number, Radius (pm) | The graph falls across each period, then jumps when a new level starts. Repeating patterns are why the table is called periodic.
+T Line up ten students as elements. Call a trend and have them reorder themselves without talking.
+T Hide one element on a data table and let students predict its radius from its neighbors, as Mendeleev did.
+M More protons does not mean a bigger atom. Across a period it means a smaller one.
+S c 6-5-periodic-variations-in-element-properties
+@ isotopes-half-life-and-radiation | 11 | Chemistry 1 | Isotopes, average atomic mass and half-life
+Two atoms can be the same element and still have different masses. Some of them fall apart on a schedule.
+& <b>Isotopes</b> are atoms of one element with different numbers of neutrons. Carbon-12 has 6 neutrons, and carbon-14 has 8. Both have 6 protons.
+& The mass on the periodic table is an <b>average</b>, weighted by how common each isotope is.
+& Some isotopes are unstable, or <b>radioactive</b>. A <b>half-life</b> is the time it takes for half of a sample to decay.
+## Types of radiation
+| Type | What it is | Stopped by
+| Alpha (α) | 2 protons and 2 neutrons | Paper or skin
+| Beta (β) | A fast electron | A few millimeters of aluminum
+| Gamma (γ) | High-energy light | Thick lead or concrete reduces it
+## Isotopes at work
+| Isotope | Half-life | Used for
+| Carbon-14 | About 5,730 years | Dating once-living things
+| Iodine-131 | About 8 days | Treating the thyroid
+| Technetium-99m | About 6 hours | Medical scans
+| Cobalt-60 | About 5.3 years | Cancer treatment
+= average mass = Σ (fraction × isotope mass) | Σ means add them all up.
+? Chlorine is 75.8% chlorine-35 (34.97 u) and 24.2% chlorine-37 (36.97 u). Find its average atomic mass.
+- 0.758 × 34.97 = 26.51.
+- 0.242 × 36.97 = 8.95.
+- Add them: 35.46 u, close to the 35.45 on the table.
+Q How many neutrons are in uranium-238? Uranium is element 92. | 146, because 238 − 92 = 146.
+Q You start with 80 g of iodine-131. How much is left after 24 days? | 10 g. That is three half-lives: 80, 40, 20, 10.
+Q Why can't carbon-14 date a dinosaur? | Dinosaurs died out about 66 million years ago. After about 50,000 years almost no carbon-14 is left to measure.
+L Half-life with coins | About 50 coins or flat seeds marked on one side, and a box | Shake the box and pour out the coins. ; Remove every coin that shows heads. Those have decayed. ; Count what is left and repeat. ; Graph coins left against throws. | Throw, Coins left, Fraction left | About half go each time, so the curve drops fast and then flattens. You can't say which coin goes next, only how many.
+T Combine the counts of all groups and compare the curve with one group's curve. Bigger samples look smoother.
+T Debate: a scan uses a tracer with a 6-hour half-life. Why not 6 seconds or 6 years?
+M After two half-lives, a quarter is left. It is not all gone.
+S c 2-3-atomic-structure-and-symbolism ; c 21-3-radioactive-decay ; c 21-5-uses-of-radioisotopes
+@ naming-chemical-compounds | 9,11 | Chemistry 1 | Naming compounds and writing formulas
+A chemical name is a set of instructions. Once you know the rules, you can write the formula without memorizing it.
+& First ask what kind of compound it is: a metal with a nonmetal (<b>ionic</b>), two nonmetals (<b>molecular</b>), or an <b>acid</b>.
+& In an ionic compound the charges must cancel to zero. That is how you find the small numbers.
+## The rules
+| Type | How to name it | Example
+| Metal with one charge | Metal + nonmetal ending in -ide | NaCl, sodium chloride
+| Metal with several charges | Add the charge in Roman numerals | FeCl₃, iron(III) chloride
+| With a polyatomic ion | Metal + ion name | CaCO₃, calcium carbonate
+| Two nonmetals | Greek prefixes | N₂O₄, dinitrogen tetroxide
+| Acid without oxygen | hydro- + -ic acid | HCl, hydrochloric acid
+| Acid from an -ate ion | -ic acid | H₂SO₄, sulfuric acid
+| Acid from an -ite ion | -ous acid | HNO₂, nitrous acid
+## Ions worth knowing
+| Name | Formula | Name | Formula
+| Ammonium | NH₄⁺ | Hydroxide | OH⁻
+| Nitrate | NO₃⁻ | Carbonate | CO₃²⁻
+| Sulfate | SO₄²⁻ | Phosphate | PO₄³⁻
+| Bicarbonate | HCO₃⁻ | Acetate | CH₃COO⁻
+## In the house
+| Common name | Chemical name | Formula
+| Table salt | Sodium chloride | NaCl
+| Baking soda | Sodium bicarbonate | NaHCO₃
+| Lime (<i>apog</i>) | Calcium hydroxide | Ca(OH)₂
+| Vinegar's acid | Acetic acid | CH₃COOH
+= total positive charge = total negative charge | Use parentheses when you need more than one polyatomic ion.
+? Write the formula of aluminum sulfate.
+- Aluminum is Al³⁺ and sulfate is SO₄²⁻.
+- The smallest number both 3 and 2 go into is 6. Two Al³⁺ give +6, and three SO₄²⁻ give −6.
+- Formula: Al₂(SO₄)₃.
+Q Name MgBr₂. | Magnesium bromide. Magnesium has only one charge, so no Roman numeral.
+Q Write the formula of copper(II) oxide. | CuO. Cu²⁺ and O²⁻ cancel one to one.
+Q Name P₂O₅. | Diphosphorus pentoxide.
+L Label hunt | Ten empty packages or photos of labels from the kitchen, bathroom and medicine box | Find every chemical name in the ingredient lists. ; Sort them into ionic, molecular, acid or organic. ; Write the formula for the ones you can. ; Look up one you do not know. | Product, Chemical name, Formula, Type | Toothpaste, antacid and salt are good places to look. The same few ions show up again and again.
+T Hand out cation and anion cards. Students find a partner, balance the charges, and name the compound they made.
+T Put five wrong names on the board, such as "sodium monochloride," and ask what rule each one breaks.
+M Prefixes such as di- and tri- are for two nonmetals. Never use them for ionic compounds.
+S c 2-7-chemical-nomenclature ; c 2-6-ionic-and-molecular-compounds
+@ lewis-structures-molecular-shape-and-polarity | 9,11 | Chemistry 1 | Lewis structures, molecular shapes and polarity
+Water is bent. If it were straight, it would not dissolve salt the way it does, and life would have to work differently.
+& A <b>Lewis structure</b> shows valence electrons as dots and bonds as lines. Most atoms end up with eight around them, the <b>octet rule</b>. Hydrogen needs only two.
+& Electron groups push each other as far apart as they can. That is the idea behind <b>VSEPR</b>, and it sets the shape.
+## Drawing one
+Count all valence electrons. Join the atoms with single bonds. Give the outer atoms full octets. Put what is left on the central atom. If the center is short, turn lone pairs into double or triple bonds.
+## Common shapes
+| Electron groups | Lone pairs on center | Shape | Example
+| 2 | 0 | Linear | CO₂
+| 3 | 0 | Trigonal planar | BF₃
+| 4 | 0 | Tetrahedral | CH₄
+| 4 | 1 | Trigonal pyramidal | NH₃
+| 4 | 2 | Bent | H₂O
+## Polar or not?
+A bond is polar when one atom pulls the shared electrons more. A molecule is polar only if those pulls do not cancel. In CO₂ they point in opposite directions and cancel. In bent H₂O they do not.
+= shape + polar bonds → polar or nonpolar | A symmetric molecule can have polar bonds and still be nonpolar.
+? Draw CO₂ and decide if it is polar.
+- Valence electrons: 4 from C and 6 from each O make 16.
+- Single bonds leave carbon short, so use two double bonds: O=C=O. Each O has two lone pairs.
+- Two electron groups around C make it linear. The two pulls cancel, so CO₂ is nonpolar.
+Q What is the shape of NH₃? | Trigonal pyramidal. Three bonds and one lone pair.
+Q Is CCl₄ polar? | No. It has four polar bonds in a symmetric tetrahedron, so they cancel.
+Q How many lone pairs are on the oxygen in water? | Two.
+L Balloon molecules | Six balloons and string | Tie two balloons at their necks and see how they settle. ; Add a third, then a fourth. ; Name each shape. ; Mark one balloon as a lone pair and describe the shape of the rest. | Balloons, Angle you see, Shape name | The balloons spread to 180°, 120° and about 109.5° by themselves, because each one needs room, like electron groups.
+T Bend a stream of water with a rubbed comb, then ask which part of today's lesson explains it.
+T Give molecules as formulas only. Teams race to sketch, name the shape, and hold up "polar" or "nonpolar."
+M Polar bonds do not always make a polar molecule. Check the shape first.
+S c 7-3-lewis-symbols-and-structures ; c 7-6-molecular-structure-and-polarity
+@ the-mole-and-molar-mass | 11 | Chemistry 2 | The mole, Avogadro's number and molar mass
+You buy eggs by the dozen because counting singles is slow. Chemists count atoms by the mole for the same reason.
+& One <b>mole</b> is 6.02 × 10²³ of anything. That is <b>Avogadro's number</b>.
+& <b>Molar mass</b> is the mass of one mole, in grams. You read it from the periodic table. One carbon atom has an average mass of 12.01 u, and one mole of carbon has a mass of 12.01 g.
+## Moving between grams, moles and particles
+| From | To | Do this
+| Grams | Moles | Divide by molar mass
+| Moles | Grams | Multiply by molar mass
+| Moles | Particles | Multiply by 6.02 × 10²³
+| Particles | Moles | Divide by 6.02 × 10²³
+## Molar mass of common compounds
+| Compound | Working | g/mol
+| H₂O | 2(1.01) + 16.00 | 18.02
+| CO₂ | 12.01 + 2(16.00) | 44.01
+| NaCl | 22.99 + 35.45 | 58.44
+| C₆H₁₂O₆ | 6(12.01) + 12(1.01) + 6(16.00) | 180.18
+= n = m ÷ M | n is moles, m is mass in grams, M is molar mass.
+? How many molecules are in 9.01 g of water?
+- Moles = 9.01 ÷ 18.02 = 0.500 mol.
+- Molecules = 0.500 × 6.02 × 10²³ = 3.01 × 10²³.
+Q What is the mass of 2.00 mol of CO₂? | 88.0 g, from 2.00 × 44.01.
+Q How many moles are in 29.22 g of NaCl? | 0.500 mol, from 29.22 ÷ 58.44.
+Q Which has more atoms, 1 mol of gold or 1 mol of helium? | The same. A mole is a count, like a dozen.
+L A mole in your hand | A kitchen scale, water, salt, sugar, baking soda and small cups | Work out the molar mass of each one. Table sugar is C₁₂H₂₂O₁₁, about 342.3 g/mol. ; Weigh out one tenth of a mole of each. ; Line them up and label them. ; Write the number of particles in each cup. | Substance, Molar mass, Mass of 0.1 mol, Looks like how much? | Every cup holds the same number of formula units, 6.02 × 10²², but the piles look very different.
+T Let students weigh a mouthful of drinking water and work out how many molecules they just swallowed.
+T Ask for the longest wrong answer to "Which is heavier, a mole of feathers or a mole of iron atoms?" then fix it together.
+M A mole is a number of particles. It is not a mass, and it is not a volume.
+S c 3-1-formula-mass-and-the-mole-concept
+@ percent-composition-and-empirical-formula | 11 | Chemistry 1 | Percent composition, empirical and molecular formulas
+How do you find the formula of an unknown powder? Weigh what is in it, then count in moles.
+& <b>Percent composition</b> is how much of the mass each element makes up. Fertilizer and medicine labels depend on it.
+& The <b>empirical formula</b> is the simplest whole-number ratio of atoms. The <b>molecular formula</b> is the real count. Glucose is CH₂O in simplest form, but the molecule is C₆H₁₂O₆.
+## From percent to formula
+Pretend you have 100 g, so percent becomes grams. Change each to moles. Divide all by the smallest. If you get something like 1.5, multiply everything by 2.
+## Same empirical formula, different substance
+| Substance | Molecular formula | Empirical formula
+| Glucose | C₆H₁₂O₆ | CH₂O
+| Acetic acid | C₂H₄O₂ | CH₂O
+| Benzene | C₆H₆ | CH
+| Acetylene | C₂H₂ | CH
+= % element = mass of element ÷ molar mass × 100 | The percents should add up to about 100.
+? A compound is 40.0% C, 6.7% H and 53.3% O. Its molar mass is 180 g/mol. Find both formulas.
+- Moles in 100 g: C is 40.0 ÷ 12.01 = 3.33, H is 6.7 ÷ 1.01 = 6.6, O is 53.3 ÷ 16.00 = 3.33.
+- Divide by 3.33: the ratio is 1 to 2 to 1, so the empirical formula is CH₂O, about 30 g/mol.
+- 180 ÷ 30 = 6, so the molecular formula is C₆H₁₂O₆.
+Q What percent of CaCO₃ is calcium? | 40.0%, from 40.08 ÷ 100.09 × 100.
+Q What is the empirical formula of H₂O₂? | HO.
+Q An empirical formula is NO₂, and the molar mass is 92 g/mol. What is the molecular formula? | N₂O₄. NO₂ is about 46 g/mol, and 92 ÷ 46 = 2.
+L How much water is in popcorn? | Popcorn kernels, a pot with a lid, a little oil and a kitchen scale | Weigh 50 g of dry kernels. ; Weigh the pot, lid and oil. ; Pop with the lid slightly open so steam can leave, then let it cool. ; Weigh everything again and find the mass that was lost. | Mass before, Mass after, Mass lost, Percent water | The loss is mostly steam. Many kernels hold about 13 to 14% water, and that steam is what makes them burst. | Hot oil and steam burn. An adult should do the heating.
+T Compare two fertilizers by percent nitrogen, urea CO(NH₂)₂ and ammonium sulfate (NH₄)₂SO₄, then add price.
+T Give one group only the empirical formula and another only the molar mass. They must talk to solve it.
+M The empirical formula can't tell you what the substance is. You also need the molar mass.
+S c 3-2-determining-empirical-and-molecular-formulas
+@ types-of-chemical-reactions | 10,11 | Chemistry 2 | Types of chemical reactions, with examples
+There are millions of reactions, but most of the ones you meet in school follow six patterns.
+& Look at what goes in and what comes out. The pattern tells you the type, and the type helps you predict the products.
+## The six types
+| Type | Pattern | Example
+| Synthesis | A + B → AB | 2Mg + O₂ → 2MgO
+| Decomposition | AB → A + B | 2H₂O₂ → 2H₂O + O₂
+| Single replacement | A + BC → AC + B | Zn + CuSO₄ → ZnSO₄ + Cu
+| Double replacement | AB + CD → AD + CB | AgNO₃ + NaCl → AgCl + NaNO₃
+| Combustion | Fuel + O₂ → CO₂ + H₂O | CH₄ + 2O₂ → CO₂ + 2H₂O
+| Acid and base | Acid + base → salt + water | HCl + NaOH → NaCl + H₂O
+## Will a single replacement happen?
+Only if the lone metal is more reactive than the one it replaces. From more to less reactive: K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au. Zinc pushes out copper, but copper can't push out zinc.
+## Reactions around you
+| Where | What happens | Type
+| Rusting gate | 4Fe + 3O₂ → 2Fe₂O₃ (water is needed too) | Synthesis, and also redox
+| Cooking gas | C₃H₈ + 5O₂ → 3CO₂ + 4H₂O | Combustion
+| Baking soda in hot bread | 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂ | Decomposition
+| Antacid in the stomach | Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O | Acid and base
+| Browning meat | Sugars and amino acids make new flavors | Maillard reaction
+= reactants → products | Every type must still be balanced. Atoms are never lost.
+? Predict the products and balance: Al + CuCl₂ → ?
+- One element and one compound: single replacement. Aluminum is above copper, so it reacts.
+- Aluminum forms Al³⁺ and chloride is Cl⁻, so the product is AlCl₃, plus copper metal.
+- Balanced: 2Al + 3CuCl₂ → 2AlCl₃ + 3Cu.
+Q What type is CaCO₃ → CaO + CO₂? | Decomposition. One compound breaks into two.
+Q Does Ag + HCl react to make hydrogen? | No. Silver is below hydrogen in the series.
+Q Balance the combustion of C₂H₅OH. | C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O.
+L Four reactions in one lesson | Vinegar, baking soda, 3% hydrogen peroxide, a slice of raw potato, an iron nail, and steel wool | Mix vinegar and baking soda and watch. ; Pour a little peroxide on raw potato. ; Leave damp steel wool in a jar overnight. ; Wash a rusty nail in vinegar for an hour. | Reaction, What I saw, Type, Evidence of a new substance | The potato's enzyme splits peroxide into water and oxygen. Steel wool joins with oxygen. Vinegar reacts with baking soda and with rust. | Wear eye protection, and never seal a container that makes gas.
+T Write equations on strips. Groups sort them, then make one new example of each type.
+T Act it out: pairs of students are compounds, and they "swap partners" for double replacement.
+M A reaction can belong to two groups. Burning magnesium is synthesis, and it is also a redox reaction.
+S c 4-2-classifying-chemical-reactions ; c 4-1-writing-and-balancing-chemical-equations
+@ stoichiometry-and-limiting-reactants | 11 | Chemistry 2 | Stoichiometry, limiting reactants and percent yield
+If you have 10 slices of bread and 3 eggs, you know how many sandwiches you can make. Chemistry works the same way.
+& A balanced equation is a recipe in moles. The big numbers in front give the <b>mole ratio</b>.
+& The <b>limiting reactant</b> runs out first and decides how much you can make. The other one is in <b>excess</b>.
+& The <b>theoretical yield</b> is what the math promises. The <b>actual yield</b> is what you really collect.
+## The path
+Grams of A → moles of A → moles of B → grams of B. Divide by molar mass, use the ratio, then multiply by molar mass.
+## Finding the limiting reactant
+Work out how much product each reactant could make by itself. The smaller answer is the real one.
+## Why yields fall short
+Some product sticks to the glass, some reactions do not finish, and side reactions use up material. Industry cares because waste costs money and pollutes.
+= % yield = actual ÷ theoretical × 100 | If you get more than 100%, your product is probably wet or not pure.
+? How many grams of water form when 4.04 g of H₂ burns in 40.0 g of O₂? 2H₂ + O₂ → 2H₂O
+- H₂: 4.04 ÷ 2.02 = 2.00 mol, which could make 2.00 mol of H₂O.
+- O₂: 40.0 ÷ 32.00 = 1.25 mol, which could make 2.50 mol of H₂O.
+- H₂ makes less, so it is limiting. 2.00 × 18.02 = 36.0 g of water.
+Q In that example, how much O₂ is left? | 8.0 g. The reaction uses 1.00 mol, or 32.0 g, of the 40.0 g.
+Q You expected 50.0 g and collected 42.5 g. What is the percent yield? | 85.0%.
+Q Respiration is C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O. How much glucose makes 6 mol of CO₂? | 1 mol, or about 180 g.
+L Find where the fizz stops growing | Vinegar, baking soda, a kitchen scale and five equal glasses | Put 100 mL of vinegar in each glass. ; Weigh out 2, 4, 6, 8 and 10 g of baking soda. ; Weigh glass and powder, mix slowly, wait, and weigh again. ; The missing mass is CO₂. Graph it. | Baking soda (g), Mass lost (g), Any powder left? | The loss grows, then levels off. In typical 5% vinegar, 100 mL holds about 5 g of acetic acid, which uses up about 7 g of baking soda. | Add the powder slowly so it does not foam over.
+T Start with sandwiches or bicycles: 14 wheels and 5 frames. Get the idea first, then add moles.
+T Give an equation and two masses. One side of the room starts from A, the other from B, and they compare which runs out.
+M The reactant with the smaller mass is not always limiting. Compare moles and the ratio.
+S c 4-3-reaction-stoichiometry ; c 4-4-reaction-yields
+@ gas-laws-boyle-charles-gay-lussac | 10,12 | Chemistry 3 | Gas laws: Boyle's, Charles's, Gay-Lussac's and combined
+A sealed chip bag swells on a mountain. A can of spray warns you about heat. Both are gas laws.
+& Gas particles fly around and hit the walls. Those hits are <b>pressure</b>. Squeeze the gas, heat it, or add more of it, and the hits change.
+& Always use <b>kelvin</b> for temperature: K = °C + 273.15. Zero kelvin is where a gas would have the least possible motion, so ratios make sense only from there.
+## The laws, side by side
+| Law | Kept the same | Relationship | Formula
+| Boyle's | Temperature, amount | Volume down, pressure up | P₁V₁ = P₂V₂
+| Charles's | Pressure, amount | Hotter means bigger | V₁ ÷ T₁ = V₂ ÷ T₂
+| Gay-Lussac's (Amontons's) | Volume, amount | Hotter means more pressure | P₁ ÷ T₁ = P₂ ÷ T₂
+| Avogadro's | Temperature, pressure | More gas means bigger | V₁ ÷ n₁ = V₂ ÷ n₂
+| Combined | Amount only | All three together | P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂
+## Where you meet them
+| Law | Example
+| Boyle's | Breathing in: your chest gets bigger, pressure drops, and air flows in
+| Charles's | A hot-air balloon: warm air spreads out and gets less dense
+| Gay-Lussac's | A pressure cooker, or tire pressure after a long drive
+| Avogadro's | Blowing up a balloon
+## Pressure units
+1 atm = 101.325 kPa = 760 mmHg = 760 torr. Any unit works if both sides use the same one.
+= P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂ | Cross out whatever stays the same, and you get the other laws.
+? A balloon holds 2.00 L at 27 °C. What is its volume at 87 °C if pressure stays the same?
+- Only V and T change, so use Charles's law.
+- Change to kelvin: 27 + 273 = 300 K, and 87 + 273 = 360 K.
+- V₂ = 2.00 × 360 ÷ 300 = 2.40 L.
+Q A gas is 6.0 L at 1.0 atm. You press it to 2.0 L. What is the pressure? | 3.0 atm, by Boyle's law: 1.0 × 6.0 ÷ 2.0.
+Q A spray can is at 3.00 atm and 300 K. It is heated to 600 K. What is the pressure? | 6.00 atm. Double the kelvin, double the pressure. That is why the label says keep away from fire.
+Q A bubble is 1.0 mL at 3.0 atm and 280 K deep in a lake. How big is it at the top, at 1.0 atm and 300 K? | About 3.2 mL: 1.0 × 3.0 × 300 ÷ (280 × 1.0).
+L Three laws, three small demos | A large syringe with no needle, a small marshmallow, an empty bottle, a balloon, and bowls of warm and iced water | Boyle: put the marshmallow in the syringe, cover the tip, and pull, then push. ; Charles: stretch the balloon over the bottle and stand it in warm water, then iced water. ; Gay-Lussac: close an empty plastic bottle tightly, put it in iced water, and watch the walls. ; For each one, name what changed and what stayed the same. | Demo, What changed, What stayed the same, Law | The marshmallow grows when pressure drops. The balloon fills when warm and sinks when cold. The cold bottle caves in because the pressure inside falls. | Use warm water, not boiling. Never heat a closed container.
+T Give students real sentences, such as "The ball went flat overnight," and have them name the law and what stayed the same.
+T Sketch the graph of each law with no numbers. Boyle's is a curve and the others are straight lines in kelvin. Ask why.
+M Never put °C into a gas law. Going from 10 °C to 20 °C does not double the volume.
+S c 9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law ; c 9-1-gas-pressure
+@ ideal-gas-law-and-partial-pressure | 12 | Chemistry 3 | Ideal gas law, Dalton's law and effusion
+One equation, PV = nRT, holds all the simple gas laws inside it.
+& An <b>ideal gas</b> has particles with no size and no pull on each other. Real gases come close at low pressure and high temperature.
+& <b>Dalton's law</b> says each gas in a mixture pushes as if it were alone. Add the parts to get the total pressure.
+## The gas constant R
+| Pressure in | R
+| atm, with liters | 0.08206 L·atm/(mol·K)
+| kPa, with liters | 8.314 L·kPa/(mol·K)
+## Kinetic molecular theory
+Particles move in straight lines until they hit something. Hits lose no energy overall. The average kinetic energy depends only on the kelvin temperature.
+## Effusion and diffusion
+Light gases move faster at the same temperature. <b>Graham's law</b> says rate₁ ÷ rate₂ = √(M₂ ÷ M₁). Helium leaks out of a balloon faster than air because its atoms are light.
+## Air, by partial pressure at 1.00 atm
+| Gas | Share of dry air | Partial pressure
+| Nitrogen | 78% | 0.78 atm
+| Oxygen | 21% | 0.21 atm
+| Argon | 0.9% | 0.009 atm
+= PV = nRT | P total = P₁ + P₂ + P₃ and so on.
+? What volume does 1.00 mol of gas take up at 0 °C and 1.00 atm?
+- T = 273.15 K. Solve for V: V = nRT ÷ P.
+- V = 1.00 × 0.08206 × 273.15 ÷ 1.00 = 22.4 L.
+- That is the famous 22.4 L per mole, and it is only true at 0 °C and 1 atm.
+Q How many moles are in 10.0 L at 2.00 atm and 300 K? | 0.812 mol, from 20.0 ÷ (0.08206 × 300).
+Q A tank has O₂ at 1.5 atm and He at 4.5 atm. What fraction of the particles is oxygen? | 0.25, or 1.5 ÷ 6.0. Pressure fraction equals mole fraction.
+Q How much faster does H₂ (2 g/mol) escape than O₂ (32 g/mol)? | 4 times, because √(32 ÷ 2) = 4.
+L Weigh a gas | A butane lighter that is not lit, a 100 mL measuring cylinder or marked bottle, a basin of water and a scale that reads 0.01 g | Weigh the lighter dry. ; Hold the filled cylinder upside down in the basin, and let the gas bubble in without any flame. ; Stop at 100 mL, dry the lighter well and weigh it. ; Use PV = nRT to get moles, then divide mass by moles. | Mass before, Mass after, Volume, Molar mass | Butane is about 58 g/mol. Water left on the lighter is the usual reason for a bad result. | Work outside or with open windows, with no flames or sparks near. A teacher should lead this.
+T Give each group one gas law and ask them to get it from PV = nRT by covering what stays the same.
+T Ask why mountain climbers carry oxygen when the air on top is still 21% oxygen. Partial pressure is the answer.
+M 22.4 L per mole works only at 0 °C and 1 atm. At 25 °C and 1 atm it is about 24.5 L.
+S c 9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law ; c 9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions ; c 9-4-effusion-and-diffusion-of-gases
+@ intermolecular-forces | 11 | Chemistry 2 | Intermolecular forces and the properties of liquids
+Why does alcohol dry off your hand faster than water? The answer is how tightly molecules hold on to their neighbors.
+& Forces <b>inside</b> a molecule are bonds. Forces <b>between</b> molecules are weaker, and they decide boiling point, thickness and surface tension.
+& When water boils, the bonds in H₂O do not break. The molecules just let go of each other.
+## From weaker to stronger, for molecules of similar size
+| Force | Found in | Example
+| London dispersion | Every molecule. Stronger in bigger ones | O₂, candle wax
+| Dipole to dipole | Polar molecules | Acetone
+| Hydrogen bonding | H joined to N, O or F | Water, alcohol, DNA
+| Ion to dipole | Ions in a polar liquid | Salt in water
+## What stronger forces do
+| Property | With stronger forces
+| Boiling point | Higher
+| Surface tension | Higher
+| Viscosity (resistance to flow) | Higher
+| Vapor pressure | Lower
+## Three liquids compared
+| Liquid | Main force | Boiling point
+| Acetone | Dipole to dipole | 56 °C
+| Ethanol | Hydrogen bonding | 78 °C
+| Water | Hydrogen bonding, more per molecule | 100 °C
+= stronger pull between molecules → higher boiling point | Like dissolves like: polar mixes with polar.
+? Which boils at a higher temperature, CH₄ or H₂O?
+- They have almost the same mass, about 16 and 18 g/mol.
+- CH₄ has only dispersion forces. H₂O has hydrogen bonds.
+- Water boils at 100 °C and methane at about −161 °C.
+Q Why is I₂ a solid while Cl₂ is a gas at room temperature? | I₂ is much bigger, with more electrons, so its dispersion forces are stronger.
+Q Can CH₃OCH₃ form hydrogen bonds with itself? | No. Its hydrogens are joined to carbon, not to N, O or F.
+Q Why does oil not mix with water? | Water molecules hold each other with hydrogen bonds, and nonpolar oil has nothing strong enough to offer in exchange.
+L How many drops fit on a coin? | Coins of the same kind, droppers, water, rubbing alcohol and soapy water | Guess how many drops a dry coin can hold. ; Add water drop by drop until it spills. ; Dry it, then repeat with alcohol and with soapy water. ; Do three tries of each and average. | Liquid, Try 1, Try 2, Try 3, Average | Water wins by a lot because its hydrogen bonds make a tall dome. Soap breaks that skin. | Keep alcohol away from flames.
+T Dab water, alcohol and nail polish remover on the board at the same time and race them dry. Rank the forces from the result.
+T Ask students to explain why geckos, soap and DNA all belong in this lesson.
+M A hydrogen bond is not the bond inside a water molecule. It is the pull between two of them.
+S c 10-1-intermolecular-forces ; c 10-2-properties-of-liquids
+@ phase-changes-and-heating-curves | 7,11 | Chemistry 2 | Phase changes, heating curves and phase diagrams
+Keep heating boiling water and it stays at 100 °C. So where does all that heat go?
+& Heat can do one of two jobs. It can make particles move faster, which raises the temperature. Or it can pull them apart, which changes the phase. During melting and boiling, it does the second job.
+## The six changes
+| Change | From and to | Heat
+| Melting | Solid to liquid | Absorbed
+| Freezing | Liquid to solid | Released
+| Vaporization | Liquid to gas | Absorbed
+| Condensation | Gas to liquid | Released
+| Sublimation | Solid to gas | Absorbed
+| Deposition | Gas to solid | Released
+## Numbers for water
+| Quantity | Value
+| Specific heat of ice | 2.09 J/(g·°C)
+| Specific heat of water | 4.18 J/(g·°C)
+| Heat to melt | 334 J/g
+| Heat to boil | 2,260 J/g
+## Reading a phase diagram
+It maps phase against temperature and pressure. At the <b>triple point</b>, all three phases exist together. Past the <b>critical point</b>, liquid and gas are no longer different. Lower pressure lowers the boiling point, so water boils below 100 °C on a mountain.
+= q = mcΔT for a slope, q = mL for a flat part | Never use both for the same step.
+? How much heat turns 50.0 g of ice at 0 °C into water at 20 °C?
+- Melt it: 50.0 × 334 = 16,700 J.
+- Warm it: 50.0 × 4.18 × 20 = 4,180 J.
+- Total: 20,880 J, or about 20.9 kJ.
+Q Why does a steam burn hurt more than one from boiling water? | Steam also gives off 2,260 J per gram as it turns to water on your skin.
+Q Why do you feel cold after a bath? | Evaporating water takes heat from your skin.
+Q Dry ice turns straight into gas. What is that called? | Sublimation.
+L Draw your own heating curve | Crushed ice, a pot, a stove and a cooking thermometer that reads to 100 °C or more | Fill the pot with crushed ice and a little water, and stir. ; Heat gently and read the temperature every minute. ; Keep going until it has boiled for 5 minutes. ; Graph temperature against time. | Minute, Temperature (°C), What it looks like | You get two flat parts, near 0 °C and near 100 °C. The boiling part would last much longer than the melting part. | Hot water and steam burn. An adult should handle the stove.
+T Give a heating curve with no labels and let groups write a story for each part.
+T Ask why rice takes longer to cook in Baguio than in Manila. Then ask how a pressure cooker fixes it.
+M Bubbles in boiling water are water vapor. They are not air, hydrogen or oxygen.
+S c 10-3-phase-transitions ; c 10-4-phase-diagrams
+@ solutions-molarity-and-colligative-properties | 7,12 | Chemistry 3 | Solutions: concentration, solubility and colligative properties
+Salt makes water freeze colder and boil hotter. What matters is how many particles you add, not what they are.
+& A <b>solute</b> dissolves in a <b>solvent</b>. A solution can be <b>unsaturated</b>, <b>saturated</b> (no more will dissolve) or <b>supersaturated</b> (holding more than it should, and ready to crystallize).
+## Ways to say how strong it is
+| Name | Formula
+| Percent by mass | mass of solute ÷ mass of solution × 100
+| Percent by volume | volume of solute ÷ volume of solution × 100
+| Molarity (M) | moles of solute ÷ liters of solution
+| Molality (m) | moles of solute ÷ kilograms of solvent
+| Mole fraction | moles of one part ÷ total moles
+## What changes solubility
+| Change | Most solids | Gases
+| Hotter | More dissolves | Less dissolves
+| Higher pressure | Almost no effect | More dissolves
+## Electrolytes
+Strong electrolytes such as NaCl split fully into ions and carry electricity well. Weak ones such as vinegar split a little. Sugar does not split at all.
+## Colligative properties
+These depend only on the number of particles: lower vapor pressure, higher boiling point, lower freezing point, and osmotic pressure. One NaCl counts as 2 particles, and one CaCl₂ counts as 3. That count is <b>i</b>.
+= ΔT = i × K × m | For water, K is 0.512 °C/m for boiling and 1.86 °C/m for freezing.
+? You dissolve 58.44 g of NaCl in 1.00 kg of water. At what temperature does it freeze?
+- 58.44 g is 1.00 mol, so the molality is 1.00 m.
+- NaCl gives 2 particles, so ΔT = 2 × 1.86 × 1.00 = 3.72 °C.
+- It freezes near −3.72 °C.
+Q What is the molarity of 0.50 mol of sugar in 2.0 L of solution? | 0.25 M.
+Q How do you make 500 mL of 0.10 M from a 1.0 M stock? | Take 50 mL and add water up to 500 mL, because M₁V₁ = M₂V₂.
+Q Why does warm soda go flat faster? | Gases dissolve less in warm water, so CO₂ escapes.
+L Ice cream without a freezer | Milk, sugar, one small and one large zip bag, ice and a cup of salt | Put half a cup of milk and a spoon of sugar in the small bag and seal it. ; Put ice and salt in the large bag. ; Put the small bag inside and shake for 8 to 10 minutes. Hold it with a towel. ; Measure the temperature of the salty ice, then try again without salt. | Mix, Coldest temperature, Did it freeze? | Plain ice stays near 0 °C. Salty ice goes well below that, cold enough to freeze the milk. | Salty ice can hurt your skin, so use a towel.
+T Grow sugar or salt crystals on a string for a week and have students explain each day in terms of saturation.
+T Give three "mystery" salts at the same molality and ask which freezes lowest, using only the particle count.
+M Molarity uses liters of the whole solution. Molality uses kilograms of the solvent only.
+S c 11-3-solubility ; c 11-4-colligative-properties ; c 3-3-molarity
+@ endothermic-exothermic-and-enthalpy | 10,12 | Chemistry 4 | Endothermic and exothermic reactions, enthalpy and Hess's law
+A hand warmer heats up. An instant cold pack chills. In both, energy is only moving from one place to another.
+& Breaking bonds <b>takes</b> energy. Making bonds <b>gives</b> energy. The difference decides whether you feel heat or cold.
+& <b>Exothermic</b>: heat leaves the reaction, so the surroundings warm up. <b>Endothermic</b>: heat goes in, so the surroundings cool down.
+## Compared
+| | Exothermic | Endothermic
+| Heat | Released | Absorbed
+| Sign of ΔH | Negative | Positive
+| Products compared with reactants | Lower energy | Higher energy
+| Feels | Hot | Cold
+| Examples | Burning, rusting, setting cement, respiration | Photosynthesis, cooking an egg, ammonium nitrate dissolving
+## Measuring it
+In a <b>calorimeter</b>, water takes the heat. Use q = mcΔT, with c = 4.18 J/(g·°C) for water.
+## Hess's law
+The total enthalpy change is the same, whichever steps you take. If you flip a reaction, flip the sign of ΔH. If you double it, double ΔH. You can also use tables of formation: ΔH = Σ products − Σ reactants.
+= q = mcΔT | ΔH is negative when the reaction gives heat away.
+? A reaction in 100 g of water warms it from 25.0 °C to 31.0 °C. How much heat was released?
+- ΔT = 6.0 °C.
+- q = 100 × 4.18 × 6.0 = 2,508 J.
+- The reaction released about 2.5 kJ, so it is exothermic.
+Q Is melting ice endothermic or exothermic? | Endothermic. It absorbs heat.
+Q A → B has ΔH = −50 kJ. What is ΔH for B → A? | +50 kJ.
+Q C + O₂ → CO₂ is −393.5 kJ, and CO + ½O₂ → CO₂ is −283.0 kJ. Find ΔH for C + ½O₂ → CO. | −110.5 kJ. Flip the second one and add: −393.5 + 283.0.
+L Hot or cold? | Vinegar, baking soda, steel wool, laundry detergent powder, cups and a thermometer | Measure the vinegar, then stir in baking soda and read the lowest temperature. ; Soak steel wool in vinegar for a minute, squeeze it, wrap it around the thermometer and wait 5 minutes. ; Wet your palm, add a pinch of detergent, and feel it. Rinse. ; Sort each one. | Mix, Start (°C), End (°C), Endo or exo | Baking soda and vinegar get colder. Steel wool warms as it rusts. Some detergents feel warm as they dissolve. | Rinse the detergent off right away and keep it out of eyes.
+T Have students draw the energy diagram for each demo before you name it.
+T Challenge groups to design a cold pack or a food warmer from safe kitchen materials.
+M Endothermic does not mean "needs a flame to start." Paper needs a match to burn, and burning is exothermic.
+S c 5-1-energy-basics ; c 5-2-calorimetry ; c 5-3-enthalpy
+@ reaction-rates-and-catalysts | 10,12 | Chemistry 3 | Reaction rates, collision theory and catalysts
+Iron rusts over years. Gas explodes in an instant. What sets the speed?
+& Particles react only if they <b>collide</b>, hard enough and facing the right way. The energy they need is the <b>activation energy</b>.
+## What speeds up a reaction
+| Change | Why it works
+| Higher concentration | More particles, so more hits
+| Higher temperature | Faster hits, and many more of them strong enough
+| More surface area | More particles exposed. Powder beats a lump
+| Catalyst | A path with a lower activation energy, and it is not used up
+| Higher pressure, for gases | Particles are closer together
+## Rate laws
+Rate = k[A]ˣ[B]ʸ. The powers x and y are the <b>orders</b>. You find them from experiments, not from the balanced equation.
+| Order in A | If [A] doubles, the rate | Half-life
+| Zero | Stays the same | Gets shorter as it runs out
+| First | Doubles | Constant: 0.693 ÷ k
+| Second | Becomes 4 times | Gets longer
+## Integrated rate laws
+Zero: [A] = [A]₀ − kt. First: ln[A] = ln[A]₀ − kt. Second: 1 ÷ [A] = 1 ÷ [A]₀ + kt. Whichever one gives a straight line tells you the order.
+= rate = change in concentration ÷ time | A catalyst changes how fast you get there, not how much you end up with.
+? When [A] goes from 0.10 M to 0.20 M, the rate goes from 0.03 to 0.12 M/s. What is the order in A?
+- Concentration went up 2 times.
+- The rate went up 0.12 ÷ 0.03 = 4 times.
+- 2² = 4, so it is second order.
+Q Why does food last longer in the refrigerator? | Cold slows the reactions and the microbes that spoil it.
+Q Why can flour dust explode in a mill? | The tiny grains have a huge surface area, so burning spreads very fast.
+Q A first-order reaction has k = 0.0231 per minute. What is its half-life? | 30 minutes, from 0.693 ÷ 0.0231.
+L Fizz race | Fizzy tablets (antacid or vitamin C), clear cups, cold and hot water, and a timer | Drop a whole tablet in cold water and in hot water. Time both. ; Break one into four pieces and crush another. ; Drop each into room-temperature water and time them. ; Change only one thing at a time. | Tablet, Water, Time to finish (s) | Hot water and powder are the fastest. Graph the times to see how strong each effect is. | Do not drink the water, and use hot tap water, not boiling.
+T Try yeast or a slice of potato in 3% hydrogen peroxide to show a biological catalyst. Then boil the potato and try again.
+T Play "traffic": students cross a small space and count bumps, first with 5 people and then with 20.
+M A catalyst does not give energy to a reaction. It lowers the hill the reaction has to climb.
+S c 12-2-factors-affecting-reaction-rates ; c 12-5-collision-theory ; c 12-3-rate-laws
+@ chemical-equilibrium-and-le-chatelier | 12 | Chemistry 3 | Chemical equilibrium and Le Chatelier's principle
+At equilibrium nothing seems to happen. In fact, the reaction is running in both directions at the same speed.
+& Many reactions are <b>reversible</b>. As products build up, the reverse reaction speeds up. When both rates match, the amounts stop changing. That is <b>dynamic equilibrium</b>.
+& The <b>equilibrium constant</b> K compares products with reactants. A big K means mostly products. A small K means mostly reactants.
+## Writing K
+For aA + bB ⇌ cC + dD, K = [C]ᶜ[D]ᵈ ÷ [A]ᵃ[B]ᵇ. Leave out pure solids and liquids.
+## Q tells you which way it will go
+Put today's amounts into the same formula and call it Q. If Q is less than K, it moves toward products. If Q is more than K, it moves toward reactants.
+## Le Chatelier's principle
+When you disturb a system at equilibrium, it shifts to undo part of the change.
+| You do this | It shifts
+| Add a reactant | Toward products
+| Remove a product | Toward products
+| Raise the pressure of gases | Toward the side with fewer gas molecules
+| Heat an exothermic reaction | Toward reactants
+| Heat an endothermic reaction | Toward products
+| Add a catalyst | No shift. It only gets there sooner
+= K = products ÷ reactants, each raised to its number in the equation | Only temperature changes K.
+? For N₂ + 3H₂ ⇌ 2NH₃ (exothermic), how do you get more ammonia?
+- Raise the pressure: 4 gas molecules become 2, so it shifts right.
+- Lower the temperature: heat is a product, so removing it shifts right. But too cold is too slow.
+- Take ammonia out as it forms. Factories use high pressure, a middle temperature near 450 °C, and an iron catalyst.
+Q At equilibrium, are the amounts of reactants and products equal? | Not usually. The rates are equal.
+Q For H₂ + I₂ ⇌ 2HI, what does more pressure do? | Nothing to the balance. There are 2 gas molecules on each side.
+Q At equilibrium, [A] = 0.20 M and [B] = 0.80 M for A ⇌ B. What is K? | 4.0.
+L Equilibrium with two cups | Two containers, water with food color, one large and one small cup | Fill container A and leave B empty. ; Partner 1 scoops from A to B with the large cup. At the same time, partner 2 scoops from B to A with the small cup. ; Keep going until the levels stop changing. ; Now pour extra water into A and continue. | Scoops, Level A, Level B | The levels stop changing, but they are not equal, and both of you are still scooping. Adding water makes both levels settle again.
+T Show red cabbage juice going from pink to green and back as you add vinegar and baking soda. Ask which way it shifted.
+T Have students write the "complaint letter" of a system you keep disturbing.
+M Equilibrium does not mean the reaction has stopped.
+S c 13-1-chemical-equilibria ; c 13-2-equilibrium-constants ; c 13-3-shifting-equilibria-le-chateliers-principle
+@ titration-buffers-and-conjugate-acids | 12 | Chemistry 4 | Brønsted acids, buffers and titration
+Your blood stays near pH 7.4 all day, even after you drink soda. A buffer is doing that.
+& A <b>Brønsted acid</b> gives away H⁺, and a <b>Brønsted base</b> takes it. After an acid gives its H⁺, what is left is its <b>conjugate base</b>.
+& Water can do both jobs. It is <b>amphoteric</b>. A little of it always splits: [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ at 25 °C.
+## Strong and weak
+| | Strong acid | Weak acid
+| In water | Splits completely | Splits a little
+| Examples | HCl, HNO₃, H₂SO₄ | Acetic, citric, carbonic
+| pH of 0.10 M | 1.00 for HCl | 2.87 for acetic acid
+## The pH toolkit
+| You know | Do this
+| [H⁺] | pH = −log[H⁺]
+| [OH⁻] | pOH = −log[OH⁻], then pH = 14 − pOH
+| pH | [H⁺] = 10⁻ᵖᴴ
+## Buffers
+A buffer is a weak acid together with its conjugate base. Add acid and the base part takes it. Add base and the acid part answers. pH = pKₐ + log([base] ÷ [acid]).
+## Titration
+You add a base of known strength to an acid until they just cancel, the <b>equivalence point</b>. An indicator changes color near it.
+= MₐVₐ = MᵦVᵦ | For an acid and a base that react one to one.
+? It takes 25.0 mL of 0.100 M NaOH to neutralize 20.0 mL of vinegar solution. What is its molarity?
+- The reaction is one to one.
+- Mₐ = 0.100 × 25.0 ÷ 20.0 = 0.125 M.
+Q What is the conjugate base of H₂O? | OH⁻.
+Q What is the pH of 0.0010 M NaOH? | 11. pOH is 3, and 14 − 3 = 11.
+Q Which pair is a buffer: HCl with NaCl, or CH₃COOH with CH₃COONa? | The second. You need a weak acid and its conjugate base.
+L Which drink fights back? | Red cabbage juice, water, milk, a pinch of baking soda in water, vinegar and a dropper | Put 50 mL of each liquid in its own glass and add cabbage juice to all. ; Match the starting color. ; Add vinegar one drop at a time and count drops until the color changes. ; Compare. | Liquid, Starting color, Drops to change | Water changes almost at once. Milk and baking soda take many more drops, because they can absorb some acid.
+T Titrate vinegar with baking soda solution and cabbage juice, using droppers instead of burettes. Compare brands.
+T Ask why a person who breathes too fast gets blood that is too basic. Carbonic acid is the link.
+M Weak does not mean safe or dilute. It means the acid splits only partly.
+S c 14-1-bronsted-lowry-acids-and-bases ; c 14-6-buffers ; c 14-7-acid-base-titrations
+@ redox-reactions-and-electrochemistry | 12 | Chemistry 4 | Redox reactions, batteries and electrolysis
+Batteries, rust and breathing run on the same thing: electrons moving from one substance to another.
+& <b>Oxidation</b> is losing electrons. <b>Reduction</b> is gaining them. They always happen together. Remember OIL RIG: oxidation is loss, reduction is gain.
+& The substance that gets oxidized is the <b>reducing agent</b>, because it gives electrons to the other one.
+## Oxidation numbers
+| Rule | Value
+| An element by itself | 0
+| A simple ion | Its charge
+| Oxygen, usually | −2
+| Hydrogen, usually | +1
+| All atoms in a neutral compound | Add up to 0
+## Two kinds of cells
+| | Galvanic cell | Electrolytic cell
+| Energy | Makes electricity | Uses electricity
+| Happens by itself? | Yes | No, it needs a power source
+| Example | Battery | Plating silver on a spoon
+| Oxidation at | Anode | Anode
+| Reduction at | Cathode | Cathode
+## Rust
+Iron loses electrons where it is wet, and oxygen takes them. Salt water speeds it up by carrying ions. Paint keeps water out. Zinc coating protects iron because zinc is oxidized first.
+= E°cell = E°cathode − E°anode | A positive answer means the reaction can run by itself.
+? Find the voltage of a zinc and copper cell. E° is +0.34 V for Cu²⁺/Cu and −0.76 V for Zn²⁺/Zn.
+- Copper has the higher value, so it is the cathode. Zinc is the anode.
+- E° = 0.34 − (−0.76) = 1.10 V.
+- Zinc is used up, and copper builds up.
+Q What is the oxidation number of Mn in KMnO₄? | +7. K is +1 and four O are −8, so Mn must be +7.
+Q In 2Na + Cl₂ → 2NaCl, what is oxidized? | Sodium. It goes from 0 to +1.
+Q Why do ships have zinc blocks on the hull? | Zinc is oxidized before the steel. It is called sacrificial protection.
+L Fruit battery | Four calamansi or lemons, four galvanized (zinc) nails, four copper wires or copper coins, clips or wire, and a small LED | Roll the fruit to loosen the juice. ; Push a nail and a piece of copper into each one, not touching. ; Join the copper of one fruit to the nail of the next. ; Connect the ends to the LED. Turn it around if nothing happens. | Number of fruits, Voltage or LED on?, Notes | Each fruit gives a little under 1 V, so a red LED usually needs three or more in a row. The energy comes from the zinc, not from the fruit. | Do not eat the fruit after.
+T Leave nails in water, salt water, oil, and boiled water under oil for a week. Predict the order of rusting first.
+T Clean tarnished silver with foil, hot water and baking soda, and have students find the anode.
+M The anode is not always positive. It is wherever oxidation happens.
+S c 17-1-review-of-redox-chemistry ; c 17-2-galvanic-cells ; c 17-6-corrosion ; c 17-7-electrolysis
+@ entropy-and-gibbs-free-energy | 12 | Chemistry 4 | Entropy, Gibbs free energy and spontaneous reactions
+Perfume spreads across a room by itself. It never gathers back into the bottle. Entropy explains why.
+& <b>Entropy</b>, S, measures how many ways energy and particles can be spread out. The <b>second law</b> says the total entropy of the universe goes up in every real process.
+& A <b>spontaneous</b> change can happen without outside help. It may still be very slow.
+## Does entropy go up?
+| Change | Entropy
+| Solid to liquid to gas | Up
+| Dissolving most salts | Usually up
+| Heating | Up
+| More gas molecules formed | Up
+| Gas to solid | Down
+## Four cases
+| ΔH | ΔS | Spontaneous?
+| Negative | Positive | Always
+| Positive | Negative | Never
+| Negative | Negative | Only at low temperature
+| Positive | Positive | Only at high temperature
+= ΔG = ΔH − TΔS | ΔG below zero means spontaneous. Keep T in kelvin and use the same energy unit.
+? Ice melting has ΔH = +6.01 kJ/mol and ΔS = +22.0 J/(mol·K). Is it spontaneous at 25 °C?
+- Change units: 22.0 J is 0.0220 kJ.
+- ΔG = 6.01 − 298 × 0.0220 = 6.01 − 6.56 = −0.55 kJ/mol.
+- It is negative, so ice melts. At 273 K the answer is about zero, and that is the melting point.
+Q Does 2H₂O₂(l) → 2H₂O(l) + O₂(g) raise entropy? | Yes. A gas is formed from a liquid.
+Q ΔH is −100 kJ and ΔS is +0.20 kJ/K. When is it spontaneous? | At every temperature.
+Q Diamond turning into graphite is spontaneous. Why don't rings turn gray? | Spontaneous says nothing about speed. The activation energy is enormous.
+L Shuffle the order out | Ten coins | Lay all ten heads up. ; Shake and drop them, and count heads. ; Do it 30 times. ; Make a bar chart of how often you got each number. | Drop, Heads | Five heads is common because there are 252 ways to get it. Ten heads has only one way out of 1,024. Nature moves toward the likely side.
+T Drop food color into still water and ask students to describe it without saying "wants to."
+T Stretch a wide rubber band quickly against your lip, then let it relax. It warms, then cools. Discuss ΔH and ΔS.
+M Entropy can go down in one place, such as a freezer, if it goes up more somewhere else.
+S c 16-2-entropy ; c 16-4-free-energy ; c 16-3-the-second-and-third-laws-of-thermodynamics
+@ organic-chemistry-hydrocarbons-and-functional-groups | 9,11 | Chemistry 2 | Organic chemistry: hydrocarbons and functional groups
+Cooking gas, alcohol, plastic and aspirin are all built around carbon.
+& Carbon has four valence electrons, so it makes four bonds. It can link into chains, branches and rings, which is why there are millions of organic compounds.
+& A <b>functional group</b> is the part that does the reacting. Same group, similar behavior.
+## Hydrocarbons
+| Family | Bond | General formula | Example
+| Alkane | Single | CₙH₂ₙ₊₂ | Propane, C₃H₈
+| Alkene | One double | CₙH₂ₙ | Ethene, C₂H₄
+| Alkyne | One triple | CₙH₂ₙ₋₂ | Ethyne, C₂H₂
+| Aromatic | Ring with shared electrons | Varies | Benzene, C₆H₆
+## Counting carbons
+1 meth-, 2 eth-, 3 prop-, 4 but-, 5 pent-, 6 hex-, 7 hept-, 8 oct-, 9 non-, 10 dec-.
+## Functional groups
+| Family | Group | You know it from
+| Alcohol | −OH | Rubbing alcohol
+| Haloalkane | −Cl, −Br, −F | Refrigerants, PVC building block
+| Aldehyde | −CHO | Cinnamon, formalin
+| Ketone | C=O inside the chain | Acetone
+| Carboxylic acid | −COOH | Vinegar
+| Ester | −COO− | Banana and pineapple smells
+| Amine | −NH₂ | Fishy smells
+## Reactions to know
+<b>Combustion</b> burns to CO₂ and H₂O. <b>Addition</b> puts atoms across a double bond. <b>Condensation</b> joins two molecules and drops out water. <b>Saponification</b> turns fat and a strong base into soap and glycerol. <b>Polymerization</b> links small units into plastic.
+= carbon always makes 4 bonds | Count them in every structure you draw.
+? Name CH₃−CH₂−CH₂−CH₃ and write its combustion.
+- Four carbons with single bonds: butane, C₄H₁₀.
+- Balance: 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O.
+Q Is C₅H₁₀ an alkane? | No. An alkane with 5 carbons is C₅H₁₂. C₅H₁₀ is an alkene or a ring.
+Q What group makes vinegar an acid? | The carboxylic acid group, −COOH.
+Q What are isomers? | Molecules with the same formula but a different arrangement, such as butane and 2-methylpropane.
+L Make a plastic from milk | A cup of milk, vinegar, a pot, a strainer and tissue | Warm the milk until it steams, but do not boil it. ; Stir in 4 teaspoons of vinegar. ; Strain out the lumps and press them dry. ; Shape them and let them dry for two days. | Milk used, Lumps after straining, After two days | Acid makes the protein casein clump into long tangled chains, a natural polymer. Buttons were once made from it. | An adult should heat the milk. Do not eat it.
+T Build isomers of C₅H₁₂ from toothpicks and clay, and see which team finds all three.
+T Bring five smells, such as vinegar, nail polish remover, cinnamon, alcohol and ripe banana, and match each to its group.
+M Organic in chemistry means carbon-based. It does not mean natural or grown without pesticide.
+S c 20-1-hydrocarbons ; c 20-2-alcohols-and-ethers ; c 20-3-aldehydes-ketones-carboxylic-acids-and-esters

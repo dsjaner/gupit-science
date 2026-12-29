@@ -1,0 +1,501 @@
+@ body-organization-and-tissues | 11 | Biology 2 | How the body is organized: tissues, organs and systems
+Eleven systems run at once, and you notice them only when one goes wrong.
+& Cells form <b>tissues</b>, tissues form <b>organs</b>, and organs form <b>systems</b>. No system works alone.
+## Four kinds of tissue
+| Tissue | Job | Where
+| Epithelial | Covers and lines | Skin, gut, airways
+| Connective | Supports and joins | Bone, blood, fat, tendon
+| Muscle | Moves | Skeletal, heart, smooth
+| Nervous | Sends signals | Brain, nerves
+## The systems
+| System | Main organs | Job
+| Skin (integumentary) | Skin, hair, nails | Protects, controls heat
+| Skeletal | Bones, joints | Supports, makes blood cells
+| Muscular | Muscles | Moves, makes heat
+| Nervous | Brain, spinal cord, nerves | Fast control
+| Endocrine | Glands | Slow control by hormones
+| Circulatory | Heart, blood vessels | Transport
+| Lymphatic and immune | Lymph nodes, spleen | Defense
+| Respiratory | Lungs | Oxygen in, CO₂ out
+| Digestive | Stomach, intestines, liver | Breaks down food
+| Urinary | Kidneys, bladder | Cleans blood, balances water
+| Reproductive | Testes, ovaries, uterus | Makes new life
+## Words for places
+| Word | Means | Opposite
+| Superior | Toward the head | Inferior
+| Anterior | Front | Posterior
+| Medial | Toward the midline | Lateral
+| Proximal | Closer to the trunk | Distal
+= cell → tissue → organ → system → you | Structure fits function. Thin where things must pass, thick where things rub.
+? The heart is an organ. Show that it has all four tissues.
+- Muscle does the pumping, and epithelium lines the inside.
+- Connective tissue holds the valves, and nerves change the speed.
+Q What tissue is blood? | Connective tissue.
+Q Is the elbow proximal or distal to the wrist? | Proximal. It is closer to the trunk.
+Q Name three systems you use to pick up a pen. | Nervous, muscular and skeletal. (Others help too.)
+L Label a real joint | A raw chicken wing, small scissors, gloves and a tray | Feel the joints and bend the wing. ; Cut the skin and peel it back. ; Find muscle, the white tendons, the shiny cartilage and the fat. ; Pull one tendon and see what moves. | Tissue, Color and feel, Job | Pulling a tendon bends the wing tip, just as the muscles in your forearm move your fingers. | Raw chicken carries germs. Wear gloves, and wash hands, tools and tables with soap.
+T Draw a classmate's outline on paper and have each group add one system at the right size and place.
+T Describe a daily event, such as running for a jeepney, and have each system "report" what it did.
+M Muscle is not just meat on bones. Your gut and blood vessels have muscle too.
+S a 1-2-structural-organization-of-the-human-body ; a 4-1-types-of-tissues ; a 1-6-anatomical-terminology
+@ skeletal-system | 11 | Biology 2 | The skeletal system: bones and joints
+You were born with more bones than you have now.
+& Babies have around 270 pieces of bone and cartilage. Many join as you grow, and most adults end up with <b>206</b>.
+& Bone is alive. It has blood vessels, it heals, and it gets stronger when you use it.
+## What the skeleton does
+Support, protection, movement, storage of calcium, and making blood cells in the red marrow.
+## Two parts
+| Axial (80 bones) | Appendicular (126 bones)
+| Skull, spine, ribs, breastbone | Arms, legs, shoulders, hips
+## Bones to know
+| Common name | Bone
+| Collarbone | Clavicle
+| Shoulder blade | Scapula
+| Upper arm | Humerus
+| Forearm | Radius (thumb side), ulna
+| Thigh | Femur, the longest
+| Kneecap | Patella
+| Shin | Tibia, with the thin fibula beside it
+| Smallest bone | Stapes, in the ear
+## Joints
+| Type | Movement | Example
+| Ball and socket | All directions | Shoulder, hip
+| Hinge | One direction | Elbow, knee
+| Pivot | Turning | Neck
+| Saddle | Two directions | Base of the thumb
+| Fused | None | Skull
+<b>Ligaments</b> join bone to bone. <b>Tendons</b> join muscle to bone. <b>Cartilage</b> cushions the ends.
+= bone = hard minerals + flexible collagen | Take away one and it either crumbles or bends.
+? A 1.60 m person has a 43 cm femur. What fraction of their height is it?
+- 43 ÷ 160 = 0.27, about a quarter.
+- Scientists work backward from this to guess height from a single bone.
+Q Which cells build bone, and which break it down? | Osteoblasts build. Osteoclasts break it down.
+Q What vitamin helps you absorb calcium? | Vitamin D, which your skin makes in sunlight.
+Q A torn ligament and a torn tendon: what is the difference? | A ligament joins two bones. A tendon joins a muscle to a bone.
+L Rubber bone | Two clean, cooked chicken leg bones, vinegar, a jar and an old pan | Put one bone in vinegar for 3 to 5 days, changing the vinegar once. ; Rinse and try to bend it. ; Have an adult bake the other bone for an hour or more, let it cool, and press it. ; Compare. | Bone, Bends?, Breaks? | Vinegar dissolves the minerals and leaves bendy collagen. Baking destroys the collagen and leaves brittle mineral.
+T Compare bridges of straws, solid sticks and paper tubes of equal mass. Ask why long bones are hollow.
+T Measure forearm and height for the whole class, plot them, and predict a "missing person" from one bone length.
+M Bones are not dry and dead. That is only what they look like in a museum.
+S a 6-1-the-functions-of-the-skeletal-system ; a 7-1-divisions-of-the-skeletal-system ; a 9-1-classification-of-joints
+@ muscular-system | 11 | Biology 2 | The muscular system and how muscles contract
+Muscles can only pull. Every push you make is a muscle pulling somewhere else.
+& You have more than 600 muscles that move your skeleton. They work in pairs: when the <b>biceps</b> shortens, the <b>triceps</b> relaxes.
+## Three kinds
+| Kind | Control | Striped? | Where
+| Skeletal | You choose | Yes | On bones
+| Cardiac | Automatic | Yes | Heart
+| Smooth | Automatic | No | Gut, blood vessels
+## How one contracts
+A nerve releases <b>acetylcholine</b>. The signal spreads over the muscle cell and frees <b>calcium</b> inside it. Calcium uncovers sites on <b>actin</b>. <b>Myosin</b> heads grab them, pull, let go and grab again, using ATP. The strands slide past each other. They do not shrink.
+## Muscles to know
+| Muscle | Does
+| Biceps | Bends the elbow
+| Triceps | Straightens the elbow
+| Quadriceps | Straightens the knee
+| Hamstrings | Bends the knee
+| Gastrocnemius (calf) | Points the toes
+| Gluteus maximus | Straightens the hip, for climbing
+| Diaphragm | Breathing in
+## Tired and sore
+Quick fatigue comes from changes inside the working cell, not simply from lactic acid. Soreness a day later comes from tiny damage that heals and makes the muscle stronger.
+= calcium switches it on, ATP does the work | ATP is also needed to let go. Without it, muscles lock, as in rigor mortis.
+? You hold a 50 N bag with your elbow at a right angle. Your hand is 35 cm from the elbow, and your biceps attaches 5 cm from it. How hard must the biceps pull? (Ignore the weight of the arm.)
+- Torques balance: F × 5 = 50 × 35.
+- F = 350 N, seven times the load. Your arm trades force for speed and reach.
+Q Which kind of muscle moves food along your gut? | Smooth muscle.
+Q What happens to the triceps when you bend your elbow? | It relaxes and gets longer.
+Q Why do you shiver? | Quick muscle contractions give off heat.
+L Tire a finger | A clothespin and a timer | Squeeze the clothespin fully open and closed as many times as you can in 30 seconds. ; Without resting, do it four more times. ; Rest 5 minutes and try the other hand. ; Graph the counts. | Round, Strong hand, Other hand | The count drops each round and comes back with rest. Your brain gets tired of it before the muscle truly fails.
+T Build an arm from cardboard, a pin and two strings or balloons. Show that one string can't do both jobs.
+T Have students overlap the fingers of both hands and slide them together to model actin and myosin.
+M Muscle does not turn into fat, and fat does not turn into muscle. They are different tissues.
+S a 10-2-skeletal-muscle ; a 10-3-muscle-fiber-contraction-and-relaxation ; a 11-2-naming-skeletal-muscles
+@ nervous-system | 11 | Biology 2 | The nervous system: neurons, brain and reflexes
+Touch a hot pan and your hand moves before you feel the pain.
+& The <b>central</b> nervous system is the brain and spinal cord. The <b>peripheral</b> system is all the nerves outside them.
+& A <b>neuron</b> takes in signals at its <b>dendrites</b> and sends one down its <b>axon</b>. At the gap, called a <b>synapse</b>, it passes the message with chemicals.
+## Parts of the brain
+| Part | Handles
+| Frontal lobe | Planning, speech, movement
+| Parietal lobe | Touch, sense of place
+| Temporal lobe | Hearing, memory
+| Occipital lobe | Vision
+| Cerebellum | Balance and smooth movement
+| Brainstem | Breathing and heartbeat
+| Hypothalamus | Hunger, thirst, temperature
+## The automatic side
+| Sympathetic, "fight or flight" | Parasympathetic, "rest and digest"
+| Heart faster | Heart slower
+| Pupils open | Pupils narrow
+| Digestion slows | Digestion speeds up
+## How the signal moves
+At rest, the inside of a neuron is about −70 mV. When it is triggered, sodium rushes in and the inside turns positive. Then potassium leaves and resets it. This <b>action potential</b> is all or nothing. A coat of <b>myelin</b> lets it jump ahead, up to about 120 m/s.
+## Chemical messengers
+| Messenger | Linked with
+| Acetylcholine | Muscle movement
+| Dopamine | Reward, movement
+| Serotonin | Mood, sleep
+| GABA | Calming signals
+= stimulus → receptor → sensory neuron → spinal cord → motor neuron → muscle | That is a reflex. The brain hears about it afterward.
+? A signal goes 1.0 m from your toe to your spine at 50 m/s. How long does it take?
+- 1.0 ÷ 50 = 0.020 s.
+- Choosing to move takes around 0.2 s, about ten times longer. That is why reflexes skip the brain.
+Q Which part of the brain keeps you breathing while you sleep? | The brainstem.
+Q Which system is active before an exam? | The sympathetic system.
+Q In multiple sclerosis, myelin is damaged. What happens to signals? | They slow down or fail.
+L How far apart can you feel? | A paper clip bent into a U and a ruler | Set the two points 5 cm apart. ; With their eyes closed, touch a partner lightly with one or two points. ; They say "one" or "two." Bring the points closer until they get it wrong. ; Compare fingertip, palm and back. | Body part, Smallest gap felt (mm) | Fingertips feel gaps of about 2 to 3 mm. Your back may need 40 mm. More nerve endings mean finer touch. | Touch gently, and stay away from eyes.
+T Hold hands in a circle and pass a squeeze. Time it, then divide by the number of people.
+T Shine a phone light near one eye and watch both pupils. Ask students to draw the reflex path.
+M You do not use only 10% of your brain. Scans show activity across nearly all of it.
+S a 12-1-basic-structure-and-function-of-the-nervous-system ; a 12-4-the-action-potential ; a 13-2-the-central-nervous-system ; a 15-1-divisions-of-the-autonomic-nervous-system
+@ senses-eye-and-ear | 11 | Biology 2 | The senses: how the eye and ear work
+You have a hole in your vision right now. Your brain hides it from you.
+& Every sense turns something outside you, such as light, pressure or chemicals, into nerve signals. The brain does the seeing and hearing.
+## The eye
+| Part | Job
+| Cornea | Does most of the focusing
+| Iris and pupil | Control the light
+| Lens | Fine focus for near and far
+| Retina | Senses light
+| Rods | Dim light, no color
+| Cones | Color and detail
+| Optic nerve | Sends signals out. There are no receptors here, so it is a blind spot
+## The ear
+| Part | Job
+| Eardrum | Shakes with sound
+| Hammer, anvil, stirrup | Make the push stronger
+| Cochlea | Hair cells turn waves into signals
+| Semicircular canals | Sense turning, for balance
+| Eustachian tube | Evens out pressure. It "pops"
+## The others
+| Sense | Receptors
+| Taste | Buds for sweet, sour, salty, bitter and umami
+| Smell | Around 400 kinds of receptors
+| Touch | Pressure, heat, cold, pain
+| Body position | In muscles and joints
+## Common problems
+| Problem | What happens
+| Nearsighted | Image lands in front of the retina
+| Farsighted | Image lands behind it
+| Cataract | The lens turns cloudy
+| Noise damage | Hair cells die and do not grow back
+= light → cornea → pupil → lens → retina → optic nerve → brain | The image on the retina is upside down.
+? The eye focuses light 24 mm from the lens system. What is its power in diopters for a far object?
+- Power = 1 ÷ focal length in meters = 1 ÷ 0.024.
+- About 42 diopters in this simple model. Reading glasses are often +1 to +3.
+Q Why is it hard to see color at night? | Cones need more light, and rods do not sense color.
+Q Why do you get dizzy after spinning? | Fluid in the semicircular canals keeps moving after you stop.
+Q Why does food taste dull with a cold? | Much of flavor is smell, and your nose is blocked.
+L Find your blind spot | Paper and a pen | Draw a small X on the left and a dot 8 cm to its right. ; Hold the paper at arm's length, close your left eye and look at the X. ; Bring it closer slowly until the dot disappears. ; Measure the distance, then try a line running through the dot. | Eye, Distance where it vanishes (cm) | The dot disappears when its image lands on your optic nerve. With a line, your brain fills in the gap and shows you something that is not there.
+T Hold your nose and taste apple and singkamas with eyes closed. Tally how many get it wrong.
+T Measure how loud the canteen, street and classroom are with a phone app and compare with safe limits.
+M The tongue does not have separate zones for each taste. Every zone can sense all five.
+S a 14-1-sensory-perception ; b 36-5-vision ; b 36-4-hearing-and-vestibular-sensation
+@ endocrine-system-and-hormones | 9,11 | Biology 2 | The endocrine system: glands and hormones
+One gland the size of a pea tells many of the others what to do.
+& <b>Hormones</b> are chemical messages carried by blood. They reach every cell, but only cells with the right <b>receptor</b> answer.
+## Glands and what they send
+| Gland | Hormone | Effect
+| Pituitary | Growth hormone, TSH, FSH, LH, ADH | Growth, and control of other glands
+| Thyroid | Thyroxine | How fast you use energy. Needs iodine
+| Parathyroid | PTH | Raises blood calcium
+| Adrenal | Adrenaline, cortisol | Quick and long stress
+| Pancreas | Insulin, glucagon | Lowers and raises blood sugar
+| Pineal | Melatonin | Sleep
+| Ovaries | Estrogen, progesterone | Menstrual cycle, pregnancy
+| Testes | Testosterone | Sperm, body changes
+## Nerves or hormones?
+| | Nervous | Endocrine
+| Speed | Milliseconds | Seconds to days
+| Path | Nerves | Blood
+| Lasts | Briefly | Longer
+## Feedback
+<b>Negative feedback</b> undoes a change, like a thermostat. Most hormones work this way. <b>Positive feedback</b> pushes it further, as in childbirth.
+## When it fails
+| Problem | Cause
+| Type 1 diabetes | The body destroys the cells that make insulin
+| Type 2 diabetes | Cells respond poorly to insulin
+| Goiter | Often too little iodine
+= high sugar → insulin → sugar goes down; low sugar → glucagon → sugar goes up | They work against each other to keep you steady.
+? Blood sugar is 90 mg/dL, rises to 140 after lunch, and is back to 95 two hours later. Explain.
+- Digested food raises blood sugar, and the pancreas releases insulin.
+- Cells and the liver take in glucose, so the level falls.
+- Less sugar means less insulin. That is negative feedback.
+Q Why is salt sold with iodine? | The thyroid needs it to make its hormone, and it prevents goiter.
+Q Which hormone makes your heart race in fear? | Adrenaline (epinephrine).
+Q Why must insulin be injected and not swallowed? | It is a protein, so the stomach would digest it.
+L Be the pancreas | A bowl, a pile of beans (sugar), and cards with meals and activities | Start with 20 beans in the bowl. The target is 15 to 25. ; Draw a card: "ate rice, +10" or "ran, −8." ; The insulin player may remove up to 6, and the glucagon player may add up to 6. ; Graph the count, then play again with no insulin player. | Turn, Card, Beans before, Beans after | With both players it stays in range. Without insulin it climbs and stays high, which is untreated diabetes.
+T Match gland, hormone and effect cards in a race, then add "what if there is too much?"
+T Interview a family member or health worker about living with diabetes, and map what they say to the feedback loop.
+M Hormones are not only for teenagers. Some are at work in you from before birth until death.
+S a 17-1-an-overview-of-the-endocrine-system ; a 17-2-hormones ; a 17-9-the-endocrine-pancreas
+@ heart-and-circulatory-system | 9,11 | Biology 2 | The heart, blood vessels and circulation
+Your heart beats about 100,000 times a day, and it pumps for two separate loops.
+& The <b>right side</b> sends blood to the lungs. The <b>left side</b> sends it to the whole body, so its wall is thicker.
+## The path of blood
+Body → vena cava → right atrium → tricuspid valve → right ventricle → pulmonary artery → <b>lungs</b> → pulmonary vein → left atrium → mitral valve → left ventricle → aorta → body.
+## Vessels
+| | Arteries | Capillaries | Veins
+| Carry blood | Away from the heart | Between the two | Back to the heart
+| Wall | Thick, stretchy | One cell thick | Thin, with valves
+| Pressure | High | Low | Lowest
+## What is in blood
+| Part | About how much | Job
+| Plasma | 55% | Carries food, hormones, waste
+| Red cells | 45% in all, with the next two under 1% | Carry oxygen on hemoglobin
+| White cells | | Fight germs
+| Platelets | | Clot
+## The beat
+The <b>SA node</b> starts each beat. The first sound, "lub," is the valves between the chambers closing. "Dub" is the valves to the arteries closing. An ECG shows it as P (atria), QRS (ventricles) and T (reset).
+## Blood pressure
+120/80 means 120 mmHg when the heart squeezes and 80 when it rests. High pressure damages vessels quietly for years, so it is worth checking.
+= cardiac output = heart rate × stroke volume | Arteries go away from the heart. That is what the name means, not "oxygen-rich."
+? At rest, a heart beats 70 times a minute and pumps 70 mL each time. How much is that in a minute?
+- 70 × 70 = 4,900 mL, about 5 liters.
+- That is about all the blood in your body, every minute.
+Q Which artery carries blood with little oxygen? | The pulmonary artery.
+Q Why do veins have valves? | Pressure is low there, and valves keep blood from falling back.
+Q Why does blocking a small heart artery cause a heart attack? | The muscle it feeds gets no oxygen and starts to die.
+L Your heart after exercise | A timer | Find your pulse at the wrist with two fingers. Count for 30 seconds and double it. ; Jump in place for one minute. ; Count again right away, then every minute for 5 minutes. ; Graph it and compare with others. | Minute, Beats per minute | The rate jumps, then falls. People who are fitter usually recover sooner. | Skip the jumping if you have a heart or breathing condition.
+T Chalk the heart on the ground with four rooms. Students walk the path, trading a blue card for a red one at the lungs.
+T Build a stethoscope from a funnel and a hose, and count "lub-dub."
+M Blood is never blue. With less oxygen it is dark red. Veins only look blue through skin.
+S a 19-1-heart-anatomy ; a 20-1-structure-and-function-of-blood-vessels ; a 18-1-an-overview-of-blood ; a 20-2-blood-flow-blood-pressure-and-resistance
+@ respiratory-system | 9,11 | Biology 2 | The respiratory system: breathing and gas exchange
+Spread flat, the inside of your lungs would cover most of a badminton court.
+& Air goes through the nose, throat (pharynx), voice box (larynx), windpipe (<b>trachea</b>), <b>bronchi</b> and <b>bronchioles</b>, and ends in tiny sacs called <b>alveoli</b>.
+& Alveoli are one cell thick and wrapped in capillaries, so oxygen goes in and carbon dioxide comes out by simple diffusion.
+## Breathing in and out
+| | In | Out (at rest)
+| Diaphragm | Pulls down | Relaxes up
+| Ribs | Up and out | Down and in
+| Chest volume | Bigger | Smaller
+| Pressure inside | Below the air outside | Above it
+That is Boyle's law, about 12 to 20 times a minute.
+## What changes in the air
+| Gas | Breathed in | Breathed out
+| Oxygen | 21% | About 16%
+| Carbon dioxide | 0.04% | About 4 to 5%
+| Nitrogen | 78% | 78%
+## Lung volumes
+| Name | About
+| Tidal volume, a normal breath | 0.5 L
+| Vital capacity, the most you can move | 3 to 5 L
+| Residual volume, always left inside | 1.2 L
+## Why you need to breathe
+Mostly it is rising CO₂, not falling oxygen, that makes you gasp. It makes blood more acidic, and your brainstem notices.
+## Problems
+| Problem | What happens
+| Asthma | Airways narrow and swell
+| COPD | Airways and alveoli are damaged, most often by smoking
+| Pneumonia | Alveoli fill with fluid
+| TB | Bacteria damage the lungs. It is curable with the full treatment
+= air in one minute = breaths × tidal volume | Gases always go from higher to lower partial pressure.
+? You breathe 15 times a minute, 0.5 L each time. How much air is that in a day?
+- 15 × 0.5 = 7.5 L in a minute.
+- 7.5 × 1,440 minutes = 10,800 L in a day.
+Q Why is carbon monoxide deadly? | It holds hemoglobin over 200 times more tightly than oxygen does.
+Q What keeps food out of the windpipe? | The epiglottis.
+Q Why do people who live high in the mountains have more red blood cells? | There is less oxygen in each breath, so the body makes more carriers.
+L Lung in a bottle | A plastic bottle, two balloons, a straw, tape and scissors | Cut the bottom off the bottle. ; Tape a balloon to the straw and hang it inside through the neck. Seal the neck. ; Stretch a cut balloon over the open bottom. ; Pull the bottom sheet down, then push it up. | Bottom sheet, Balloon inside, Which part of breathing? | Pulling down makes more space, pressure falls, and the balloon fills. You did not blow into it. Lungs do not suck, either.
+T Measure lung capacity: breathe out through a hose into an upside-down bottle in a basin. Clean the hose for each person.
+T Compare the surface of one big orange and many small calamansi of the same total volume, then talk about alveoli.
+M Lungs have no muscles to inflate themselves. The diaphragm and ribs do that work.
+S a 22-1-organs-and-structures-of-the-respiratory-system ; a 22-3-the-process-of-breathing ; a 22-4-gas-exchange
+@ digestive-system-and-nutrition | 8,11 | Biology 2 | The digestive system and nutrition
+A meal takes one to three days to pass through about 9 meters of tube.
+& Digestion is <b>mechanical</b> (chewing, churning) and <b>chemical</b> (acid and enzymes). Muscles push food along by <b>peristalsis</b>, so you can even swallow upside down.
+## The path
+| Organ | What happens
+| Mouth | Teeth grind, and amylase starts on starch
+| Esophagus | Pushes food down
+| Stomach | Acid (pH 1 to 3) and pepsin work on protein
+| Small intestine | Most digestion, and nearly all absorption
+| Large intestine | Takes back water. Bacteria make some vitamins
+| Rectum and anus | Store and let out waste
+## The helpers
+| Organ | Adds
+| Liver | Bile, which breaks fat into droplets
+| Gallbladder | Stores the bile
+| Pancreas | Enzymes for everything, and bicarbonate to cancel the acid
+## Enzymes
+| Enzyme | Breaks | Into
+| Amylase | Starch | Sugars
+| Pepsin, trypsin | Protein | Shorter chains, then amino acids
+| Lipase | Fat | Fatty acids and glycerol
+## Built to absorb
+The small intestine is covered in finger-like <b>villi</b>, and each cell has even smaller <b>microvilli</b>. Sugars and amino acids go into blood. Most fats go into lymph first.
+## Nutrients
+| Nutrient | Needed for | Lack of it can cause
+| Vitamin A | Sight, immunity | Night blindness
+| Vitamin C | Healing, gums | Scurvy
+| Vitamin D | Bones | Rickets
+| Iron | Hemoglobin | Anemia
+| Iodine | Thyroid | Goiter
+= mouth → esophagus → stomach → small intestine → large intestine | The liver and pancreas help, but food never passes through them.
+? A plate has 45 g carbohydrate, 20 g protein and 10 g fat. How long would you walk to use it, at 4 kcal a minute?
+- Energy = 45 × 4 + 20 × 4 + 10 × 9 = 350 kcal.
+- 350 ÷ 4 = about 88 minutes.
+- Most of what you eat runs your body at rest, so nobody needs to "walk off" a meal.
+Q Why does the stomach not digest itself? | Mucus covers its wall, and the lining is replaced every few days.
+Q What does bile do? | It breaks fat into small drops so lipase can reach it. It is not an enzyme.
+Q Why does losing water from diarrhea need salt and sugar in the drink, not only water? | Sodium and glucose are absorbed together, and water follows them.
+L Digestion in a bag | Crackers, a banana, vinegar, dish soap, a zip bag, an old stocking and a tray | Mash the food in the bag with a little water (mouth). ; Add vinegar and squeeze for two minutes (stomach). ; Add a drop of soap for bile, then pour it all into the stocking over a tray (small intestine). ; Squeeze and see what comes through and what stays. | Step, What it looks like, Which organ | The liquid that passes through stands for absorbed nutrients. What stays is fiber and waste.
+T Mix oil and water, then add soap, to show what bile does.
+T Lay a 9 m rope from the board and have students mark each organ at its real length.
+M Most absorption does not happen in the stomach. It happens in the small intestine.
+S a 23-1-overview-of-the-digestive-system ; a 23-7-chemical-digestion-and-absorption-a-closer-look ; a 24-7-nutrition-and-diet
+@ urinary-system-and-kidneys | 9,11 | Biology 2 | The urinary system: how kidneys clean blood
+Your kidneys filter about 180 liters a day and give back almost all of it.
+& Blood enters the <b>kidneys</b>. Waste leaves as urine through the <b>ureters</b> to the <b>bladder</b>, and out through the <b>urethra</b>.
+& Each kidney has about a million tiny filters called <b>nephrons</b>.
+## Inside a nephron
+| Part | What happens
+| Glomerulus and capsule | Pressure pushes water and small things out. Cells and most protein stay
+| First (proximal) tubule | Takes back glucose, amino acids and most of the water and salt
+| Loop of Henle | Makes the tissue around it salty, so water can be pulled back
+| Last (distal) tubule | Fine control of salt and pH
+| Collecting duct | Takes back more water when ADH says so
+## Three steps
+<b>Filtration</b> out of blood, <b>reabsorption</b> back into blood, and <b>secretion</b> of extra waste into the tubule.
+## Balancing water
+| You are | ADH | Urine
+| Dehydrated | Up | Little, dark
+| Well hydrated | Down | More, pale
+Alcohol lowers ADH, so you lose more water than you should.
+## Other jobs
+Kidneys help control blood pressure, keep blood at the right pH, and tell the bones to make red blood cells.
+## Trouble
+| Sign | May point to
+| Glucose in urine | Diabetes
+| Protein in urine | Damaged filters
+| Sharp back pain | Kidney stone
+High blood pressure and diabetes are the leading causes of kidney failure. <b>Dialysis</b> cleans the blood with a machine.
+= urine = filtered − reabsorbed + secreted | 180 L filtered, about 1.5 L leaves. More than 99% goes back.
+? Kidneys filter 125 mL of fluid each minute. How much is that in a day?
+- 125 × 1,440 = 180,000 mL.
+- 180 L. Your body has only about 3 L of plasma, so it is cleaned about 60 times a day.
+Q Why is there no glucose in healthy urine? | The first tubule takes all of it back.
+Q What is urea made from? | Extra nitrogen from protein. The liver makes it.
+Q Where else does waste leave the body? | Lungs (CO₂), skin (a little salt and urea) and the liver, through bile.
+L Build a filter | Two cups, coffee filter or cloth, water, food color, sand and small beans | Mix water, color, sand and beans. This is "blood." ; Pour it through the filter. ; Write what passed and what stayed. ; Decide what a kidney would have to take back. | Item, Passed?, Stands for | Color passes, like urea and glucose. Sand and beans stay, like cells and protein. A filter alone is not enough: the kidney also takes the useful things back.
+T Mix three mystery "urine" samples from water, tea, sugar and egg white. Students test and diagnose them.
+T Work out how much water the class loses in a day, by sweat, breath and urine.
+M Drinking more water does not "flush toxins" in a healthy person. Kidneys do it all the time.
+S a 25-4-microscopic-anatomy-of-the-kidney ; a 25-5-physiology-of-urine-formation ; a 26-2-water-balance
+@ lymphatic-and-immune-system | 11 | Biology 2 | The immune system, vaccines and lymph
+Your body can make defenses against germs that do not exist yet.
+& The first defenses work on anything. The <b>adaptive</b> ones learn one germ and remember it.
+& The <b>lymphatic system</b> collects fluid that leaks from blood vessels and passes it through lymph nodes, where immune cells check it.
+## Three lines of defense
+| Line | What
+| 1. Barriers | Skin, mucus, stomach acid, tears
+| 2. Innate | Fever, swelling, cells that eat germs
+| 3. Adaptive | B cells and T cells
+## The cells
+| Cell | Does
+| Neutrophil | First to arrive, eats germs
+| Macrophage | Eats germs and shows the pieces to others
+| Helper T cell | Calls the others into action. HIV attacks these
+| Killer T cell | Destroys infected cells
+| B cell | Makes antibodies
+| Memory cell | Remembers for years
+## Four ways to be immune
+| | Natural | From medicine
+| Active: you make antibodies | After an infection | Vaccine
+| Passive: you receive them | From mother to baby | Antivenom, antitoxin
+## Vaccines
+A vaccine shows your body a harmless piece of the germ, or the instructions for one. Memory cells form. When the real germ comes, the answer is faster and stronger. When enough people are immune, the germ has trouble spreading, which protects those who can't be vaccinated.
+## When it goes wrong
+| Problem | What happens
+| Allergy | Overreacts to something harmless
+| Autoimmune disease | Attacks the body itself
+| AIDS | Too few helper T cells
+= herd threshold ≈ 1 − 1 ÷ R₀ | R₀ is how many people one sick person infects when no one is immune.
+? One person with measles can infect about 15 others. What share of people must be immune to stop it?
+- 1 − 1 ÷ 15 = 0.93.
+- About 93%. That is why measles comes back quickly when vaccination drops.
+Q Why do lymph nodes swell when you are sick? | Immune cells are multiplying inside them.
+Q Why do you need a new flu shot each year? | The virus changes, so old antibodies fit poorly.
+Q Is a baby's protection from breast milk active or passive? | Passive. The antibodies are the mother's.
+L Outbreak in the classroom | A cup for each student, water, a little baking soda, and red cabbage juice | One cup secretly has baking soda water. The rest have plain water. ; Each student mixes cups with three others and splits it back. ; Add cabbage juice to all. Blue-green means infected. ; Trace back to the first case, then repeat with half the class "vaccinated" and not mixing. | Round, Infected, Not infected | One case can reach up to eight people after three rounds. With vaccination, the chain breaks early. | Do not drink from the cups.
+T Match lock and key shapes cut from paper as antibodies and germs. Then change the germ slightly.
+T Bring in three health claims about "boosting immunity" and check each against a reliable source.
+M A fever is not the disease. It is often part of your defense. A very high or long fever still needs a doctor.
+S a 21-1-anatomy-of-the-lymphatic-and-immune-systems ; a 21-2-barrier-defenses-and-the-innate-immune-response ; b 42-2-adaptive-immune-response
+@ reproductive-system-and-development | 9,11 | Biology 2 | The reproductive system and human development
+Every person who has ever lived started as a cell about the size of a dot.
+& <b>Testes</b> make sperm and testosterone. <b>Ovaries</b> release eggs and make estrogen and progesterone. When a sperm and an egg join, usually in the <b>fallopian tube</b>, the result is a <b>zygote</b>.
+## The organs
+| Male | Job | Female | Job
+| Testes | Make sperm | Ovaries | Release eggs
+| Epididymis | Sperm mature here | Fallopian tubes | Where fertilization happens
+| Vas deferens | Carries sperm | Uterus | Where a baby grows
+| Prostate and other glands | Add fluid | Cervix | Opening of the uterus
+| Penis | Delivers sperm, passes urine | Vagina | Birth canal
+## The menstrual cycle, for a 28-day example
+| Days | What happens | Hormone
+| 1 to 5 | The lining leaves as a period | All low
+| 6 to 13 | An egg matures and the lining grows | FSH, estrogen
+| About 14 | An egg is released (ovulation) | LH surge
+| 15 to 28 | The lining is kept ready | Progesterone
+Cycles from about 21 to 35 days are common, and they vary, most of all in teenagers.
+## Before birth
+| Time | What is happening
+| Week 1 | The ball of cells attaches to the uterus
+| Weeks 3 to 8 | Embryo: the heart starts and organs form
+| Week 9 on | Fetus: grows and matures
+| About week 40 | Birth
+The <b>placenta</b> passes oxygen and food from the mother. The two blood supplies do not normally mix. Alcohol, smoke and some medicines can cross.
+## Staying healthy
+Condoms lower the risk of both pregnancy and infections. The HPV vaccine prevents most cervical cancer. Pain that stops you from daily life, or a missed period, is a reason to see a health worker.
+= 23 + 23 = 46 chromosomes | The sperm carries X or Y, so it sets the chromosomes for sex.
+? A cycle lasts 30 days. When is ovulation likely?
+- Ovulation comes about 14 days before the next period.
+- 30 − 14 = around day 16. This is an average, so it is not a reliable way to avoid pregnancy.
+Q What makes identical twins? | One zygote splits in two. Fraternal twins come from two eggs.
+Q Where does a fertilized egg attach? | The lining of the uterus.
+Q Which hormone do pregnancy tests look for? | hCG.
+L A timeline you can hold | String 4 m long, tape and small objects or drawings | Mark 40 weeks on the string, 10 cm each. ; Find how big the baby is at weeks 4, 8, 12, 20, 28 and 40. ; Hang an object of about that size at each mark, such as a poppy seed, a bean, a calamansi. ; Mark when each organ starts to work. | Week, Size, What is new | Most organs begin to form before week 8, often before a person knows they are pregnant.
+T Set up a question box with no names. Answer the questions with facts and respect.
+T Have students graph the four hormones over a cycle and find what triggers ovulation.
+M Menstrual blood is not dirty. It is the lining of the uterus.
+S a 27-1-anatomy-and-physiology-of-the-testicular-reproductive-system ; a 27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system ; a 28-2-embryonic-development
+@ skin-and-homeostasis | 11 | Biology 2 | The skin, body temperature and homeostasis
+It can be 20 °C or 38 °C outside. Inside, you stay close to 37 °C.
+& <b>Homeostasis</b> is keeping the inside steady while the outside changes. It uses feedback: a <b>receptor</b> notices, a <b>control center</b> decides, and an <b>effector</b> acts.
+& The <b>skin</b> is your largest organ, and one of the busiest effectors.
+## Layers of the skin
+| Layer | What is there
+| Epidermis | Dead, waterproof cells on top. Melanin below, against UV
+| Dermis | Blood vessels, nerves, sweat and oil glands, hair roots
+| Hypodermis | Fat that insulates and cushions
+## Hot and cold
+| Too hot | Too cold
+| Vessels near the skin widen | Vessels near the skin narrow
+| You sweat, and evaporation cools you | You shiver, and muscles make heat
+| You look for shade | You curl up and cover yourself
+## What the body holds steady
+| What | Normal range | Controlled by
+| Temperature | About 36.5 to 37.5 °C | Hypothalamus, skin, muscles
+| Blood sugar, before eating | 70 to 99 mg/dL | Pancreas, liver
+| Blood pH | 7.35 to 7.45 | Lungs, kidneys
+| Water and salt | Narrow | Kidneys, ADH
+## Heat illness
+| | Heat exhaustion | Heat stroke
+| Signs | Heavy sweating, weak, dizzy | Confused, very hot, may faint
+| Do | Rest in the shade, sip water, cool down | It is an emergency. Call for help and cool the person fast
+## Long-term habits
+Food, sleep, exercise and not smoking make every loop easier to run. Diabetes and COPD are what it looks like when one is strained for years.
+= stimulus → receptor → control center → effector → response | Negative feedback undoes the change. Positive feedback makes it bigger until something ends it, such as birth or a blood clot.
+? Evaporating 1 g of sweat takes about 2,400 J. How much heat leaves with half a liter of sweat?
+- 500 g × 2,400 = 1,200,000 J, or 1.2 MJ.
+- That is about 290 kcal. In humid weather sweat drips off instead, and cools you far less.
+Q Why does a fever make you shiver? | The hypothalamus raises its target, so your normal temperature feels too cold.
+Q Is blood clotting positive or negative feedback? | Positive. Platelets call more platelets until the hole is closed.
+Q Why do people with darker skin still need sun protection? | Melanin protects a lot, but not completely, from UV damage.
+L Sweat and wind | Two thermometers, two pieces of wet cloth, one dry cloth and a fan | Wrap one bulb in dry cloth and one in wet cloth. ; Read both, then turn on the fan. ; Read every minute for 5 minutes. ; Try again with the wet one inside a loose plastic bag. | Minute, Dry, Wet, Wet in a bag | The wet one drops several degrees. In the bag, the air gets humid and the cooling stops, like a muggy day in May.
+T Look at a drop of ink on a fingertip print and compare patterns. Then ask what else in skin differs between people.
+T Give groups a loop, such as thirst or blood sugar, cut into strips. They arrange it, then remove one strip and predict the disease.
+M Sweat itself does not cool you. Its evaporation does.
+S a 5-1-layers-of-the-skin ; a 5-3-functions-of-the-integumentary-system ; a 1-5-homeostasis

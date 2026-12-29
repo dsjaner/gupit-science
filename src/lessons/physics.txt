@@ -1,0 +1,708 @@
+@ units-vectors-and-scientific-notation | 7,11 | Physics 1 | Units, scientific notation and vectors
+A pilot who mixes up feet and meters, or forgets the wind, ends up in the wrong place.
+& Physics uses the <b>SI</b> units: meter, kilogram, second, ampere, kelvin, mole and candela. Other units, such as the newton, are built from these.
+& A <b>scalar</b> has only a size, like mass or time. A <b>vector</b> has a size and a direction, like velocity or force.
+## Prefixes
+| Prefix | Means | Prefix | Means
+| kilo (k) | 1,000 | milli (m) | 0.001
+| mega (M) | 1,000,000 | micro (µ) | 0.000001
+| giga (G) | 10⁹ | nano (n) | 10⁻⁹
+## Adding vectors
+On a line, add with signs. At a right angle, use the Pythagorean theorem for the size and tangent for the direction. For any other angle, split each vector into parts: Aₓ = A cos θ and A_y = A sin θ. Add the x parts, add the y parts, then combine.
+= R = √(Rₓ² + R_y²) and tan θ = R_y ÷ Rₓ | Draw the vectors tip to tail before you calculate.
+? You walk 30 m east, then 40 m north. How far are you from the start, and in what direction?
+- R = √(30² + 40²) = 50 m.
+- tan θ = 40 ÷ 30, so θ = 53°.
+- You are 50 m away, 53° north of east.
+Q Change 72 km/h to m/s. | 20 m/s. Divide by 3.6.
+Q A boat goes 4 m/s across a river that flows 3 m/s. How fast is it moving as seen from the shore? | 5 m/s.
+Q Find the x and y parts of a 10 N force at 30° above the ground. | 8.7 N across and 5.0 N up.
+L Treasure map with vectors | A compass app, a measuring tape and an open space | Hide an object. ; Write directions to it as four vectors, each with a distance and a direction. ; Trade maps with another group. ; Before walking, they add the vectors on paper and go straight there. | Vector, East part, North part | If the math is right, one straight walk lands on the same spot as the four separate ones.
+T Pull a ring with three spring scales until it stays still, then check that the three vectors add up to zero.
+T Give the same trip in three units and ask which answer is the odd one out.
+M 3 N plus 4 N is not always 7 N. It can be anything from 1 N to 7 N, depending on direction.
+S p 1-2-physical-quantities-and-units ; p 2-2-vectors-scalars-and-coordinate-systems ; p 3-3-vector-addition-and-subtraction-analytical-methods
+@ kinematic-equations-and-free-fall | 9,11 | Physics 1 | Motion graphs, kinematic equations and free fall
+Drop a coin and a book. Without air in the way, they land together.
+& When acceleration is steady, four short equations describe the whole motion. Near Earth's surface, falling things speed up by 9.8 m/s every second.
+## Reading motion graphs
+| Graph | Slope means | Area under it means
+| Position and time | Velocity | Not used
+| Velocity and time | Acceleration | Displacement
+| Acceleration and time | Not used | Change in velocity
+## The equations, and what each one leaves out
+| Equation | Missing
+| v = v₀ + at | Displacement
+| d = v₀t + ½at² | Final velocity
+| v² = v₀² + 2ad | Time
+| d = ½(v₀ + v)t | Acceleration
+## Choosing one
+List what you know, what you want, and what the problem never mentions. Pick the equation that leaves out that last one.
+= d = ½gt² for something dropped from rest | g is 9.8 m/s² downward. Choose up or down as positive and keep it.
+? You drop a stone into a well and hear nothing until 2.0 s later. How deep is the water, ignoring the time sound takes?
+- Known: v₀ = 0, a = 9.8, t = 2.0. Wanted: d.
+- d = ½ × 9.8 × 2.0² = 19.6 m.
+- It hits at v = 9.8 × 2.0 = 19.6 m/s.
+Q A tricycle goes from rest to 6 m/s in 3 s. How far does it go? | 9 m, from ½(0 + 6)(3).
+Q You throw a ball up at 14.7 m/s. How long until it stops at the top? | 1.5 s.
+Q What is its acceleration at the very top? | Still 9.8 m/s² down. Only its velocity is zero.
+L How fast are your hands? | A 30 cm ruler and a partner | Your partner holds the ruler from the top. Your fingers wait open at the 0 mark. ; They let go without warning, and you catch it. ; Read how many centimeters fell. ; Use t = √(2d ÷ 980) with d in centimeters. | Try, Distance (cm), Time (s) | A catch at 20 cm means about 0.20 s. Try it with a phone in your other hand and see what happens.
+T Tape a sheet of paper on top of a book and drop both. Then drop the paper alone. Ask what really slowed it.
+T Have students walk a graph: you sketch position and time, and they must move to match it.
+M Zero velocity does not mean zero acceleration.
+S p 2-5-motion-equations-for-constant-acceleration-in-one-dimension ; p 2-7-falling-objects ; p 2-8-graphical-analysis-of-one-dimensional-motion
+@ projectile-motion-lesson | 9,11 | Physics 1 | Projectile motion: range, height and time
+A thrown ball does two things at once. It moves sideways at a steady speed, and it falls like anything else.
+& Split the motion. <b>Sideways</b>, nothing pushes it (if we ignore air), so its speed stays the same. <b>Up and down</b>, gravity pulls it at 9.8 m/s².
+& Time is what connects the two. Find the time from the up and down part, then use it for the sideways part.
+## The parts
+| | Sideways | Up and down
+| Starting speed | v₀ cos θ | v₀ sin θ
+| Acceleration | 0 | −9.8 m/s²
+| Position | (v₀ cos θ)t | (v₀ sin θ)t − ½gt²
+## Shortcuts for flat ground
+Time in the air = 2v₀ sin θ ÷ g. Highest point = (v₀ sin θ)² ÷ 2g. Range = v₀² sin 2θ ÷ g.
+## The best angle
+On flat ground with no air, 45° goes farthest. Angles that add up to 90°, such as 30° and 60°, land in the same place.
+= range = v₀² sin 2θ ÷ g | Only for landing at the same height you threw from.
+? A ball rolls off a 1.25 m table at 2.0 m/s. How far from the table does it land?
+- Falling: 1.25 = ½ × 9.8 × t², so t = 0.505 s.
+- Sideways: 2.0 × 0.505 = 1.0 m.
+Q One bullet is dropped and one is fired flat from the same height. Which lands first? | They land together, on flat ground and with no air.
+Q A ball is kicked at 20 m/s at 45°. How far does it go? | About 41 m, from 400 ÷ 9.8.
+Q What is the velocity at the highest point? | v₀ cos θ, sideways. It is not zero.
+L Hit the cup on the first try | A table, a ruler for a ramp, a marble, a cup and a tape measure | Roll the marble along the table and time it to get its speed. ; Measure the table height and work out the falling time. ; Calculate where it will land and put the cup there. ; You get one try. | Speed (m/s), Height (m), Predicted distance, Real distance | Most misses are short. Rolling friction and slow timing are the usual reasons.
+T No lab? Use the free <a href="../../projectile-motion/">projectile motion simulator</a> on one phone or a projector. It has a full-screen button and a student sheet.
+T Film a thrown ball from the side and mark its position every few frames. Sideways gaps match, up and down gaps do not.
+M There is no forward force on a ball in the air. It keeps moving sideways because nothing stops it.
+S p 3-4-projectile-motion
+@ friction-and-free-body-diagrams | 9,11 | Physics 1 | Friction, free-body diagrams and inclined planes
+Most force problems are solved by one good drawing.
+& A <b>free-body diagram</b> shows one object and every force on it. Leave out the forces it puts on other things.
+& <b>Static friction</b> stops things from starting to slide, and it can be anything up to a limit. <b>Kinetic friction</b> acts while they slide, and it is usually smaller.
+## Forces to look for
+| Force | Direction | Size
+| Weight | Down | mg
+| Normal | Away from the surface | Whatever balances the push into it
+| Tension | Along the rope | The same all along a light rope
+| Kinetic friction | Against the sliding | µₖN
+| Static friction | Against the slide that would happen | Up to µₛN
+## On a slope
+Tilt your axes to match the slope. Weight splits into mg sin θ down the slope and mg cos θ into it. An object starts to slide when tan θ = µₛ.
+= f = µN | It depends on how hard the surfaces press and what they are made of, not on the contact area in most school problems.
+? You push a 10 kg box with 50 N on a floor where µₖ = 0.30. What is its acceleration?
+- Normal force = 10 × 9.8 = 98 N.
+- Friction = 0.30 × 98 = 29.4 N.
+- Net force = 50 − 29.4 = 20.6 N, so a = 20.6 ÷ 10 = 2.1 m/s².
+Q A 2 kg book rests on a table. What is the normal force? | 19.6 N.
+Q A shoe starts to slide when the board is at 35°. What is µₛ? | 0.70, the tangent of 35°.
+Q Why are wet roads slippery? | Water separates the tire from the road, so µ drops.
+L Which slipper grips best? | A flat board, a protractor app and several slippers or shoes | Put a slipper on the flat board. ; Raise one end slowly until it just slides. ; Read the angle and find its tangent. ; Repeat three times, then wet the board. | Slipper, Angle, µ dry, µ wet | The tangent of the angle is the friction number. Worn soles and wet boards slide sooner.
+T Interleave the pages of two books and have students try to pull them apart. Then ask where the normal force comes from.
+T Give a photo from daily life, such as a jeepney on a hill, and have groups draw its free-body diagram.
+M The normal force is not always equal to mg. On a slope, or when you push down on a box, it changes.
+S p 5-1-friction ; p 4-5-normal-tension-and-other-examples-of-forces
+@ circular-motion-and-centripetal-force | 9,11 | Physics 1 | Circular motion and centripetal force
+Even at a steady speed, a car going around a curve is accelerating.
+& Velocity has a direction. On a circle the direction keeps changing, so there is always an acceleration, and it points to the <b>center</b>.
+& <b>Centripetal force</b> is not a new kind of force. It is the job done by a real one: tension, friction, gravity or the normal force.
+## What does the job?
+| Motion | Force toward the center
+| Stone on a string | Tension
+| Car on a flat curve | Friction
+| Moon around Earth | Gravity
+| Clothes in a spin dryer | Push of the drum wall
+## Useful links
+Speed: v = 2πr ÷ T, where T is the time for one turn. Frequency: f = 1 ÷ T. Angular speed: ω = v ÷ r.
+= F = mv² ÷ r | Double the speed and you need four times the force.
+? A 1,000 kg car takes a 50 m curve at 15 m/s. How much friction does it need?
+- F = 1,000 × 15² ÷ 50 = 4,500 N.
+- At 30 m/s it would need 18,000 N, which is more than most tires can give.
+Q The string breaks. Which way does the stone go? | Straight, along the line it was moving at that moment.
+Q What pushes you against the door in a sharp turn? | Nothing. Your body keeps going straight, and the door pushes you inward.
+Q A wheel turns 5 times a second. What is its period? | 0.20 s.
+L Feel the force | A soft ball or eraser, 1 m of string, a tube such as a pen body, and some washers | Tie the ball to the string, thread it through the tube, and tie washers at the bottom. ; Swing the ball in a level circle until the washers stop rising or falling. ; Time 10 turns. ; Add washers and repeat at the same radius. | Washers, Time for 10 turns, Speed | More washers need a faster swing. Force goes up with the square of the speed. | Do this outside with space around you. Use a soft ball.
+T Swing a small bucket of water overhead. Ask how slowly you can go before you get wet. The answer is v = √(gr) at the top.
+T Look at speed signs on real curves near school and work out the friction they assume.
+M Centrifugal force does not throw the stone outward. Seen from the ground, the only force on it points in.
+S p 6-2-centripetal-acceleration ; p 6-3-centripetal-force
+@ work-power-and-simple-machines | 8,11 | Physics 1 | Work, power and simple machines
+Holding a heavy bag at the bus stop is tiring. In physics, you did zero work on it.
+& <b>Work</b> is force times the distance moved in the direction of the force. No movement, no work. <b>Power</b> is how fast work gets done.
+& A <b>simple machine</b> lets you use a smaller force, but over a longer distance. It never gives you extra energy.
+## Units
+| Quantity | Unit | In smaller parts
+| Work and energy | Joule (J) | 1 N·m
+| Power | Watt (W) | 1 J/s
+| Electric energy | Kilowatt-hour | 3,600,000 J
+| Horsepower | hp | About 746 W
+## Mechanical advantage
+| Machine | Ideal advantage | Example
+| Lever | Effort arm ÷ load arm | Bottle opener, seesaw
+| Ramp | Length ÷ height | Wheelchair ramp
+| Pulley | Number of ropes holding the load | Flagpole (1), well with two pulleys (2)
+| Wheel and axle | Wheel radius ÷ axle radius | Doorknob
+| Wedge | Length ÷ thickness | Knife
+| Screw | Distance around ÷ gap between threads | Jar lid
+## Efficiency
+Useful work out ÷ work in × 100. Friction always takes a share, so it is below 100%.
+= W = Fd cos θ | P = W ÷ t = Fv
+? A 50 kg student climbs stairs 3.0 m high in 5.0 s. What is their power?
+- Work = 50 × 9.8 × 3.0 = 1,470 J.
+- Power = 1,470 ÷ 5.0 = 294 W, about 0.4 horsepower.
+Q You push a wall with 200 N and it does not move. How much work did you do on it? | Zero.
+Q A 4 m ramp rises 1 m. With no friction, what force moves a 400 N load up? | 100 N.
+Q A 60 W fan runs for 10 hours. How much energy is that in kWh? | 0.6 kWh.
+L Your power on the stairs | Stairs, a tape measure, a timer and a scale | Measure the height of the stairs, straight up. ; Time yourself walking up, then going up quickly. ; Work out mgh ÷ t for both. ; Compare the work and the power. | Trip, Time (s), Work (J), Power (W) | The work is the same both times. Only the power changes. | Hold the rail, and skip this if you have a heart or breathing problem.
+T Use a broom as a lever to lift a stack of books. Move the pivot and have students predict the force.
+T Find ten simple machines in the school yard and rank them by mechanical advantage.
+M A machine does not reduce the work. It trades force for distance.
+S p 7-1-work-the-scientific-definition ; p 7-7-power ; p 9-5-simple-machines
+@ momentum-impulse-and-collisions | 9,11 | Physics 1 | Momentum, impulse and collisions
+An egg breaks on the floor but survives a pillow. The change in momentum is the same. The time is not.
+& <b>Momentum</b> is mass times velocity. It has a direction. <b>Impulse</b> is force times time, and it equals the change in momentum.
+& If nothing outside pushes on a group of objects, their <b>total momentum stays the same</b>, even in a crash.
+## Types of collisions
+| Type | What happens | Momentum | Kinetic energy
+| Elastic | They bounce with no loss | Conserved | Conserved
+| Inelastic | They bounce, with some loss | Conserved | Some becomes heat and sound
+| Perfectly inelastic | They stick together | Conserved | The most is lost
+## Why longer is softer
+For the same change in momentum, more time means less force. That is how helmets, airbags, bent knees and crumple zones work.
+= m₁v₁ + m₂v₂ = m₁v₁′ + m₂v₂′ | FΔt = mΔv. Pick a positive direction first.
+? A 1,000 kg car at 20 m/s hits a parked 1,500 kg car, and they stick. How fast do they move?
+- Before: 1,000 × 20 = 20,000 kg·m/s.
+- After: 2,500 × v = 20,000, so v = 8 m/s.
+- Kinetic energy went from 200,000 J to 80,000 J. The rest bent metal and made heat.
+Q Which has more momentum, a 5 g bullet at 400 m/s or a 0.4 kg ball at 5 m/s? | They are equal, 2 kg·m/s.
+Q A 0.15 kg ball at 20 m/s is caught in 0.05 s. What is the average force? | 60 N.
+Q A gun recoils. Where does that momentum come from? | The total was zero, so if the bullet goes forward, the gun must go back.
+L Egg drop | One egg for each group, straws, paper, tape, plastic bags and string | Build a carrier that weighs under 100 g. ; Drop it from 2 m, then higher. ; Film the landing and count the frames to get the stopping time. ; Estimate the average force. | Design, Height, Stopping time, Broken? | Designs that crush or slow down win, because they stretch the stopping time.
+T Line up five coins touching each other. Flick one in, then two. Ask what is being conserved.
+T Drop a small ball on top of a big one. The small one flies off. Let students explain it with momentum and energy.
+M Kinetic energy is not conserved in most collisions. Momentum is.
+S p 8-1-linear-momentum-and-force ; p 8-2-impulse ; p 8-3-conservation-of-momentum
+@ torque-and-rotational-motion | 11 | Physics 1 | Torque, balance and rotational motion
+Try to open a door by pushing near the hinge. The force is the same, but nothing happens.
+& <b>Torque</b> is the turning effect of a force. It grows with the force and with the distance from the pivot.
+& <b>Moment of inertia</b> is how much something resists a change in spin. It depends on the mass, and even more on how far the mass is from the center.
+## Straight line and spin, side by side
+| Straight line | Spin
+| Distance d | Angle θ
+| Velocity v | Angular velocity ω
+| Acceleration a | Angular acceleration α
+| Mass m | Moment of inertia I
+| Force F = ma | Torque τ = Iα
+| Momentum mv | Angular momentum Iω
+| ½mv² | ½Iω²
+## Moments of inertia
+| Shape | I
+| Ring | mr²
+| Solid disk | ½mr²
+| Solid ball | ⅖mr²
+| Rod, spun at its center | (1/12)mL²
+## Staying balanced
+Forces must add to zero, and torques must add to zero. An object tips when its center of mass moves past the edge of its base.
+= τ = rF sin θ | Balanced means clockwise torque equals counterclockwise torque.
+? A 30 kg child sits 2.0 m from the middle of a seesaw. Where should a 40 kg child sit?
+- Balance: 30 × 2.0 = 40 × d. (The 9.8 cancels.)
+- d = 1.5 m on the other side.
+Q Why is a long wrench easier to use? | The same force acts farther from the bolt, so the torque is bigger.
+Q A skater pulls in their arms. Why do they spin faster? | Moment of inertia drops, and angular momentum stays the same, so ω goes up.
+Q A ring and a solid disk roll down a ramp together. Which wins? | The disk. Less of its energy goes into spinning.
+L Rolling race | A ramp, a full can, an empty can with both ends still on, a ball and a ring of tape | Predict the order. ; Release two at a time from the same height. ; Run a knockout round to rank them. ; Look at where the mass is in each one. | Race, Winner, Where is its mass? | Mass and size do not matter for solid shapes. How the mass is spread does. The ball beats solid cylinders, and rings come last.
+T Balance a ruler on a finger, then hang coins on it at different marks and predict where the finger must go.
+T Balance two forks and a toothpick on the rim of a glass, and have students find the center of mass.
+M A bigger force does not always give a bigger torque. Where you push matters just as much.
+S p 9-2-the-second-condition-for-equilibrium ; p 10-3-dynamics-of-rotational-motion-rotational-inertia ; p 10-5-angular-momentum-and-its-conservation
+@ simple-harmonic-motion-and-pendulums | 11 | Physics 2 | Simple harmonic motion: springs and pendulums
+A heavy swing and a light swing on ropes of the same length keep the same time.
+& <b>Simple harmonic motion</b> happens when the force pulling something back grows with how far it has moved. Springs do this. Pendulums do too, for small swings.
+## The words
+| Word | Means
+| Amplitude A | Farthest distance from the middle
+| Period T | Time for one full back and forth
+| Frequency f | Swings per second, 1 ÷ T
+| Phase | Where in the cycle it is
+## Through one swing
+| Place | Speed | Pull back | Energy
+| Middle | Greatest | Zero | All kinetic
+| Ends | Zero | Greatest | All potential
+## As a formula
+x = A cos(ωt), with ω = 2πf. The fastest speed is Aω, and the greatest acceleration is Aω².
+## Resonance
+Push at the natural frequency and the swing grows. It is how you pump a swing, and it is why engineers check a building's natural period before an earthquake does.
+= T = 2π√(L ÷ g) for a pendulum | T = 2π√(m ÷ k) for a mass on a spring. F = −kx.
+? How long is a pendulum with a 2.0 s period?
+- L = g(T ÷ 2π)² = 9.8 × (2.0 ÷ 6.283)².
+- L = 0.99 m, almost one meter.
+Q You make a pendulum 4 times longer. What happens to its period? | It doubles.
+Q Would a pendulum clock run fast or slow on the Moon? | Slow. Gravity is weaker, so each swing takes longer.
+Q A 0.50 kg mass is on a 200 N/m spring. What is the period? | 0.31 s.
+L Measure gravity with a string | String, a small heavy object, a tape measure and a timer | Hang the object so that the length to its center is 1.00 m. ; Pull it a little to the side and let go. ; Time 20 swings and divide by 20. ; Work out g = 4π²L ÷ T². Try other lengths. | Length (m), Time for 20, Period, g | You should get close to 9.8. Timing 20 swings makes your reaction time matter less.
+T Change only the mass, then only the width of the swing, then only the length. Which one matters?
+T Hang three pendulums of different lengths on one loose string. Swing a fourth that matches one of them and watch resonance.
+M A heavier weight does not make a pendulum faster.
+S p 16-3-simple-harmonic-motion-a-special-periodic-motion ; p 16-4-the-simple-pendulum ; p 16-8-forced-oscillations-and-resonance
+@ pressure-buoyancy-and-pascals-principle | 11 | Physics 2 | Pressure, buoyancy and Pascal's principle
+A steel ship floats and a steel nail sinks. Same metal, different shape.
+& <b>Pressure</b> is force spread over an area. In a liquid it grows with depth, and it pushes in every direction.
+& <b>Archimedes' principle:</b> the upward push on an object equals the weight of the fluid it moves out of the way.
+& <b>Pascal's principle:</b> press on a closed fluid, and the extra pressure shows up everywhere in it.
+## Float or sink
+| Average density compared with the fluid | Result
+| Less | Floats
+| Equal | Stays where it is
+| More | Sinks
+A ship's hull is mostly air, so its average density is below that of water.
+## Fluid words
+| Property | Means
+| Density | Mass in each unit of volume
+| Viscosity | Resistance to flowing
+| Surface tension | The skin-like pull at the surface
+| Compressibility | How much it can be squeezed. Gases a lot, liquids hardly at all
+= P = F ÷ A and P = ρgh | Buoyant force = ρ of the fluid × g × volume under the surface. Hydraulics: F₁ ÷ A₁ = F₂ ÷ A₂.
+? A car lift has a small piston of 0.01 m² and a big one of 0.50 m². How much force lifts a 15,000 N car?
+- F₁ = 15,000 × 0.01 ÷ 0.50 = 300 N.
+- You must push the small piston 50 times farther. Energy is still conserved.
+Q How much does pressure go up 10 m under water? | About 98,000 Pa, nearly one extra atmosphere.
+Q A 500 cm³ stone weighs 12 N in air. What does it seem to weigh in water? | About 7.1 N. The water pushes up with 4.9 N.
+Q Why does lying on many nails hurt less than on one? | Your weight is spread over many points, so the pressure at each is low.
+L Diver in a bottle | A clear plastic bottle with a cap, water, and a pen cap or dropper with a bit of clay | Add clay to the pen cap until it just floats. ; Fill the bottle to the top, put in the diver and close it. ; Squeeze, then let go. ; Watch the air bubble in the diver. | Squeeze, What the diver does, Size of the bubble | Squeezing pushes water into the diver, so it gets denser and sinks. One toy shows Pascal, Boyle and Archimedes at once.
+T Boat challenge: one sheet of foil for each group. Whose boat carries the most coins? Calculate the limit first.
+T Punch three holes at different heights in a bottle of water and ask which stream leaves fastest.
+M Heavy things do not always sink. Density decides, not weight.
+S p 11-3-pressure ; p 11-5-pascals-principle ; p 11-7-archimedes-principle
+@ bernoullis-principle-and-fluid-flow | 11 | Physics 2 | Bernoulli's principle and fluid flow
+Put your thumb over a hose and the water shoots out. You did not add any water.
+& <b>Continuity:</b> the same amount of liquid must pass every point in a pipe. Where it gets narrow, it must go faster.
+& <b>Bernoulli's principle:</b> along a smooth flow, where the fluid moves faster, its pressure is lower. It is conservation of energy for fluids.
+## Two kinds of flow
+| Laminar | Turbulent
+| Smooth layers | Swirls and mixing
+| Slow, narrow or thick fluid | Fast, wide or thin fluid
+| Honey pouring | River rapids
+## Where it shows up
+| Example | What happens
+| Roof in a typhoon | Fast wind above and still air inside push the roof up
+| Spray bottle | Fast air over the tube pulls liquid up
+| Narrowed artery | Blood speeds up there and pressure drops
+| Airplane wing | It pushes air down, and air is faster with lower pressure on top. Both describe the same lift
+= A₁v₁ = A₂v₂ | P + ½ρv² + ρgh = constant
+? Water flows at 2.0 m/s in a pipe 4.0 cm² across. It narrows to 1.0 cm². What are the new speed and the pressure drop?
+- v₂ = 2.0 × 4.0 ÷ 1.0 = 8.0 m/s.
+- ΔP = ½ × 1,000 × (8.0² − 2.0²) = 30,000 Pa.
+Q A leak is 5.0 m below the water line in a tank. How fast does the water leave? | About 9.9 m/s, from √(2gh).
+Q Why do two boats side by side drift together? | Water speeds up between them, so the pressure there drops.
+Q A pipe gets half as wide across. What happens to the speed? | 4 times faster. The area is one quarter.
+L The papers that kiss | Two sheets of paper, two empty cans, straws, a hair dryer and a light ball | Hang the sheets 5 cm apart and blow between them. ; Put two cans on straws 3 cm apart and blow between them. ; Point the hair dryer up on cool and rest the ball in the air stream. ; Tilt it slowly. | Demo, What I expected, What happened | The papers and cans move together, not apart. The ball stays in the stream because the moving air bends around it and pushes it back.
+T Blow over the top of a strip of paper held at your lip. Then ask for two explanations and what would test them.
+T Have students design a roof for a paper house and test it with a fan. Compare flat, steep and four-sided roofs.
+M The air above a wing does not have to "catch up" with the air below. That old story is wrong.
+S p 12-1-flow-rate-and-its-relation-to-velocity ; p 12-2-bernoullis-equation
+@ heat-temperature-and-heat-transfer | 8,11 | Physics 2 | Heat, temperature and thermal expansion
+Metal and wood in the same room are at the same temperature. The metal only feels colder.
+& <b>Temperature</b> tells you the average motion energy of the particles. <b>Heat</b> is energy moving from hot to cold.
+& <b>Zeroth law:</b> if two things are each at the same temperature as a thermometer, they are at the same temperature as each other. That is why thermometers work.
+## Three ways heat moves
+| Way | How | Example
+| Conduction | Particles bump their neighbors | A spoon in hot soup
+| Convection | Hot fluid rises and cool fluid sinks | Sea breeze, boiling water
+| Radiation | Light, with no matter needed | The Sun on your skin
+## Specific heat, in J/(g·°C)
+| Material | c
+| Water | 4.18
+| Air | 1.0
+| Aluminum | 0.90
+| Iron | 0.45
+| Copper | 0.39
+Water's high value is why coasts have milder weather than inland places.
+## Thermal expansion
+Most things grow when heated: ΔL = αL₀ΔT. That is why bridges have gaps. Water is odd. It is densest near 4 °C, so ice floats.
+= q = mcΔT | Heat lost by the hot part = heat gained by the cold part.
+? You mix 200 g of water at 80 °C with 300 g at 20 °C. What is the final temperature?
+- Heat lost = heat gained: 200(80 − T) = 300(T − 20).
+- 16,000 − 200T = 300T − 6,000, so T = 44 °C.
+Q A 50 m steel bridge warms by 20 °C. How much longer is it? α = 12 × 10⁻⁶ per °C. | 12 mm.
+Q Why does metal feel colder than wood? | It conducts heat out of your hand faster.
+Q Why does a breeze blow in from the sea by day? | Land heats faster than water. Warm air rises over the land and cooler sea air moves in.
+L Keep it hot | Four identical jars or cans, hot tap water, a thermometer, and cloth, foil, newspaper and dry leaves | Wrap three jars in different materials and leave one bare. ; Fill all with the same amount of hot water. ; Read each temperature every 5 minutes for 30 minutes. ; Graph all four lines. | Minutes, Bare, Cloth, Foil, Newspaper | Trapped air is what insulates. Dry, fluffy layers win, and wet ones fail.
+T Stick butter and a bead on a metal, a plastic and a wooden spoon in one cup of hot water. Which bead falls first?
+T Challenge groups to stop an ice cube from melting for as long as they can, using only trash.
+M Cold does not move into things. Heat moves out.
+S p 14-2-temperature-change-and-heat-capacity ; p 14-4-heat-transfer-methods ; p 13-2-thermal-expansion-of-solids-and-liquids
+@ laws-of-thermodynamics-and-heat-engines | 11 | Physics 2 | Laws of thermodynamics and heat engines
+You can't cool a kitchen by leaving the refrigerator open. The second law is the reason.
+& <b>First law:</b> energy is conserved. The change in internal energy is the heat added minus the work the gas does.
+& <b>Second law:</b> heat does not flow from cold to hot by itself, and no engine can turn all its heat into work.
+## Four processes for a gas
+| Name | Stays the same | What follows
+| Isothermal | Temperature | ΔU = 0, so Q = W
+| Isobaric | Pressure | W = PΔV
+| Isochoric | Volume | W = 0, so ΔU = Q
+| Adiabatic | No heat moves | ΔU = −W
+## Engines and refrigerators
+A heat engine takes heat from something hot, does work, and dumps the rest somewhere cold. A refrigerator runs the other way. It uses work to move heat out of a cold place.
+## The best possible
+The Carnot limit is 1 − T_cold ÷ T_hot, in kelvin. Real engines do worse. Car engines turn only about a fifth to a third of the fuel's energy into motion.
+= ΔU = Q − W | Efficiency = W ÷ Q_hot = 1 − Q_cold ÷ Q_hot
+? An engine takes in 1,000 J and dumps 700 J. What is its efficiency? What is the limit between 600 K and 300 K?
+- Work = 1,000 − 700 = 300 J, so efficiency = 30%.
+- Carnot limit = 1 − 300 ÷ 600 = 50%. It is within the limit.
+Q A gas takes in 500 J and does 200 J of work. What is ΔU? | +300 J.
+Q Someone claims a 70% efficient engine between 500 K and 300 K. True? | No. The limit is 40%.
+Q Why does a bicycle pump get hot? | You do work on the air faster than heat can leave, so its internal energy rises.
+L Fog in a bottle | A clear plastic bottle, a little warm water, and rubbing alcohol for a stronger effect | Put a spoon of water in the bottle, shake it, and close it. ; Squeeze hard for 5 seconds, then let go fast. ; Repeat with alcohol in place of water. ; Hold it against something dark. | Liquid, Squeezed, Released | Letting go lets the air expand quickly. It does work, cools, and the vapor turns to fog. Clouds form the same way. | Keep alcohol away from flames.
+T Bend a paper clip ten times and touch it to your lip. Ask where the heat came from, since no heat was added.
+T Have students rank five "miracle machines" from the internet by which law each one breaks.
+M A refrigerator does not make cold. It moves heat.
+S p 15-1-the-first-law-of-thermodynamics ; p 15-3-introduction-to-the-second-law-of-thermodynamics-heat-engines-and-their-efficiency
+@ sound-resonance-and-the-doppler-effect | 8,12 | Physics 3 | Sound, resonance and the Doppler effect
+An ambulance sounds higher as it comes and lower as it leaves. The siren never changed.
+& Sound is a <b>longitudinal wave</b>: particles move back and forth along the direction it travels. It needs matter, so there is no sound in empty space.
+## What you hear and what it is
+| You hear | In the wave
+| Pitch | Frequency
+| Loudness | Amplitude
+| The kind of instrument | The mix of extra frequencies
+## Speed of sound
+| In | m/s, about
+| Air at 20 °C | 343
+| Fresh water | 1,480
+| Steel | 5,960
+## Standing waves
+| Setup | Lowest note
+| String fixed at both ends | v ÷ 2L
+| Pipe open at both ends | v ÷ 2L
+| Pipe closed at one end | v ÷ 4L, and only odd multiples
+## Doppler effect
+Waves bunch up in front of a moving source and spread out behind it. Doctors use it to measure blood flow. Astronomers use the same idea with light.
+## Loudness
+Decibels go up by 10 for each 10 times more intensity. Long hours above about 85 dB can harm your hearing.
+= v = fλ | f heard = f × v ÷ (v ∓ v_source). Use minus when it comes toward you.
+? A 700 Hz siren comes at you at 30 m/s. What do you hear? Use 343 m/s for sound.
+- f = 700 × 343 ÷ (343 − 30) = 767 Hz.
+- When it leaves: 700 × 343 ÷ 373 = 644 Hz.
+Q You see lightning and hear thunder 6 s later. How far was it? | About 2 km.
+Q How long is an open pipe that plays 343 Hz? | 0.50 m.
+Q Why does a guitar string sound higher when you press it? | It is shorter, so its wavelength is shorter and its frequency is higher.
+L Measure the speed of sound | A tall container of water, an open pipe such as PVC, a tape measure and a phone tone app at 512 Hz | Stand the pipe in the water and hold the phone over the top. ; Raise the pipe slowly until the sound suddenly gets loud. ; Measure the length above the water. ; Speed is about 4 × length × frequency. | Frequency, Length (m), Speed (m/s) | You should get near 340 m/s. Add 0.3 times the pipe's width to the length for a better answer.
+T Swing a phone playing a steady tone in a strong sock on a string, and ask when the pitch goes up.
+T Make instruments from straws, bottles and rubber bands, and tune them to play one song together.
+M A louder sound is not a faster sound.
+S p 17-2-speed-of-sound-frequency-and-wavelength ; p 17-4-doppler-effect-and-sonic-booms ; p 17-5-sound-interference-and-resonance-standing-waves-in-air-columns
+@ reflection-refraction-mirrors-and-lenses | 10,12 | Physics 3 | Reflection, refraction, mirrors and lenses
+A straw in a glass looks broken. Your eyeglasses use that same trick on purpose.
+& <b>Reflection:</b> light bounces off at the same angle it came in. <b>Refraction:</b> light bends when it changes speed going into a new material.
+& Measure angles from the <b>normal</b>, the line that stands straight up from the surface.
+## Index of refraction
+| Material | n
+| Air | 1.00
+| Water | 1.33
+| Glass | About 1.5
+| Diamond | 2.42
+Going into a higher n, light bends toward the normal. Going out, it bends away. Past the <b>critical angle</b>, it reflects back inside. Fiber internet depends on that.
+## Images
+| Device | Object is | Image is
+| Flat mirror | Anywhere | Upright, same size, virtual
+| Curved-in (concave) mirror | Far away | Upside down, real
+| Curved-in (concave) mirror | Very close | Upright, bigger, virtual
+| Curved-out (convex) mirror | Anywhere | Upright, smaller, virtual
+| Convex lens | Beyond the focus | Upside down, real
+| Convex lens | Inside the focus | Upright, bigger, virtual
+| Concave lens | Anywhere | Upright, smaller, virtual
+## Fixing eyesight
+Nearsighted eyes focus in front of the retina and need concave lenses. Farsighted eyes focus behind it and need convex ones.
+= 1/f = 1/dₒ + 1/dᵢ | n₁ sin θ₁ = n₂ sin θ₂. Magnification = −dᵢ ÷ dₒ.
+? An object is 30 cm from a convex lens with a 10 cm focal length. Where is the image?
+- 1/dᵢ = 1/10 − 1/30 = 2/30, so dᵢ = 15 cm.
+- Magnification = −15 ÷ 30 = −0.5: upside down and half the size.
+Q Light goes from air into water at 45°. What is the new angle? | About 32°.
+Q Why does a pool look shallower than it is? | Light bends away from the normal as it leaves the water, so the bottom looks raised.
+Q Why are store security mirrors curved outward? | They show a wider area, though everything looks smaller.
+L The disappearing glass | A small clear glass, a bigger one and cooking oil | Put the small glass inside the big one. ; Fill both with water and look. ; Dry them, then fill both with cooking oil. ; Look from the side. | Liquid, Can you see the inner glass? | Oil and many kinds of glass bend light by nearly the same amount, so light passes straight through and the inner glass almost vanishes.
+T Bend a laser through a stream of water from a bottle with a small hole. That is a working model of fiber internet. Keep the beam away from eyes.
+T Draw two arrows on paper and put it behind a round glass of water. Slide it back slowly until they flip. Then draw the rays.
+M A mirror does not swap left and right. It swaps front and back.
+S p 25-3-the-law-of-refraction ; p 25-6-image-formation-by-lenses ; p 25-7-image-formation-by-mirrors ; p 26-2-vision-correction
+@ electromagnetic-spectrum-and-color | 10,12 | Physics 3 | The electromagnetic spectrum and color
+Radio, X-rays and the green of a leaf are all the same thing at different sizes.
+& <b>Electromagnetic waves</b> are electric and magnetic fields that travel together. They need no matter. In empty space they all move at 3.00 × 10⁸ m/s.
+& Shorter wavelength means higher frequency and more energy in each photon.
+## The spectrum, longest to shortest
+| Wave | About how long | Used for
+| Radio | Meters to kilometers | Radio, TV, MRI
+| Microwave | Millimeters to centimeters | Wi-Fi, ovens, radar
+| Infrared | Thinner than a hair | Remote controls, heat cameras
+| Visible | 400 to 700 nm | Seeing
+| Ultraviolet | 10 to 400 nm | Killing germs, sunburn
+| X-ray | Around the size of an atom | Medical images
+| Gamma ray | Smaller than an atom | Treating cancer
+## Two ways to mix color
+| | Light | Paint and ink
+| Primaries | Red, green, blue | Cyan, magenta, yellow
+| All together | White | Nearly black
+| Found in | Phone screens | Printers
+## Why things have color
+A red shirt reflects red and absorbs most of the rest. Under pure blue light it looks almost black.
+= c = fλ | E = hf, with h = 6.63 × 10⁻³⁴ J·s.
+? A radio station sends at 100 MHz. How long is its wave?
+- λ = 3.00 × 10⁸ ÷ 1.00 × 10⁸ = 3.0 m.
+Q Which has more energy per photon, red or violet? | Violet. It has a higher frequency.
+Q Why is the sky blue? | Air scatters short blue waves much more than long red ones.
+Q Are phone signals the same kind of radiation as X-rays? | They are the same kind of wave, but each radio photon has far too little energy to knock electrons off atoms.
+L See the invisible | A phone camera, a TV remote, a drop of water and a phone screen | Point the remote at the camera, press a button and look at the screen. Try the front camera if the back one shows nothing. ; Put a tiny drop of water on a white phone screen and look through it. ; Look at a white, a yellow and a black area. | What I looked at, What I saw | Many cameras can see the remote's infrared flash. The drop acts as a lens and shows that white is really red, green and blue dots.
+T Shine red, green and blue lights on a wall (phones with colored screens work in a dark room) and block one at a time. Colored shadows start the discussion.
+T Turn a pan of water, a mirror and sunlight into a rainbow, then hold colored plastic in the path.
+M Radiation is not always dangerous. Visible light is radiation too.
+S p 24-3-the-electromagnetic-spectrum ; p 26-3-color-and-color-vision ; p 25-5-dispersion-the-rainbow-and-prisms
+@ interference-diffraction-and-polarization | 12 | Physics 3 | Interference, diffraction and polarization
+Soap bubbles have no pigment. Their colors come from waves adding up and canceling out.
+& When two waves meet, they add. Crest on crest gets bigger: <b>constructive</b>. Crest on trough cancels: <b>destructive</b>.
+& <b>Diffraction</b> is waves spreading out through a gap or around an edge. It is strongest when the gap is about as big as the wavelength.
+& <b>Polarization</b> means the wave shakes in only one direction. Only transverse waves can do it, so it proves light is one.
+## Where you meet them
+| Effect | Example
+| Destructive interference | Noise-canceling headphones
+| Thin films | Soap bubbles, oil on a wet road, lens coatings
+| Diffraction | Rainbow on a CD, hearing someone around a corner
+| Polarization | Sunglasses that cut glare, LCD screens
+## Double slit
+Light through two narrow slits makes a row of bright and dark lines. The bright ones are where the two paths differ by a whole number of wavelengths. Thomas Young used this in 1801 to show that light acts as a wave.
+= d sin θ = mλ for bright lines | Polarizers: I = I₀ cos²θ (Malus's law).
+? Light of 600 nm hits slits 0.10 mm apart. How far apart are the bright lines on a wall 2.0 m away?
+- For small angles, spacing = λL ÷ d.
+- 600 × 10⁻⁹ × 2.0 ÷ (1.0 × 10⁻⁴) = 0.012 m, or 1.2 cm.
+Q Two speakers play the same tone, and there is a quiet spot. Why? | The waves arrive there half a wavelength out of step and cancel.
+Q Polarized light hits a filter turned 60°. How much gets through? | One quarter, since cos² 60° = 0.25.
+Q Why can you hear around a door but not see around it? | Sound waves are about as big as the door, so they spread. Light waves are far too small.
+L Read the tracks on a CD | A laser pointer (class 2, under 1 mW), an old CD and a ruler | Fix the laser so it points straight at the CD, in a dim room. ; Hold a card near the laser and find the bright spot next to the center one. ; Measure the distance to the CD and the distance between the spots, and find the angle. ; Track spacing = wavelength ÷ sin θ. | Distance to CD, Distance between spots, Angle, Spacing | A CD's tracks are about 1.6 micrometers apart, far too small to see. | Never point a laser at eyes or at anything that reflects toward someone.
+T Turn polarized sunglasses in front of a phone or calculator screen until it goes black. Ask what that says about the screen.
+T Stand a wire loop of soapy water upright and watch the color bands slide down as the film gets thinner.
+M Waves that cancel do not destroy energy. It goes to the places where they add.
+S p 27-3-youngs-double-slit-experiment ; p 27-7-thin-film-interference ; p 27-8-polarization
+@ static-electricity-and-coulombs-law | 12 | Physics 3 | Static electricity, Coulomb's law and electric fields
+Rub a comb on dry hair and it lifts bits of paper. That tiny comb is beating the gravity of the whole Earth.
+& Charge comes in two kinds. Like charges push apart, and opposite charges pull together. Electrons are what move. Charge is never created or destroyed.
+## Three ways to charge something
+| Way | What you do | Result
+| Friction | Rub two materials | Each gets the opposite charge
+| Contact | Touch with a charged object | The same kind of charge
+| Induction | Bring a charge near, then ground it | The opposite charge, with no touching
+## Fields
+An <b>electric field</b> is the force each unit of charge would feel. Field lines go out from positive and into negative. Closer lines mean a stronger field.
+## Lightning
+Ice particles hitting each other in a storm separate charge. When the field gets strong enough, air turns into a conductor for a moment. Inside a metal car you are safer because charge stays on the outside.
+= F = kq₁q₂ ÷ r² | k = 8.99 × 10⁹ N·m²/C². E = F ÷ q = kQ ÷ r².
+? Two charges of 2.0 µC are 0.30 m apart. What is the force?
+- F = 8.99 × 10⁹ × (2.0 × 10⁻⁶)² ÷ 0.30².
+- F = 0.40 N, and they push apart.
+Q You double the distance. What happens to the force? | It becomes one quarter.
+Q What is the force on a 3.0 µC charge in a 500 N/C field? | 0.0015 N.
+Q Why does static work badly in humid weather? | A thin layer of water on surfaces lets charge leak away.
+L Bend water without touching it | A plastic comb or balloon, dry hair or cloth, a thin stream of water, pepper and salt | Rub the comb and hold it near a thin stream of water. ; Mix salt and pepper on a plate and hold the comb above it. ; Rub two balloons, hang them, and bring them close. ; Try again near a steaming kettle. | Test, What happened, Pull or push? | The water bends because its molecules turn to face the charge. Pepper jumps first because it is lighter. Steam ruins it all.
+T Make an electroscope from a jar, a paper clip and two strips of foil. Have students explain each move of the strips.
+T Ask why gasoline trucks and hospital rooms worry about static.
+M Rubbing does not create charge. It moves electrons from one thing to the other.
+S p 18-1-static-electricity-and-charge-conservation-of-charge ; p 18-3-coulombs-law ; p 18-4-electric-field-concept-of-a-field-revisited
+@ series-parallel-circuits-and-kirchhoffs-rules | 9,12 | Physics 3 | Series and parallel circuits, Kirchhoff's rules
+When one bulb in your house burns out, the others stay on. That is a wiring choice.
+& In <b>series</b>, there is one path, so the current is the same everywhere. In <b>parallel</b>, each branch gets the full voltage.
+## Side by side
+| | Series | Parallel
+| Current | Same | Splits
+| Voltage | Splits | Same
+| Total resistance | R₁ + R₂ + … | 1/R = 1/R₁ + 1/R₂ + …
+| Add another bulb | All get dimmer | The others do not change
+| One bulb breaks | All go out | The others stay on
+## Kirchhoff's rules
+<b>Junction:</b> current in equals current out, because charge is conserved. <b>Loop:</b> around any closed loop, voltage gains equal voltage drops, because energy is conserved.
+## Power and your electric bill
+P = VI = I²R = V² ÷ R. Energy in kWh = kilowatts × hours.
+## Staying safe
+A fuse or breaker opens when the current is too high. A ground wire gives current a safe way out. Too many plugs on one outlet add up in parallel and can overheat the wires.
+= V = IR | Simplify the circuit step by step, then work backward.
+? A 4 Ω resistor is in series with a parallel pair, 6 Ω and 3 Ω, on a 12 V battery. Find the currents.
+- Parallel pair: 1/6 + 1/3 = 1/2, so 2 Ω. Total: 4 + 2 = 6 Ω.
+- Total current = 12 ÷ 6 = 2 A.
+- The pair gets 12 − 2 × 4 = 4 V. So 4 ÷ 6 = 0.67 A and 4 ÷ 3 = 1.33 A, which add to 2 A.
+Q Two 10 Ω resistors are in parallel. What is the total? | 5 Ω.
+Q A 1,000 W iron runs for 30 minutes. How much energy is that? | 0.5 kWh.
+Q Are your home outlets in series or parallel? | Parallel. Each gets the full voltage, 220 V in the Philippines.
+L Wire a small room | A 3 V battery pack, three small bulbs or LEDs that work at 3 V, foil strips or wires, and a cardboard box | Connect two bulbs in series and note how bright they are. ; Connect them in parallel. ; Unscrew one each time. ; Now light your box room so that each light has its own switch. | Circuit, Brightness, When one is removed | Parallel is brighter, and each light works alone. That is how houses are wired. | Use batteries only. Never use wall outlets for this.
+T Be the circuit: students carry beans (energy) from a "battery" to a "bulb" and back. Try one path, then two.
+T Bring an electric bill. Have students find the three things at home that cost the most in a month.
+M Current is not used up by a bulb. Energy is. The same current comes back.
+S p 21-1-resistors-in-series-and-parallel ; p 21-3-kirchhoffs-rules ; p 20-4-electric-power-and-energy
+@ capacitors-and-electric-potential | 12 | Physics 3 | Electric potential and capacitors
+The flash on a camera needs a burst that no small battery can give. So it saves up first.
+& <b>Electric potential</b>, or voltage, is energy for each unit of charge. One volt is one joule per coulomb. Current flows because of a <b>difference</b> in potential.
+& A <b>capacitor</b> is two conductors with an insulator between them. It stores charge, and it can let it all go at once.
+## Building a bigger one
+| Change | Capacitance
+| Bigger plates | Goes up
+| Plates closer together | Goes up
+| Better insulator (dielectric) between them | Goes up
+| Higher voltage | No change. It holds more charge, but C is the same
+## Combining them (the opposite of resistors)
+| In parallel | In series
+| C = C₁ + C₂ | 1/C = 1/C₁ + 1/C₂
+## Where they are used
+Touch screens sense the small change in capacitance from your finger. Defibrillators, camera flashes and fan motors use capacitors too.
+## Safety
+A capacitor can stay charged after you unplug a device. That is why you should not open a TV, a microwave or a power supply.
+= Q = CV | Energy = ½CV². For a point charge, V = kQ ÷ r.
+? A 100 µF capacitor is charged to 12 V. How much charge and energy does it hold?
+- Q = 100 × 10⁻⁶ × 12 = 1.2 × 10⁻³ C.
+- Energy = ½ × 100 × 10⁻⁶ × 12² = 7.2 × 10⁻³ J.
+Q You double the voltage. What happens to the stored energy? | It becomes 4 times bigger.
+Q Two 10 µF capacitors are in parallel. What is the total? | 20 µF.
+Q How much work moves 2 C through 9 V? | 18 J.
+L Feel stored charge | Two paper plates, foil, a plastic food container and a balloon | Cover the outside bottom of the container with foil. Put crumpled foil and a little water inside, with a foil strip sticking out. ; Rub the balloon on dry hair and touch it to the strip about 10 times. ; Hold the outer foil in one hand and bring one knuckle slowly to the strip. ; Compare 10 rubs with 20 rubs. | Rubs, Spark or not, What I felt | You built a Leyden jar, the first capacitor. More charge gives a bigger snap. | Keep it small, use only a balloon, and skip this if you have a pacemaker or heart problem.
+T Compare voltage with height: a ball on a high shelf, and a charge at high potential. Ask where the comparison breaks down.
+T Touch a phone screen with a finger, a dry stick, and a stick wrapped in foil that you hold. Which ones work, and why?
+M High voltage alone does not tell you the danger. The current through the body and how long it lasts matter.
+S p 19-1-electric-potential-energy-potential-difference ; p 19-5-capacitors-and-dielectrics ; p 19-7-energy-stored-in-capacitors
+@ magnetism-and-magnetic-force | 12 | Physics 4 | Magnetism, magnetic force and electromagnets
+Cut a magnet in half and you get two magnets, each with both poles.
+& Moving charge makes a <b>magnetic field</b>. In a bar magnet, the "moving charge" comes from electrons in the atoms, lined up in regions called <b>domains</b>.
+& A magnetic field pushes on a moving charge, always at a right angle to its motion. So it can bend the path, but it can't change the speed.
+## Right-hand rules
+| To find | Do this
+| Field around a wire | Thumb along the current. Your fingers curl the way the field goes
+| Poles of a coil | Curl your fingers with the current. Your thumb points north
+| Force on a positive charge | Fingers point along v, then curl toward B. Your thumb is the force
+## Electromagnets
+More turns, more current and an iron core make a stronger field. Unlike a bar magnet, you can switch it off.
+## Uses
+Motors, speakers, MRI, cranes in a junkyard, and maglev trains. Earth's own field steers compasses and shields us from part of the solar wind.
+= F = qvB sin θ | On a wire, F = BIL sin θ. Around a straight wire, B = µ₀I ÷ 2πr.
+? A 0.50 m wire carries 4.0 A at a right angle to a 0.20 T field. What force does it feel?
+- F = 0.20 × 4.0 × 0.50 = 0.40 N.
+- If the wire ran along the field, the force would be zero.
+Q What force does a charge feel if it sits still in a magnetic field? | Zero. It has to be moving.
+Q Why does heating a magnet weaken it? | The atoms shake more, and the domains lose their order.
+Q Does Earth's geographic north have a north or a south magnetic pole? | A south magnetic pole. That is why the north end of a compass points to it.
+L Build an electromagnet | An iron nail, 1 m of insulated wire, a 1.5 V battery and paper clips | Wrap 10 turns on the nail and leave both ends free. ; Touch the ends to the battery for a few seconds and count the clips it lifts. ; Try 20, 30 and 40 turns. ; Swap the nail for a pencil. | Turns, Core, Clips lifted | More turns lift more. The pencil core barely works because wood does not line up like iron. | The wire gets hot. Connect it for only a few seconds, and never use a car battery or an outlet.
+T Put a compass near a wire and switch the current on. That is Oersted's discovery from 1820, in five seconds.
+T Drop a magnet down a copper or aluminum pipe and let students time it against a stone.
+M Magnets do not attract all metals. Aluminum, copper and gold are not pulled in any way you can notice.
+S p 22-4-magnetic-field-strength-force-on-a-moving-charge-in-a-magnetic-field ; p 22-2-ferromagnets-and-electromagnets ; p 22-9-magnetic-fields-produced-by-currents-amperes-law
+@ electromagnetic-induction-faraday-and-lenz | 10,12 | Physics 4 | Electromagnetic induction: Faraday's and Lenz's laws
+Almost every light bulb you have used was powered by something spinning near a magnet.
+& When the magnetic field through a loop <b>changes</b>, it makes a voltage. That is <b>Faraday's law</b>. A still magnet in a still coil does nothing.
+& <b>Lenz's law:</b> the current flows in the direction that fights the change. If it helped the change, you would get free energy.
+## To get more voltage
+| Do this | Because
+| Move the magnet faster | The change is quicker
+| Use a stronger magnet | There is more to change
+| Add more turns | Each loop adds its own voltage
+| Use bigger loops | More field passes through
+## What it runs
+| Device | How
+| Generator | Turn a coil in a field
+| Transformer | A changing current in one coil makes voltage in another
+| Induction stove | Currents in the pan itself make the heat
+| Metal detector | Metal changes the field of a coil
+| Beep card or ATM tap | The reader's field powers the chip
+## Transformers
+V₂ ÷ V₁ = N₂ ÷ N₁. Power lines use very high voltage so that the current is small and less energy is lost as heat. It works only with AC.
+= voltage = −N × ΔΦ ÷ Δt | Φ = BA cos θ is the magnetic flux. The minus sign is Lenz's law.
+? A 100-turn coil has 0.02 m² loops. The field through it goes from 0 to 0.5 T in 0.1 s. What voltage appears?
+- Change in flux for one loop = 0.5 × 0.02 = 0.01 Wb.
+- Voltage = 100 × 0.01 ÷ 0.1 = 10 V.
+Q You push a magnet into a coil, then hold it still. When is there current? | Only while it moves.
+Q A transformer has 1,000 turns at 220 V and 50 turns on the other side. What comes out? | 11 V.
+Q Why does a magnet fall slowly through a copper pipe? | It makes currents in the pipe, and their field pushes back on the magnet.
+L The slow-falling magnet | A strong magnet, a stone of about the same size, and a copper or aluminum pipe or a thick roll of foil | Drop the stone through and time it. ; Drop the magnet through and time it. ; Check that the magnet does not stick to the pipe. ; Try a plastic pipe. | Pipe, Object, Time (s) | The magnet floats down slowly in metal and falls normally in plastic. No contact, only induced currents. | Keep strong magnets away from children, phones and pacemakers.
+T Use the free <a href="../../motor-and-generator/">motor and generator simulator</a> in full screen, and let students call out what to change to make the bulb brighter.
+T Ask groups to explain a flashlight that you shake to charge.
+M A strong magnet alone does not make current. The change does.
+S p 23-1-induced-emf-and-magnetic-flux ; p 23-2-faradays-law-of-induction-lenzs-law ; p 23-7-transformers
+@ photoelectric-effect-and-the-quantum-atom | 12 | Physics 4 | The photoelectric effect and the quantum atom
+Dim violet light can knock electrons off a metal. Bright red light can't, no matter how bright.
+& Light arrives in packets called <b>photons</b>. Each has energy hf. One photon hits one electron, so what matters is the energy of each photon, not how many there are.
+& Matter acts like a wave too. An electron's wavelength is λ = h ÷ p.
+## Two models, one light
+| Test | What happens | So light acts like
+| Double slit | Stripes | A wave
+| Photoelectric effect | Single electrons, right away | Particles
+## Inside the atom
+| Model | Idea
+| Thomson, 1904 | Electrons in a ball of positive charge
+| Rutherford, 1911 | A tiny, heavy nucleus
+| Bohr, 1913 | Only certain energy levels
+| Schrödinger, 1926 | Clouds of probability
+When an electron drops to a lower level, it gives off a photon with exactly that energy. Each element has its own set of colors, like a fingerprint.
+## Uncertainty
+You can't know exactly where a particle is and exactly how it is moving at the same time. It is not a problem with the tools. It is how nature works.
+= KE = hf − Φ | Φ is the work function, the energy needed to leave the metal. In hydrogen, E = −13.6 eV ÷ n².
+? Violet light of 400 nm hits sodium, with a work function of 2.28 eV. How much energy do the electrons leave with?
+- Photon energy = 1,240 ÷ 400 = 3.10 eV. (hc = 1,240 eV·nm)
+- KE = 3.10 − 2.28 = 0.82 eV.
+Q You make the light twice as bright. What changes? | Twice as many electrons, each with the same top energy.
+Q How much energy does a photon have when hydrogen drops from n = 3 to n = 2? | 1.89 eV, a red photon near 656 nm.
+Q Will 600 nm light free electrons from sodium? | No. Each photon has only 2.07 eV.
+L A rainbow for every lamp | An old CD, a small box, tape, and different lamps | Cut a thin slit at one end of the box. ; Fix a piece of CD at the other end, tilted, and cut a hole to look in. ; Point the slit at a bulb, an LED and a fluorescent lamp. ; Draw what you see. | Lamp, Smooth rainbow or lines?, Colors | A hot filament gives a smooth rainbow. A fluorescent lamp shows separate bright lines from its atoms. | Never point it at the Sun.
+T Use a staircase for energy levels. Students can stand on steps but not between them, and call out the "photon" when they jump.
+T Hold a poster debate between the wave model and the particle model, one experiment at a time.
+M Electrons do not orbit like planets. If they did, they would lose energy and fall in.
+S p 29-2-the-photoelectric-effect ; p 30-3-bohrs-theory-of-the-hydrogen-atom ; p 29-7-probability-the-heisenberg-uncertainty-principle
+@ nuclear-physics-fission-fusion-and-half-life | 10,12 | Physics 4 | Nuclear physics: decay, fission, fusion and half-life
+A nucleus weighs less than the parts it is made of. The missing mass holds it together.
+& Protons push each other apart. The <b>strong nuclear force</b> holds the nucleus together, but it works only over a very short distance. Very large nuclei are unstable.
+& <b>Binding energy</b> is the energy it would take to pull a nucleus apart. It comes from the missing mass, through E = mc². Iron and nickel are held together about the tightest.
+## Types of decay
+| Decay | Mass number | Atomic number
+| Alpha | −4 | −2
+| Beta minus | 0 | +1
+| Beta plus | 0 | −1
+| Gamma | 0 | 0
+## Fission and fusion
+| | Fission | Fusion
+| What happens | A heavy nucleus splits | Light nuclei join
+| Example | Uranium-235 | Hydrogen into helium
+| Where | Power plants | Stars
+| Challenge | Long-lived waste | Needs over 100 million °C on Earth
+## Safety
+Less time, more distance and more shielding all lower the dose. Radiation can damage DNA, and in careful hands that is also how it treats cancer.
+= N = N₀ × (½)^(t ÷ T) | T is the half-life. E = mc², and 1 u is 931.5 MeV.
+? Uranium-238 gives off an alpha particle. What is left?
+- Mass number: 238 − 4 = 234. Atomic number: 92 − 2 = 90.
+- Element 90 is thorium, so it is thorium-234.
+Q Carbon-14 goes through beta minus decay. What does it become? | Nitrogen-14.
+Q A bone has 25% of its original carbon-14. How old is it? | About 11,460 years, two half-lives.
+Q Why does fusion need such high temperatures? | Nuclei are all positive. They must be very fast to get close enough for the strong force to act.
+L Chain reaction with dominoes | About 40 dominoes or matchboxes and a ruler | Set up a line where each one hits one other. ; Set up a branching pattern where each one hits two. ; Time both, using the same number of pieces. ; Remove a few in the middle, like control rods, and try again. | Pattern, Pieces, Time (s) | The branching one ends much faster. Taking pieces out slows or stops it, which is how a reactor is controlled.
+T Hold a debate on nuclear power in the Philippines, with each side limited to claims they can source.
+T Deal cards with isotopes and have students build a decay chain across the room.
+M Something hit by gamma rays does not become radioactive. Irradiated food is not radioactive.
+S p 31-4-nuclear-decay-and-conservation-laws ; p 31-6-binding-energy ; p 32-5-fusion ; p 32-6-fission
+@ special-relativity | 12 | Physics 4 | Special relativity: time dilation and E = mc²
+Move fast enough and your clock really does run slow. Navigation satellites have to correct for it.
+& Einstein started with two ideas in 1905. The laws of physics are the same for everyone moving at a steady speed. And everyone measures the same speed of light.
+& If light's speed can't change, then time and length must.
+## What changes
+| Quantity | For something moving fast, as we see it
+| Time | Its clock runs slow
+| Length | It is shorter along the direction it moves
+| Simultaneous events | People moving differently may not agree
+| Energy | Grows without limit as it nears light speed
+## How big is the effect?
+| Speed | γ
+| Jet plane | 1.0000000000003
+| 10% of light speed | 1.005
+| 60% | 1.25
+| 99% | 7.1
+= t = γt₀, L = L₀ ÷ γ | γ = 1 ÷ √(1 − v² ÷ c²). E = mc² is the energy of mass at rest.
+? A ship travels at 0.60c. Two years pass on board. How long is that on Earth?
+- γ = 1 ÷ √(1 − 0.36) = 1.25.
+- 1.25 × 2 = 2.5 years.
+Q How much energy is in 1 gram of mass? | 9 × 10¹³ J.
+Q You turn on a flashlight in a ship going at 0.5c. How fast does the light leave, as seen from Earth? | c. It is not 1.5c.
+Q Why don't we notice this in daily life? | Our speeds are tiny compared with 300,000 km/s.
+L The light clock on paper | Graph paper, a ruler and a calculator | Draw light bouncing straight up and down between two mirrors 4 squares apart. ; Now draw it for a clock that moves 3 squares sideways while the light goes up. ; Measure the slanted path. ; Light's speed is the same, so compare the times. | Sideways move, Length of path, Time compared with a still clock | The slanted path is 5, not 4. The moving clock takes 1.25 times longer for each tick. You just got γ from the Pythagorean theorem.
+T Read about muons: they live about 2 millionths of a second, yet many reach the ground from 10 km up. Let students explain it from both points of view.
+T Ask what would go wrong with map apps if satellites ignored relativity. Errors would build up by kilometers a day.
+M Nobody feels their own time slow down. It shows only when two clocks are compared.
+S p 28-1-einsteins-postulates ; p 28-2-simultaneity-and-time-dilation ; p 28-6-relativistic-energy

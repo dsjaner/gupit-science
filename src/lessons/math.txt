@@ -1,0 +1,774 @@
+@ exponents-and-radicals | 8,9 | Algebra | Exponents and radicals: the laws, with examples
+Fold a sheet of paper 42 times and it would reach the Moon. That is what exponents do.
+& An <b>exponent</b> counts how many times you multiply a number by itself. A <b>radical</b> undoes it.
+## The laws
+| Law | Example
+| aᵐ × aⁿ = aᵐ⁺ⁿ | 2³ × 2⁴ = 2⁷ = 128
+| aᵐ ÷ aⁿ = aᵐ⁻ⁿ | 5⁶ ÷ 5⁴ = 5² = 25
+| (aᵐ)ⁿ = aᵐⁿ | (3²)³ = 3⁶ = 729
+| (ab)ⁿ = aⁿbⁿ | (2x)³ = 8x³
+| a⁰ = 1, if a is not 0 | 9⁰ = 1
+| a⁻ⁿ = 1 ÷ aⁿ | 2⁻³ = 1/8
+| a^(1/n) = ⁿ√a | 27^(1/3) = 3
+| a^(m/n) = (ⁿ√a)ᵐ | 8^(2/3) = 2² = 4
+## Radicals
+| Rule | Example
+| √(ab) = √a × √b | √50 = √25 × √2 = 5√2
+| √(a/b) = √a ÷ √b | √(9/16) = 3/4
+| Add only like radicals | 3√2 + 5√2 = 8√2
+| Clear the bottom | 6/√3 = 6√3/3 = 2√3
+## Solving a radical equation
+Isolate the root, raise both sides to a power, solve, then <b>check</b>. Squaring can add false answers.
+= aᵐ × aⁿ = aᵐ⁺ⁿ | Same base, add the exponents. It does not work for 2³ × 3⁴.
+? Solve √(x + 3) = x − 3.
+- Square both sides: x + 3 = x² − 6x + 9.
+- x² − 7x + 6 = 0, so (x − 6)(x − 1) = 0.
+- Check 6: √9 = 3 and 6 − 3 = 3. Good.
+- Check 1: √4 = 2, but 1 − 3 = −2. Not a solution. The answer is 6.
+Q Simplify (x³y)² ÷ x⁴. | x²y²
+Q Find 16^(3/4). | 8. The fourth root of 16 is 2, and 2³ = 8.
+Q Simplify √72 − √8. | 4√2, from 6√2 − 2√2.
+L Fold until you can't | Sheets of paper of different sizes and a ruler | Fold a sheet in half and count the layers. ; Keep going as far as you can. ; Write the layers as a power of 2. ; Measure a ream to find one sheet's thickness, then compute 42 folds. | Folds, Layers, Thickness (mm) | Layers double each time. Seven folds is 128 layers. At 0.1 mm a sheet, 42 folds is about 440,000 km, farther than the Moon.
+T Play "spot the mistake" with five wrong solutions, such as (x + 2)² = x² + 4.
+T Have students write very large and small science numbers in scientific notation, then order them on a wall.
+M (a + b)² is not a² + b². The middle part, 2ab, is missing.
+S m 1-2-exponents-and-scientific-notation ; m 1-3-radicals-and-rational-exponents
+@ polynomials-and-factoring | 8,9,10 | Algebra | Polynomials: multiplying, factoring and dividing
+Factoring is multiplication played backward.
+& A <b>polynomial</b> is a sum of terms with whole-number powers, such as 3x² − 5x + 2. Its highest power is its <b>degree</b>.
+## Patterns to know both ways
+| Product | Factored
+| a² − b² | (a + b)(a − b)
+| a² + 2ab + b² | (a + b)²
+| a² − 2ab + b² | (a − b)²
+| a³ + b³ | (a + b)(a² − ab + b²)
+| a³ − b³ | (a − b)(a² + ab + b²)
+## How to factor anything
+| Step | Ask
+| 1 | Is there a common factor? Take it out first
+| 2 | Two terms: difference of squares, or cubes?
+| 3 | Three terms: find two numbers that multiply to ac and add to b
+| 4 | Four terms: group in pairs
+| 5 | Can any part be factored again?
+## Remainder and factor theorems
+Divide P(x) by (x − c) and the remainder is P(c). If P(c) = 0, then (x − c) is a factor. The <b>rational root theorem</b> says to try the factors of the last number over the factors of the first.
+= x² + bx + c = (x + m)(x + n) | m + n = b and m × n = c.
+? Factor x³ − 6x² + 11x − 6.
+- Try 1: 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor.
+- Divide: x² − 5x + 6.
+- Factor again: (x − 1)(x − 2)(x − 3).
+Q Factor 2x² + 7x + 3. | (2x + 1)(x + 3)
+Q Factor 3x² − 27. | 3(x + 3)(x − 3)
+Q Find the remainder when x³ + 2x − 5 is divided by x − 2. | 7, because 8 + 4 − 5 = 7.
+L Algebra tiles | Colored paper, scissors and a ruler | Cut big squares (x by x), strips (x by 1) and small squares (1 by 1). ; Take one big square, five strips and six small ones. ; Arrange them into one full rectangle. ; Read its sides, then try x² + 4x + 4 and x² + 3x + 1. | Expression, Sides, Did it work? | x² + 5x + 6 becomes (x + 2) by (x + 3). The last one never makes a rectangle, because it can't be factored with whole numbers.
+T Give each student a factor card. They find a partner, multiply, and find the pair whose product matches the board.
+T Use 1,001 × 999 = 1,000² − 1 to show why patterns save time, then have them invent more.
+M a² + b² can't be factored with real numbers. Only the difference can.
+S m 1-5-factoring-polynomials ; m 1-4-polynomials ; m 5-5-zeros-of-polynomial-functions
+@ systems-of-equations | 8,11 | Algebra, Pre-Calculus 1 | Systems of equations: graphing, substitution and elimination
+Two receipts are enough to find the price of a pandesal and an egg.
+& A <b>system</b> is two or more equations that must be true at the same time. The solution is where their graphs meet.
+## Which method?
+| Method | Best when
+| Graphing | You want to see it, or an estimate is fine
+| Substitution | One variable already stands alone
+| Elimination | Terms cancel when you add or subtract
+| Matrices | There are three or more variables
+## How many answers?
+| Lines | Solutions | The algebra ends with
+| Cross | One | x = a number
+| Parallel | None | Something false, like 0 = 5
+| Same line | Endless | Something true, like 0 = 0
+## Nonlinear systems
+A line and a parabola can meet at 0, 1 or 2 points. Substitute the line into the curve and solve the quadratic.
+= multiply, then add to cancel one variable | Always put your answer back into both equations.
+? 3 pandesal and 2 eggs cost ₱39. 5 pandesal and 1 egg cost ₱30. What does each cost?
+- 3p + 2e = 39 and 5p + e = 30.
+- Double the second: 10p + 2e = 60.
+- Subtract: 7p = 21, so p = 3.
+- e = 30 − 15 = 15. A pandesal is ₱3 and an egg is ₱15.
+Q Solve x + y = 10 and x − y = 4. | x = 7, y = 3
+Q How many solutions do y = 2x + 1 and y = 2x − 3 have? | None. The lines are parallel.
+Q Where do y = x² and y = x + 2 meet? | At (2, 4) and (−1, 1).
+L Which plan is cheaper? | Two real load or data promos, graph paper and a ruler | Write each plan as cost = fixed part + rate × use. ; Fill in a table for both. ; Graph them on one grid. ; Find where they cross and check with algebra. | Use, Plan A cost, Plan B cost | Below the crossing one plan wins, and above it the other does. The break-even point is the solution.
+T Hide two prices and give two "receipts." The first team to find both, with a check, wins.
+T Tape a big grid on the floor. Two teams walk their lines and find where they bump into each other.
+M A solution is a point, so give both x and y.
+S m 11-1-systems-of-linear-equations-two-variables ; m 11-3-systems-of-nonlinear-equations-and-inequalities-two-variables
+@ inequalities-and-linear-programming | 8,11 | Algebra, Finite Math | Inequalities and linear programming
+Budget of ₱500, at least 20 snacks. Life rarely gives you an equals sign.
+& An <b>inequality</b> has a range of answers. Solve it like an equation, with one extra rule: when you multiply or divide by a <b>negative</b> number, flip the sign.
+## Reading and drawing
+| Sign | Means | On a number line
+| < , > | Not including | Open circle
+| ≤ , ≥ | Including | Filled circle
+| y > , y < | In the plane | Dashed line, shade one side
+| y ≥ , y ≤ | In the plane | Solid line, shade one side
+Not sure which side to shade? Test (0, 0).
+## Absolute value
+| Form | Becomes
+| |x| < 5 | −5 < x < 5
+| |x| > 5 | x < −5 or x > 5
+## Quadratic inequalities
+Find where it equals zero, split the line into parts, and test one number in each. For x² − 5x + 6 < 0, the answer is 2 < x < 3.
+## Linear programming
+Write the goal, write the limits, graph the region where all are true, and test the <b>corners</b>. The best answer is at a corner.
+= −2x < 6 → x > −3 | The sign flips because we divided by −2.
+? A vendor makes x trays of puto (profit ₱40) and y of kutsinta (₱30). Limits: x + y ≤ 10 and 2x + y ≤ 16. What is best?
+- Corners: (0, 0), (8, 0), (6, 4), (0, 10).
+- Profits: 0, 320, 360, 300.
+- 6 trays of puto and 4 of kutsinta give ₱360.
+Q Solve 5 − 3x ≥ 17. | x ≤ −4
+Q Solve |x − 2| < 3. | −1 < x < 5
+Q Is (1, 5) a solution of y > 3x + 2? | No. 5 is not greater than 5.
+L Best baon for ₱100 | Store prices, paper and a pencil | Pick two foods. Write their price and protein or calories. ; Write limits: total under ₱100, at least one of each. ; Graph the region. ; Check each corner for the most protein. | Corner, Cost, Protein (g) | The best mix is at a corner. You can only buy whole pieces, so check the whole numbers near it.
+T Mark a line on the floor. Call an inequality and have students stand on the right side.
+T Let students write limits for a real event: seats, budget, helpers. Then solve one together.
+M You flip the sign only for multiplying or dividing by a negative, not for adding or subtracting one.
+S m 2-7-linear-inequalities-and-absolute-value-inequalities ; m 11-3-systems-of-nonlinear-equations-and-inequalities-two-variables
+@ functions-and-inverse-functions | 8,11 | Algebra, General Mathematics | Functions: domain, range, composition and inverse
+A function is a vending machine. The same button must always give the same snack.
+& A <b>function</b> gives exactly one output for each input. The inputs are the <b>domain</b>. The outputs are the <b>range</b>.
+& On a graph, if any vertical line hits it twice, it is not a function.
+## Working with functions
+| Operation | Means | With f(x) = 2x + 1, g(x) = x²
+| (f + g)(x) | Add the outputs | x² + 2x + 1
+| (f ∘ g)(x) | g first, then f | 2x² + 1
+| (g ∘ f)(x) | f first, then g | (2x + 1)²
+## Domain limits
+| You see | Rule
+| A fraction | The bottom can't be zero
+| An even root | Inside can't be negative
+| A log | Inside must be positive
+## Moving a graph
+| Change | Effect
+| f(x) + 3 | Up 3
+| f(x − 3) | Right 3
+| −f(x) | Flip over the x-axis
+| 2f(x) | Twice as tall
+## Inverse functions
+The inverse undoes the work. Swap x and y, then solve for y. It is a function only if f is <b>one-to-one</b>. Its graph is the mirror of f across y = x.
+## Piecewise functions
+Different rules for different inputs, such as a tricycle fare: ₱20 for the first 2 km, then ₱5 for each km after that.
+= f(f⁻¹(x)) = x | f⁻¹ means inverse. It does not mean 1 ÷ f.
+? Find the inverse of f(x) = (3x − 5) ÷ 2.
+- Write y = (3x − 5) ÷ 2, then swap: x = (3y − 5) ÷ 2.
+- 2x + 5 = 3y.
+- f⁻¹(x) = (2x + 5) ÷ 3. Check: f(3) = 2 and f⁻¹(2) = 3.
+Q Find f(−2) if f(x) = x² − 3x. | 10
+Q What is the domain of √(x − 4)? | x ≥ 4
+Q f(x) = x + 5 and g(x) = 3x. Find f(g(2)). | 11
+L Guess the machine | Index cards and a partner | One person writes a secret rule. ; The other gives a number, and the first says the output. ; Guess the rule in as few tries as you can. ; Then write the machine that undoes it. | Input, Output, My guess | Asking 0, then 1, then a negative finds most rules quickly. A constant shows up at zero.
+T Turn a jeepney fare matrix into a piecewise function and graph it.
+T Give 12 graphs and sort them: function or not, one-to-one or not.
+M f(x) is not f times x. It is the output when the input is x.
+S m 3-1-functions-and-function-notation ; m 3-4-composition-of-functions ; m 3-7-inverse-functions
+@ polynomial-and-rational-functions | 10,11 | Algebra, General Mathematics | Graphs of polynomial and rational functions
+You can sketch a hard graph from three clues, without plotting a table.
+& Look at the ends, the zeros and the breaks.
+## Ends of a polynomial
+| Degree | Leading number | Left end | Right end
+| Even | + | Up | Up
+| Even | − | Down | Down
+| Odd | + | Down | Up
+| Odd | − | Up | Down
+## At each zero
+| Power of the factor | The graph
+| Odd, like (x − 2) | Crosses the axis
+| Even, like (x − 2)² | Touches and turns back
+A polynomial of degree n has at most n real zeros and n − 1 turns.
+## Rational functions: P(x) ÷ Q(x)
+| Feature | How to find it
+| Vertical asymptote | Bottom is zero after canceling
+| Hole | A factor cancels from top and bottom
+| Horizontal: top degree smaller | y = 0
+| Horizontal: same degree | y = ratio of leading numbers
+| Slant | Top degree is one higher. Divide
+= zeros from the top, asymptotes from the bottom | Cancel first.
+? Describe f(x) = (2x² − 8) ÷ (x² − x − 2).
+- Factor: 2(x − 2)(x + 2) ÷ ((x − 2)(x + 1)).
+- (x − 2) cancels, so there is a hole at x = 2.
+- Vertical asymptote x = −1, zero at x = −2, horizontal asymptote y = 2.
+Q What are the ends of −x³ + 4x like? | Up on the left, down on the right.
+Q Find the vertical asymptote of 5 ÷ (x − 7). | x = 7
+Q Solve 6/x = 2 + 1/x. | x = 5/2, because 5/x = 2.
+L The biggest box | One sheet of paper for each group, scissors, tape and a ruler | Cut equal squares of side x from the corners, fold up the sides and tape. ; Measure the volume. ; Try six sizes of x. ; Graph volume against x and find the peak. | x (cm), Volume (cm³) | For a 21 by 29.7 cm sheet, V = x(21 − 2x)(29.7 − 2x), and the best x is about 4.0 cm. Calculus finds it without trying.
+T Give graph cards and equation cards to match using only ends and zeros.
+T Have groups write average cost = (fixed + unit × n) ÷ n for a small shop and explain its asymptote.
+M A graph can cross a horizontal asymptote. It just settles near it at the far ends.
+S m 5-3-graphs-of-polynomial-functions ; m 5-6-rational-functions
+@ angles-triangles-congruence-and-similarity | 7,8,9 | Geometry | Angles, triangles, congruence and similarity
+You can measure a coconut tree with a stick and its shadow.
+& <b>Congruent</b> means same shape and size. <b>Similar</b> means same shape, any size.
+## Angle pairs
+| Pair | Rule
+| Complementary | Add to 90°
+| Supplementary | Add to 180°
+| Vertical | Equal
+| Corresponding, with parallel lines | Equal
+| Alternate interior, with parallel lines | Equal
+| Same-side interior, with parallel lines | Add to 180°
+## Polygons
+The inside angles of an n-sided shape add to (n − 2) × 180°. The outside angles always add to 360°.
+## Proving triangles
+| Congruent | Similar
+| SSS, SAS, ASA, AAS | AA, SAS, SSS (with ratios)
+| HL, for right triangles |
+AAA is not enough for congruent triangles. SSA is not a proof, because two different triangles can fit.
+## Quadrilaterals
+| Shape | Special facts
+| Parallelogram | Opposite sides equal and parallel, diagonals cut each other in half
+| Rectangle | Plus four right angles, equal diagonals
+| Rhombus | Plus four equal sides, diagonals at right angles
+| Square | All of the above
+| Trapezoid | One pair of parallel sides
+## When you scale
+If lengths grow k times, areas grow k² times and volumes k³ times.
+= height ÷ shadow = height ÷ shadow | The Sun's rays are parallel, so the triangles are similar.
+? A 1.6 m student has a 2 m shadow. A tree's shadow is 11 m. How tall is the tree?
+- 1.6 ÷ 2 = h ÷ 11.
+- h = 11 × 0.8 = 8.8 m.
+Q Two angles of a triangle are 47° and 68°. Find the third. | 65°
+Q What is each inside angle of a regular hexagon? | 120°
+Q A photo is made 3 times wider and taller. How many times more paper does it use? | 9
+L Measure the flagpole | A meter stick, a tape measure and a sunny day | Measure your height and your shadow. ; Measure the flagpole's shadow right away. ; Solve for its height. ; Do it again with a mirror on the ground: stand where you see the top. | Method, Measurements, Height (m) | The two methods should agree within a few percent. If you wait, the Sun moves and the shadow method goes off.
+T Give straws of set lengths. Students build triangles and find that three sides give only one shape.
+T Have students find similar shapes in local design, such as banig patterns, and work out the scale.
+M A square is a rectangle. A rectangle is not always a square.
+S w https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem OpenStax Prealgebra: Angles and triangles ; w https://openstax.org/books/contemporary-mathematics/pages/10-4-polygons-perimeter-and-circumference OpenStax Contemporary Mathematics: Polygons
+@ circles-arcs-and-angles | 7,10 | Geometry | Circles: arcs, chords, tangents and the equation
+Every angle standing on a diameter is a right angle. Try to break it.
+& A circle is all the points the same distance from a center.
+## The parts
+| Part | What it is
+| Radius | Center to edge
+| Chord | Joins two points on the circle
+| Diameter | A chord through the center
+| Tangent | Touches at one point, at a right angle to the radius
+| Secant | Cuts through at two points
+| Arc | Part of the edge
+| Sector | A pizza slice
+## Angles
+| Angle | Size
+| Central | Same as its arc
+| Inscribed (corner on the circle) | Half its arc
+| Two chords crossing inside | Half the sum of the two arcs
+| Two secants from outside | Half the difference of the arcs
+| Tangent and chord | Half the arc
+## Lengths
+| Case | Rule
+| Chords crossing | a × b = c × d
+| Two secants from outside | Outside × whole = outside × whole
+| Tangent and secant | tangent² = outside × whole
+| Two tangents from one point | Equal
+## Measures
+| Find | Formula, θ in degrees
+| Circumference | 2πr
+| Area | πr²
+| Arc length | (θ ÷ 360) × 2πr
+| Sector area | (θ ÷ 360) × πr²
+= (x − h)² + (y − k)² = r² | Center (h, k), radius r.
+? Find the center and radius of x² + y² − 6x + 4y − 12 = 0.
+- Group: (x² − 6x) + (y² + 4y) = 12.
+- Complete the squares: (x − 3)² + (y + 2)² = 12 + 9 + 4 = 25.
+- Center (3, −2), radius 5.
+Q An inscribed angle cuts an 80° arc. How big is the angle? | 40°
+Q Find the area of a 90° slice of a pizza with a 14 cm radius. | About 154 cm²
+Q From a point outside, a tangent is 6 and a secant's outside part is 4. How long is the whole secant? | 9, because 36 = 4 × 9.
+L Find a lost center | A round plate, paper, a pencil and a ruler | Trace the plate. ; Draw two chords that are not parallel. ; Draw a line through the middle of each, at a right angle. ; Mark where they cross and check with the ruler. | Try, Distance to edge (3 places) | They cross at the center, because every such line passes through it. It works even with a broken piece of a plate.
+T Mark a diameter on the floor with string. Students stand on the circle and measure the angle to both ends.
+T Measure round things around and across and graph them. The slope is π.
+M An arc's length and its degree measure are different. A 60° arc on a big circle is longer than on a small one.
+S m 12-1-the-ellipse ; m 7-1-angles ; w https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures OpenStax Prealgebra: Circles
+@ area-surface-area-and-volume | 7,8,9 | Geometry | Area, surface area and volume
+A can and a cone with the same base and height: it takes exactly three cones to fill the can.
+& <b>Area</b> covers. <b>Surface area</b> wraps. <b>Volume</b> fills.
+## Flat shapes
+| Shape | Area
+| Rectangle | l × w
+| Triangle | ½ × b × h
+| Parallelogram | b × h
+| Trapezoid | ½ × (a + b) × h
+| Circle | πr²
+## Solids
+| Solid | Volume | Surface area
+| Box | l × w × h | 2(lw + lh + wh)
+| Any prism | Base area × h | 2 × base + sides
+| Cylinder | πr²h | 2πr² + 2πrh
+| Pyramid | ⅓ × base area × h | Base + triangles
+| Cone | ⅓πr²h | πr² + πr × slant
+| Sphere | 4/3 × πr³ | 4πr²
+## Units
+1 m² = 10,000 cm². 1 m³ = 1,000,000 cm³ = 1,000 liters. 1 cm³ = 1 mL.
+## Why elephants have big ears
+Make a cube twice as wide and its surface grows 4 times, but its volume 8 times. Big things have less skin for each kilo, so they lose heat more slowly.
+= pyramid or cone = ⅓ of the prism or cylinder around it | h is the straight height, not the slant.
+? A water tank is a cylinder with a 0.5 m radius and 1.2 m height. How many liters does it hold?
+- V = 3.1416 × 0.25 × 1.2 = 0.942 m³.
+- × 1,000 = about 942 liters.
+Q Find the volume of a cone with r = 3 cm and h = 7 cm. | About 66 cm³
+Q A ball's radius doubles. How many times bigger is its volume? | 8
+Q How much paint area do four walls need, 3 m high, in a 4 m by 5 m room, with no openings? | 54 m²
+L The best can | Two sheets of paper, tape, rice and a ruler | Roll one sheet the long way and one the short way into tubes. ; Guess which holds more. ; Fill both with rice and compare. ; Work out both volumes. | Tube, Radius (cm), Height (cm), Volume (cm³) | The short, wide one holds more. Radius is squared and height is not.
+T Give each group a real package. They must redesign it to hold the same with less cardboard.
+T Compute how much rain a roof collects from 20 mm of rain, and how long a family could use it.
+M Doubling every side does not double the volume. It makes it 8 times bigger.
+S w https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area OpenStax Prealgebra: Volume and surface area ; w https://openstax.org/books/contemporary-mathematics/pages/10-7-volume-and-surface-area OpenStax Contemporary Mathematics: Volume and surface area
+@ conic-sections | 11 | Pre-Calculus 1 | Conic sections: circle, parabola, ellipse and hyperbola
+Slice a cone four ways and you get a wheel, a headlight, an orbit and a lamp's shadow.
+& All four come from cutting a double cone. Tilt the cut a little more each time.
+## The four
+| Conic | Standard form, center or vertex (h, k) | Definition
+| Circle | (x − h)² + (y − k)² = r² | Same distance from one point
+| Parabola | (x − h)² = 4p(y − k) | Same distance from a point and a line
+| Ellipse | (x − h)²/a² + (y − k)²/b² = 1 | Distances to two foci add to 2a
+| Hyperbola | (x − h)²/a² − (y − k)²/b² = 1 | Distances to two foci differ by 2a
+## Finding the foci
+| Conic | Rule
+| Parabola | p from the vertex, inside the curve
+| Ellipse | c² = a² − b²
+| Hyperbola | c² = a² + b²
+A hyperbola also has asymptotes: y − k = ±(b/a)(x − h).
+## Tell them apart
+In Ax² + Cy² + Dx + Ey + F = 0:
+| If | It is
+| A = C | Circle
+| A or C is 0 | Parabola
+| Same sign, not equal | Ellipse
+| Opposite signs | Hyperbola
+## Where you meet them
+Satellite dishes and headlights are parabolas. Planets move in ellipses. Cooling towers have hyperbola sides.
+= eccentricity e = c ÷ a | Circle 0, ellipse under 1, parabola 1, hyperbola over 1.
+? Find the foci of x²/25 + y²/9 = 1.
+- a² = 25 and b² = 9.
+- c² = 25 − 9 = 16, so c = 4.
+- The foci are (4, 0) and (−4, 0), and e = 4 ÷ 5 = 0.8.
+Q What conic is 4x² + 9y² = 36? | An ellipse.
+Q Find the focus of x² = 12y. | (0, 3)
+Q Find the asymptotes of x²/16 − y²/9 = 1. | y = ±(3/4)x
+L Draw an orbit | Cardboard, two pins, string and a pencil | Pin two points 6 cm apart. ; Tie a loop of string around both, with slack. ; Pull it tight with the pencil and draw all the way around. ; Move the pins closer, then farther. | Pin gap (cm), Width (cm), Height (cm) | Closer pins make it rounder. With one pin, it is a circle. Farther pins make it flat. Earth's orbit is so round you could not tell by eye. | Watch the sharp ends of the pins.
+T Fold wax paper: mark a line and a point, fold the line onto the point 20 times, and a parabola appears.
+T Shine a flashlight on a wall straight, tilted and sideways. Name each shape.
+M In an ellipse, a is always the bigger one. In a hyperbola, a goes with the positive term, whichever is bigger.
+S m 12-1-the-ellipse ; m 12-2-the-hyperbola ; m 12-3-the-parabola
+@ exponential-and-logarithmic-functions | 11 | General Mathematics, Pre-Calculus 1 | Exponential and logarithmic functions
+A magnitude 7 earthquake is not a bit stronger than a 6. It is a logarithm.
+& An <b>exponential</b> function grows or shrinks by the same <b>factor</b> each step. A <b>logarithm</b> asks the reverse question: what power gives this number?
+## Two ways to say it
+| Exponential | Logarithmic
+| 2³ = 8 | log₂ 8 = 3
+| 10² = 100 | log 100 = 2
+| eˣ = y | ln y = x
+e is about 2.71828. It is the natural base for things that grow all the time.
+## Log laws
+| Law | Example
+| log(ab) = log a + log b | log 20 = log 2 + 1
+| log(a/b) = log a − log b | log 5 = 1 − log 2
+| log aⁿ = n log a | log 8 = 3 log 2
+| logᵦ a = log a ÷ log b | log₂ 10 = 1 ÷ 0.301 = 3.32
+## The graphs
+| | y = bˣ | y = logᵦ x
+| Domain | All numbers | x > 0
+| Range | y > 0 | All numbers
+| Passes | (0, 1) | (1, 0)
+| Asymptote | y = 0 | x = 0
+They are mirror images across y = x.
+## Real models
+| Situation | Formula
+| Growth at a steady percent | A = P(1 + r)ᵗ
+| Always compounding | A = Peʳᵗ
+| Half-life | A = P(½)^(t ÷ half-life)
+| pH | −log[H⁺]
+| Sound | 10 log(I ÷ I₀) dB
+= bˣ = y is the same as x = logᵦ y | To get x down from an exponent, take the log of both sides.
+? A town grows 2% a year. When will it double?
+- 1.02ᵗ = 2.
+- t = log 2 ÷ log 1.02 = 0.30103 ÷ 0.0086002 = about 35 years.
+Q Find log₃ 81. | 4
+Q Solve 5ˣ = 40. | x = log 40 ÷ log 5, about 2.29
+Q Solve log x + log(x − 3) = 1. | x = 5. The other answer, −2, is not allowed in a log.
+L Cooling coffee | Hot water in a cup, a thermometer and a timer | Record the room temperature. ; Measure the water every 2 minutes for 30 minutes. ; Subtract the room temperature from each. ; Graph the difference, then graph its log. | Time (min), Temperature (°C), Difference, log(difference) | The first graph is a curve that flattens. The second is close to a straight line, which proves the decay is exponential. | Handle hot water carefully.
+T Offer the class ₱1,000 a day for 30 days or ₱1 that doubles daily. Vote first, then compute.
+T Have students place 12 real things on a log scale from an atom to the Sun.
+M log(a + b) is not log a + log b.
+S m 6-1-exponential-functions ; m 6-3-logarithmic-functions ; m 6-5-logarithmic-properties
+@ unit-circle-and-trig-graphs | 11 | Pre-Calculus 2, Trigonometry 1 | The unit circle, radians and trig graphs
+Tides, music and electricity all draw the same curve.
+& Put a circle of radius 1 at the origin. Go around by an angle θ. The point you reach is <b>(cos θ, sin θ)</b>. That is the whole idea.
+& A <b>radian</b> is the angle whose arc is as long as the radius. A full turn is 2π, so 180° = π.
+## Values to know
+| Degrees | Radians | sin | cos | tan
+| 0 | 0 | 0 | 1 | 0
+| 30 | π/6 | 1/2 | √3/2 | √3/3
+| 45 | π/4 | √2/2 | √2/2 | 1
+| 60 | π/3 | √3/2 | 1/2 | √3
+| 90 | π/2 | 1 | 0 | None
+Trick: sine is √0/2, √1/2, √2/2, √3/2, √4/2.
+## Signs by quadrant
+| Quadrant | Positive
+| I | All
+| II | Sine
+| III | Tangent
+| IV | Cosine
+## Reading y = A sin(B(x − C)) + D
+| Part | Gives
+| |A| | Amplitude, half the height
+| 2π ÷ B | Period, the length of one cycle
+| C | Shift right
+| D | Middle line
+## The other three
+csc = 1/sin, sec = 1/cos, cot = 1/tan.
+= arc length = rθ, sector area = ½r²θ | θ must be in radians.
+? High tide is 1.8 m and low tide is 0.2 m, 6.2 hours later. Write a model starting at high tide.
+- Middle: (1.8 + 0.2) ÷ 2 = 1.0. Amplitude: 0.8.
+- Period: 12.4 hours, so B = 2π ÷ 12.4 = 0.507.
+- h = 1.0 + 0.8 cos(0.507t).
+Q Change 150° to radians. | 5π/6
+Q Find cos(5π/6). | −√3/2
+Q Find the amplitude and period of y = 3 sin 2x. | 3 and π
+L Unroll a circle | A round lid, string, paper and a protractor | Trace the lid and mark angles every 30°. ; Measure how high each point is above the center line. ; Mark the angles along a straight line, using the string for arc length. ; Plot each height and join them. | Angle, Height (cm), Height ÷ radius | You get a sine wave. Divide by the radius and the numbers match your calculator.
+T Tape a unit circle on the floor with a grid. Call an angle, and students stand on it and say sine and cosine.
+T Graph a month of real tide or daylight data and fit a sine curve to it.
+M Check your calculator's mode. sin 30 is 0.5 in degrees and about −0.99 in radians.
+S m 7-1-angles ; m 7-3-unit-circle ; m 8-1-graphs-of-the-sine-and-cosine-functions
+@ trig-identities-and-equations | 11 | Pre-Calculus 2, Trigonometry 2 | Trigonometric identities, equations and inverse functions
+Most trig identities come from one you already know: a² + b² = c².
+& An <b>identity</b> is true for every angle. An <b>equation</b> is true only for some, and you look for them.
+## Identities worth memorizing
+| Name | Identity
+| Pythagorean | sin²θ + cos²θ = 1
+| | 1 + tan²θ = sec²θ
+| | 1 + cot²θ = csc²θ
+| Quotient | tan θ = sin θ ÷ cos θ
+| Sum | sin(A ± B) = sin A cos B ± cos A sin B
+| | cos(A ± B) = cos A cos B ∓ sin A sin B
+| Double angle | sin 2θ = 2 sin θ cos θ
+| | cos 2θ = cos²θ − sin²θ
+| Half angle | sin²θ = (1 − cos 2θ) ÷ 2
+## Proving one
+Start on the messier side. Change everything to sine and cosine. Get a common bottom. Factor. Don't move things across the equals sign.
+## Inverse functions
+| Function | Input | Answer between
+| sin⁻¹ | −1 to 1 | −π/2 and π/2
+| cos⁻¹ | −1 to 1 | 0 and π
+| tan⁻¹ | Any | −π/2 and π/2
+## Any triangle
+| Law | Use when you know
+| Sines: a/sin A = b/sin B | Two angles and a side, or SSA (check for two answers)
+| Cosines: c² = a² + b² − 2ab cos C | SAS or SSS
+= sin²θ + cos²θ = 1 | It is the Pythagorean theorem on the unit circle.
+? Solve 2 sin²x − sin x − 1 = 0 for 0 ≤ x < 2π.
+- Factor: (2 sin x + 1)(sin x − 1) = 0.
+- sin x = 1 gives π/2.
+- sin x = −1/2 gives 7π/6 and 11π/6.
+Q Simplify (1 − cos²θ) ÷ sin θ. | sin θ
+Q Find the exact value of sin 75°. | (√6 + √2) ÷ 4, from 45° + 30°
+Q A triangle has sides 5 and 7 with a 60° angle between them. Find the third side. | √39, about 6.24
+L Survey without crossing | Tape measure, a protractor or phone compass, and an object across a road or canal | Mark points A and B, 10 m apart. ; At each, measure the angle between the other point and the object. ; Find the third angle. ; Use the law of sines to find the distance. | Angle at A, Angle at B, Distance (m) | Surveyors do this. Wider angles between the lines give a better answer. A mistake of 1° matters a lot when the object is far. | Stay off the road and away from the water's edge.
+T Cut an identity's proof into strips, one step each, and have teams put it in order.
+T Have students test a "maybe" identity with three angles before trying to prove it.
+M sin⁻¹x is the inverse, an angle. It is not 1 ÷ sin x, which is csc x.
+S m 9-1-verifying-trigonometric-identities-and-using-trigonometric-identities-to-simplify-trigonometric-expressions ; m 9-2-sum-and-difference-identities ; m 9-5-solving-trigonometric-equations ; m 10-1-non-right-triangles-law-of-sines
+@ complex-numbers-and-polar-coordinates | 11 | Trigonometry 2 | Complex numbers, polar form and De Moivre's theorem
+Engineers use the square root of −1 to design the power lines on your street.
+& Let <b>i</b> = √−1, so i² = −1. A <b>complex number</b> a + bi is a point on a plane: a across, b up.
+## Powers of i
+| i¹ | i² | i³ | i⁴
+| i | −1 | −i | 1
+Then it repeats. For a big power, divide by 4 and use the remainder.
+## Arithmetic
+| Do | Example
+| Add | (3 + 2i) + (1 − 5i) = 4 − 3i
+| Multiply | (3 + 2i)(1 − 5i) = 3 − 15i + 2i − 10i² = 13 − 13i
+| Divide | Multiply top and bottom by the conjugate of the bottom
+| Size | |a + bi| = √(a² + b²)
+## Polar coordinates
+A point can also be (r, θ): how far and which way.
+| To | Use
+| Rectangular | x = r cos θ, y = r sin θ
+| Polar | r = √(x² + y²), tan θ = y/x (check the quadrant)
+## Polar form makes it easy
+z = r(cos θ + i sin θ). To multiply, multiply the r's and add the angles. To take a power, use <b>De Moivre's theorem</b>. A number has exactly n different nth roots, evenly spaced on a circle.
+= [r(cos θ + i sin θ)]ⁿ = rⁿ(cos nθ + i sin nθ) | Multiplying by i turns a point 90°.
+? Find (1 + i)⁸.
+- r = √2 and θ = 45°.
+- r⁸ = 16 and 8 × 45° = 360°.
+- 16(cos 360° + i sin 360°) = 16.
+Q Find i²⁷. | −i, because 27 leaves 3 when divided by 4.
+Q Find |3 − 4i|. | 5
+Q Change (2, 120°) to rectangular form. | (−1, √3)
+L Turn by multiplying | Graph paper and colored pencils | Plot 3 + i, 4 + i and 4 + 3i as a triangle. ; Multiply each by i and plot again. ; Do it twice more. ; Now multiply the first triangle by 1 + i. | Start, After × i, After × (1 + i) | Each × i turns it 90°. Multiplying by 1 + i turns it 45° and makes it √2 times bigger. Games turn pictures this way.
+T Play a polar version of battleship with angles and distance.
+T Have students graph r = 2 cos 3θ by hand, find three petals, then predict what r = 2 cos 5θ does.
+M "Imaginary" is only a name. These numbers are as useful as negatives, which people also once refused to accept.
+S m 2-4-complex-numbers ; m 10-3-polar-coordinates ; m 10-5-polar-form-of-complex-numbers
+@ sequences-series-and-sigma-notation | 10,11 | Algebra, Advanced Mathematics 1 | Sequences, series and sigma notation
+Add 1/2 + 1/4 + 1/8 forever and you get exactly 1.
+& A <b>sequence</b> is a list in order. A <b>series</b> is its sum.
+## Two main kinds
+| | Arithmetic | Geometric
+| Each step | Add d | Multiply by r
+| nth term | a₁ + (n − 1)d | a₁ × rⁿ⁻¹
+| Sum of n terms | n(a₁ + aₙ) ÷ 2 | a₁(1 − rⁿ) ÷ (1 − r)
+| Endless sum | Never settles, unless all terms are 0 | a₁ ÷ (1 − r), only if |r| < 1
+## Others
+| Kind | Example
+| Harmonic: flips an arithmetic one | 1/2, 1/4, 1/6
+| Fibonacci: add the last two | 1, 1, 2, 3, 5, 8
+## Sigma
+Σ means add. Σ from k = 1 to 4 of (2k + 1) is 3 + 5 + 7 + 9 = 24.
+| Useful sum | Formula
+| 1 + 2 + … + n | n(n + 1) ÷ 2
+| 1² + 2² + … + n² | n(n + 1)(2n + 1) ÷ 6
+| 1³ + 2³ + … + n³ | [n(n + 1) ÷ 2]²
+= arithmetic adds, geometric multiplies | Check by subtracting, then by dividing.
+? You save ₱20 the first week and ₱5 more each week after. How much have you saved after 20 weeks?
+- a₂₀ = 20 + 19 × 5 = 115.
+- S = 20 × (20 + 115) ÷ 2 = ₱1,350.
+Q Find the 10th term of 3, 6, 12, … | 1,536, from 3 × 2⁹
+Q Find 1 + 2 + … + 100. | 5,050
+Q Write 0.777… as a fraction. | 7/9, from 0.7 ÷ (1 − 0.1)
+L The bouncing ball | A ball, a tape measure and a phone camera | Drop it from 100 cm and film each bounce beside the tape. ; Record five bounce heights. ; Divide each by the one before. ; Predict the sixth, then find the total distance it travels. | Bounce, Height (cm), Ratio | The ratio stays almost the same, so it is geometric. The total distance has a limit even though the bounces "never end."
+T Tell the story of young Gauss adding 1 to 100, then have students find his trick by pairing.
+T Stack cups in a growing triangle, list the counts, and find the formula for row n.
+M A shrinking list does not always have a limited sum. 1 + 1/2 + 1/3 + 1/4 + … grows without end.
+S m 13-2-arithmetic-sequences ; m 13-3-geometric-sequences ; m 13-4-series-and-their-notations
+@ binomial-theorem-and-mathematical-induction | 11 | Pre-Calculus 2 | The binomial theorem and proof by induction
+Knock over one domino, prove each one hits the next, and you have proved it for all of them.
+& Expanding (a + b)⁷ by hand is slow. The <b>binomial theorem</b> gives the answer at once, using the numbers in <b>Pascal's triangle</b>.
+## Pascal's triangle
+| Power | Coefficients
+| 0 | 1
+| 1 | 1 1
+| 2 | 1 2 1
+| 3 | 1 3 3 1
+| 4 | 1 4 6 4 1
+| 5 | 1 5 10 10 5 1
+Each number is the sum of the two above it. The powers of a go down while the powers of b go up.
+## One term only
+Term number k + 1 of (a + b)ⁿ is C(n, k) aⁿ⁻ᵏ bᵏ.
+## Proof by induction
+| Step | What you do
+| 1. Base | Show it is true for n = 1
+| 2. Assume | Suppose it is true for n = k
+| 3. Prove | Use that to show it is true for n = k + 1
+| 4. Conclude | So it is true for every n
+= (a + b)ⁿ = Σ C(n, k) aⁿ⁻ᵏ bᵏ | k goes from 0 to n. C(n, k) = n! ÷ (k!(n − k)!)
+? Prove that 1 + 2 + … + n = n(n + 1) ÷ 2.
+- Base: for n = 1, 1 = 1 × 2 ÷ 2. True.
+- Assume 1 + … + k = k(k + 1) ÷ 2.
+- Add k + 1: k(k + 1)/2 + (k + 1) = (k + 1)(k + 2) ÷ 2.
+- That is the formula for k + 1. So it is true for every n.
+Q Expand (x + 2)⁴. | x⁴ + 8x³ + 24x² + 32x + 16
+Q Find the x³ term of (x − 1)⁵. | 10x³
+Q What do the numbers in row 6 add to? | 64, or 2⁶
+L Marble maze | A board, nails or straws in rows, small beans and cups | Set pegs in a triangle with 5 rows. ; Drop 50 beans from the top, one at a time. ; Count how many land in each cup. ; Compare with row 5 of Pascal's triangle. | Cup, Beans, Expected | Most land in the middle, because more paths lead there. Expect about 50 × 1/32, 5/32, 10/32 and so on.
+T Color the even numbers in a big Pascal's triangle and see what pattern appears.
+T Line up real dominoes with one gap and ask which step of induction it breaks.
+M Checking ten cases is not a proof. n² + n + 41 is prime for n = 0 to 39, and fails at 40.
+S m 13-6-binomial-theorem ; m 13-5-counting-principles
+@ permutations-and-combinations | 10,11 | Statistics, Finite Math | Permutations, combinations and probability
+Shuffle a deck of cards well, and the order in your hands has almost surely never existed before.
+& If one choice has m ways and the next has n, together there are <b>m × n</b>. Everything here grows from that.
+## Does order matter?
+| | Permutation | Combination
+| Order | Matters | Does not
+| Formula | n! ÷ (n − r)! | n! ÷ (r!(n − r)!)
+| Example | President, then secretary | A committee of two
+## Special arrangements
+| Case | Count
+| All n in a row | n!
+| Around a table | (n − 1)!
+| With repeats, as in BANANA | 6! ÷ (3! × 2!) = 60
+## Probability rules
+| Rule | Formula
+| Not A | 1 − P(A)
+| A or B | P(A) + P(B) − P(both)
+| A and B, independent | P(A) × P(B)
+| A, given B | P(both) ÷ P(B)
+= combinations = permutations ÷ r! | A combination lock should really be called a permutation lock.
+? In a 6/42 lottery, you pick 6 numbers out of 42. What is your chance with one ticket?
+- C(42, 6) = 5,245,786.
+- One in about 5.2 million. Buying a ticket every day, you would wait about 14,000 years on average.
+Q How many ways can 3 of 8 runners win gold, silver and bronze? | 336
+Q How many ways can you pick 3 of 8 people for a team? | 56
+Q You roll two dice. What is the chance of at least one 6? | 11/36
+L Same birthday? | Your class list or any list of birthdays | Guess the chance that two people in 30 share a birthday. ; Check in your class. ; Check two more classes, or 30 famous people. ; Work out 1 − (365 × 364 × … × 336) ÷ 365³⁰. | Group, Number of people, Match? | It is about 71%. With 23 people, it is already over half, because the pairs add up quickly.
+T Lay out three shirts, two pants and two shoes and have students list outfits before you show the rule.
+T Play the three-door game show 50 times, always switching and never switching. Compare the wins.
+M Past flips do not change the next one. After five heads, a fair coin is still 50-50.
+S m 13-5-counting-principles ; m 13-7-probability ; i 3-3-two-basic-rules-of-probability
+@ standard-deviation-and-normal-distribution | 11 | Statistics and Probability, Advanced Mathematics 1 | Standard deviation, z-scores and the normal curve
+Two classes can both average 80. In one, everyone got 80. In the other, half failed.
+& The average says where the middle is. The <b>standard deviation</b> says how far things usually are from it.
+## How to find it
+| Step | Do
+| 1 | Find the mean
+| 2 | Subtract it from each number
+| 3 | Square each result
+| 4 | Average the squares. Divide by n for everyone, by n − 1 for a sample
+| 5 | Take the square root
+## The normal curve
+| Within | Share of the data
+| 1 standard deviation | About 68%
+| 2 | About 95%
+| 3 | About 99.7%
+It is symmetric, and its mean, median and mode are equal. Heights are close to it. Incomes are not: a few very large ones pull the mean up.
+## Random variables
+| Type | Mean
+| Discrete: list each value and chance | Σ x × P(x)
+| Binomial: n tries, chance p | np, with SD √(np(1 − p))
+## Samples
+Take many samples, and their averages form a normal curve even when the data do not, if each sample is large enough (about 30 or more). That is the <b>central limit theorem</b>. Its spread is σ ÷ √n.
+= z = (x − mean) ÷ standard deviation | How many steps away from the average you are.
+? Test A: you got 85, mean 75, SD 5. Test B: you got 90, mean 85, SD 10. Where did you do better?
+- A: z = 10 ÷ 5 = 2.
+- B: z = 5 ÷ 10 = 0.5.
+- Test A. You beat about 97.5% of the class there.
+Q Find the standard deviation of 2, 4, 6 (all the data there is). | About 1.63
+Q Heights have a mean of 160 cm and SD of 6. What range holds 95%? | About 148 to 172 cm
+Q To cut the spread of your sample average in half, how many times more data do you need? | 4
+L Is the class normal? | A tape measure, sticky notes and a wall | Measure everyone's hand span to the nearest half centimeter. ; Build a graph with one note each. ; Find the mean and standard deviation. ; Count how many fall within 1 and 2. | Value, Count | You will get a rough hump. Hand span often shows two humps if a class mixes children and adults, or very different ages.
+T Have each student find the mean of 5 random numbers from a phone book page or a table. Plot the means.
+T Give three graphs with the same average and have students tell a story for each.
+M A bigger sample does not make the standard deviation of people smaller. It makes your <b>average</b> more certain.
+S i 2-7-measures-of-the-spread-of-the-data ; i 6-1-the-standard-normal-distribution ; i 7-1-the-central-limit-theorem-for-sample-means-averages
+@ hypothesis-testing-and-correlation | 11 | Statistics and Probability, Advanced Mathematics 2 | Hypothesis testing, correlation and regression
+Ice cream sales and drownings go up together. Nobody blames the ice cream.
+& A <b>hypothesis test</b> asks: if nothing special is happening, how surprising is what I saw?
+## The steps
+| Step | Do
+| 1 | State H₀ (nothing special) and H₁ (what you suspect)
+| 2 | Choose the cutoff α, often 0.05
+| 3 | Compute the test number
+| 4 | Find the p-value
+| 5 | If p < α, reject H₀. If not, you do not have enough evidence
+## Which test?
+| Question | Test
+| One mean, population SD known | z
+| One mean, SD not known | t
+| A share or percent | z for proportions
+| Two categories related? | Chi-square
+## Two ways to be wrong
+| | H₀ is true | H₀ is false
+| You reject it | Type I error | Right
+| You keep it | Right | Type II error
+## Correlation
+r goes from −1 to 1. Near 0 means no <b>straight-line</b> relation. r² is the share of the change that the line explains.
+| r | Strength, roughly
+| 0.7 to 1 | Strong
+| 0.3 to 0.7 | Medium
+| 0 to 0.3 | Weak
+= z = (x̄ − μ) ÷ (σ ÷ √n) | For a two-sided test at 0.05, the cutoff is ±1.96.
+? A 50 g pack of chips: 36 packs average 49.4 g, and σ = 1.5 g. Are packs lighter than 50 g? Use α = 0.05.
+- H₀: μ = 50. H₁: μ < 50.
+- z = (49.4 − 50) ÷ (1.5 ÷ 6) = −0.6 ÷ 0.25 = −2.4.
+- The one-sided cutoff is −1.645, and −2.4 is past it. Reject H₀. The packs do seem light.
+Q The p-value is 0.20 and α is 0.05. What do you say? | You don't have enough evidence to reject H₀.
+Q r = −0.9. What does it mean? | A strong relation: as one goes up, the other goes down.
+Q What explains both ice cream and drownings? | Hot weather. It is a lurking variable.
+L Do taller people have bigger feet? | A tape measure and 15 or more volunteers | Measure height and foot length. ; Plot each person as a dot. ; Draw a line that follows the dots, or use a spreadsheet. ; Predict one more person, then measure. | Person, Height (cm), Foot (cm) | You will likely see a clear upward pattern with scatter. The line predicts the average, not each person.
+T Do a taste test of two colas or two rice types with hidden labels, 20 tries, and ask if it beats guessing.
+T Bring news headlines that say "linked to" and find another possible cause for each.
+M A small p-value does not mean the effect is big, and it is not the chance that H₀ is true.
+S i 9-1-null-and-alternative-hypotheses ; i 12-3-the-regression-equation ; i 9-2-outcomes-and-the-type-i-and-type-ii-errors
+@ interest-loans-and-annuities | 11 | General Mathematics, Finite Math | Simple and compound interest, loans and annuities
+"Only 5% a month" is not a small loan. In a year, it is almost 80%.
+& <b>Simple</b> interest is paid on the first amount only. <b>Compound</b> interest is paid on interest too. It helps you when you save and hurts you when you owe.
+## Formulas
+| Want | Formula
+| Simple interest | I = Prt
+| Compound amount | A = P(1 + r/n)^(nt)
+| Effective yearly rate | (1 + r/n)ⁿ − 1
+| Future value of equal deposits | FV = R × [(1 + i)ⁿ − 1] ÷ i
+| Loan payment | R = P × i ÷ [1 − (1 + i)⁻ⁿ]
+P is the starting amount, R each payment, i the rate per period, and n in the last two the number of payments.
+## Words to know
+| Word | Meaning
+| Principal | What you borrowed or saved
+| Term | How long
+| Amortization | Paying off a loan in equal parts
+| Stock | Owning a piece of a company
+| Bond | Lending to a company or government
+## The 5-6 loan
+Borrow ₱5,000 and pay back ₱6,000 within a month or so. That is 20% in one period. If it keeps rolling monthly, (1.2)¹² = 8.9, so ₱5,000 becomes about ₱44,600 in a year.
+= years to double ≈ 72 ÷ percent rate | The rule of 72. At 6%, about 12 years.
+? You save ₱500 at the end of each month at 6% a year, compounded monthly. How much will you have in 5 years?
+- i = 0.06 ÷ 12 = 0.005, n = 60.
+- (1.005)⁶⁰ = 1.34885.
+- FV = 500 × 0.34885 ÷ 0.005 = about ₱34,885. You put in ₱30,000.
+Q Find the simple interest on ₱8,000 at 5% for 3 years. | ₱1,200
+Q What is 5% a month as an effective yearly rate? | About 79.6%, from 1.05¹² − 1
+Q About how long until money doubles at 8%? | 9 years
+L The real price of installment | Two store or app offers, one cash and one installment | Write the cash price, down payment and monthly payment. ; Add everything you would pay. ; Subtract the cash price. ; Divide by the cash price for the total percent, then compare offers. | Item, Cash price, Total paid, Extra (%) | The extra is often more than it looks. "0%" offers sometimes hide a higher price or a fee.
+T Play a 12-round "year" where each student saves, borrows or pays an emergency card, and track balances.
+T Build a loan table in a spreadsheet and see how much of the first payment is only interest.
+M Dividing the total interest by the months does not give the true rate. You owe less each month, so the real rate is higher.
+S w https://openstax.org/books/contemporary-mathematics/pages/6-4-compound-interest OpenStax Contemporary Mathematics: Compound interest ; m 13-4-series-and-their-notations
+@ matrices-and-determinants | 11 | Finite Math | Matrices, determinants and inverse matrices
+Every filter you put on a photo is a small table of numbers multiplied by a big one.
+& A <b>matrix</b> is numbers in rows and columns. A 2 × 3 matrix has 2 rows and 3 columns.
+## What you can do
+| Operation | Rule
+| Add | Same size, match by position
+| Times a number | Multiply every entry
+| Multiply two | Row by column. Columns of the first must equal rows of the second
+| Transpose | Swap rows and columns
+AB is usually not the same as BA.
+## 2 × 2 facts
+For the matrix with rows (a, b) and (c, d):
+| Item | Value
+| Determinant | ad − bc
+| Inverse | 1/(ad − bc) × rows (d, −b) and (−c, a)
+| No inverse | When ad − bc = 0
+## Solving a system
+Write it as AX = B, then X = A⁻¹B. Or use <b>Cramer's rule</b>: x = Dₓ ÷ D and y = Dᵧ ÷ D. For larger systems, use <b>row operations</b> to make zeros below the diagonal.
+= det = ad − bc | It tells how much the matrix stretches area. Zero means everything is squashed onto a line.
+? Solve 2x + 3y = 8 and x − y = −1 with Cramer's rule.
+- D = 2(−1) − 3(1) = −5.
+- Dₓ = 8(−1) − 3(−1) = −5, so x = 1.
+- Dᵧ = 2(−1) − 8(1) = −10, so y = 2.
+Q Find the determinant of rows (4, 3) and (2, 5). | 14
+Q Can you multiply a 2 × 3 by a 3 × 4 matrix? | Yes. The answer is 2 × 4.
+Q What does a determinant of zero tell you about a system? | There is no single solution. There are none, or endless ones.
+L Secret message | Paper and a partner | Turn letters into numbers, A = 1 to Z = 26, in pairs. ; Multiply each pair by the matrix with rows (2, 1) and (1, 1). ; Send only the numbers. ; Your partner decodes with the inverse: rows (1, −1) and (−1, 2). | Pair, Coded, Decoded | It comes back exactly, because the determinant is 1 and the inverse has only whole numbers.
+T Make a store matrix: items by day. Multiply it by a price column to get daily sales.
+T Plot a triangle, multiply its points by four different matrices, and describe each change.
+M You do not multiply matrices entry by entry. It is row times column, then add.
+S m 11-5-matrices-and-matrix-operations ; m 11-7-solving-systems-with-inverses ; m 11-8-solving-systems-with-cramers-rule
+@ limits-and-rate-of-change | 11,12 | Basic Calculus, Advanced Mathematics 2 | Limits, rates of change and the first derivative
+Your speedometer shows your speed at one instant. But in one instant, you go nowhere. So how?
+& A <b>limit</b> is the value a function gets close to, even if it never arrives. It lets us talk about an instant.
+## Finding a limit
+| You see | Do
+| A normal number | Just substitute
+| 0/0 | Factor and cancel, or multiply by the conjugate
+| Number ÷ 0 | It grows without limit, or left and right disagree
+| x goes to infinity | Divide by the highest power
+A function is <b>continuous</b> at a point if the limit exists, the value exists, and they are equal.
+## From average to instant
+| Rate | Formula | On a graph
+| Average | [f(b) − f(a)] ÷ (b − a) | Slope of a line through two points
+| Instant (derivative) | limit of [f(x + h) − f(x)] ÷ h as h → 0 | Slope of the tangent line
+## Fast rules
+| Function | Derivative
+| Constant | 0
+| xⁿ | n xⁿ⁻¹
+| sin x | cos x
+| eˣ | eˣ
+| f × g | f′g + fg′
+## Going backward
+The <b>integral</b> adds up tiny pieces. It undoes the derivative: ∫xⁿ dx = xⁿ⁺¹ ÷ (n + 1) + C, when n is not −1.
+= f′(x) = lim (h → 0) [f(x + h) − f(x)] ÷ h | Where f′ = 0, the graph is flat. Look there for a top or a bottom.
+? A ball's height is h = 20t − 5t² meters. When is it highest, and how high?
+- h′ = 20 − 10t.
+- Zero when t = 2 s.
+- h = 40 − 20 = 20 m.
+Q Find the limit of (x² − 9) ÷ (x − 3) as x → 3. | 6
+Q Find the derivative of 4x³ − 2x + 7. | 12x² − 2
+Q Find the average speed of s = t² meters from t = 1 to t = 3 s. | 4 m/s
+L Catch an instant | A phone that records video, a rolling ball and a tape measure on a ramp | Film the ball rolling beside the tape. ; Read its place at each frame near the middle. ; Find the average speed over 1 s, 0.5 s, 0.2 s and 0.1 s around the same moment. ; Watch what number it settles on. | Time gap (s), Distance (m), Average speed (m/s) | The averages close in on one value. That value is the limit, the speed at that instant.
+T Give a distance graph with no numbers and have students walk it in front of the class.
+T Ask who can cut a sheet of paper in half forever, then add the pieces and talk about what they approach.
+M 0/0 does not mean zero or "no answer." It means you have more work to do.
+S k 2-2-the-limit-of-a-function ; k 3-1-defining-the-derivative ; k 3-3-differentiation-rules

@@ -1,0 +1,622 @@
+@ parts-of-the-cell | 7,11 | Biology 1 | Parts of the cell and what each one does
+A cell is a busy town smaller than a grain of sand. Every part has a job.
+& Robert Hooke saw tiny boxes in cork in 1665 and called them cells. Leeuwenhoek saw living ones. Schleiden and Schwann said that plants and animals are all made of cells, and Virchow added that cells come only from other cells.
+& <b>Prokaryotic</b> cells, such as bacteria, have no nucleus. <b>Eukaryotic</b> cells, such as yours, have a nucleus and many other parts with membranes.
+## The parts
+| Part | Job | Plant | Animal
+| Cell membrane | Decides what goes in and out | Yes | Yes
+| Nucleus | Holds the DNA | Yes | Yes
+| Nucleolus | Makes the parts of ribosomes | Yes | Yes
+| Cytoplasm | The gel where things happen | Yes | Yes
+| Ribosome | Builds proteins | Yes | Yes
+| Rough ER | Folds and moves proteins | Yes | Yes
+| Smooth ER | Makes fats and breaks down toxins | Yes | Yes
+| Golgi apparatus | Packs and ships | Yes | Yes
+| Mitochondrion | Turns food energy into ATP | Yes | Yes
+| Lysosome | Breaks down waste | Rare | Yes
+| Vacuole | Stores water and more | One large | Small
+| Chloroplast | Does photosynthesis | Yes | No
+| Cell wall | Support, made of cellulose | Yes | No
+| Centrioles | Help organize cell division | Most have none | Yes
+| Cytoskeleton | Shape and movement | Yes | Yes
+## Prokaryote or eukaryote?
+| | Prokaryote | Eukaryote
+| Nucleus | No | Yes
+| DNA | Usually one loop | Several straight chromosomes
+| Usual size | 0.1 to 5 µm | 10 to 100 µm
+| Examples | Bacteria, archaea | Plants, animals, fungi, protists
+## Which microscope?
+A light microscope can show living cells, up to about 1,000 times bigger. An electron microscope shows far smaller details, but the cells must be dead and prepared first.
+= nucleus → ribosome → ER → Golgi → membrane | That is the path of a protein that leaves the cell.
+? A cell makes a lot of protein to send out, like one in your pancreas. Which parts would it have more of?
+- Ribosomes on rough ER, to build and fold the protein.
+- Golgi, to pack it.
+- Mitochondria, to pay for the work with ATP.
+Q Which parts would you find in a leaf cell but not in a cheek cell? | Cell wall, chloroplasts and one large vacuole.
+Q Why do muscle cells have many mitochondria? | Moving takes a lot of ATP.
+Q Do bacteria have ribosomes? | Yes. They are a bit smaller than ours, which is how some antibiotics hit only the bacteria.
+L See onion cells | An onion, a glass slide, iodine, and a microscope. No microscope? Put a drop of water on a phone's front camera and hold the slide above it | Peel the thin skin from inside a piece of onion. ; Lay it flat on the slide with a drop of water. ; Add a drop of iodine and cover it. ; Draw what you see and label the wall and nucleus. | Part, What it looks like | You should see rows of boxes, each with a darker dot, the nucleus. There are no chloroplasts, because bulbs grow in the dark. | Iodine stains skin and clothes.
+T Have groups build a cell as a place they know: a barangay, a school, a ship. They must defend which part is the nucleus.
+T Give each student one cell part. They introduce themselves without saying their name, and others guess.
+M Plant cells have mitochondria too. They need energy at night, and in roots that never see light.
+S b 4-3-eukaryotic-cells ; b 4-2-prokaryotic-cells ; b 4-4-the-endomembrane-system-and-proteins
+@ cell-transport-diffusion-and-osmosis | 8,11 | Biology 1 | Cell transport: diffusion, osmosis and active transport
+Eat salty chips and your lips dry out. Water moved, and no one told it to.
+& The cell membrane is a double layer of <b>phospholipids</b> with proteins floating in it. Small, nonpolar things slip through. Ions and sugar need a door.
+& <b>Passive</b> transport goes from more to less and costs nothing. <b>Active</b> transport goes the other way and costs ATP.
+## Ways across
+| Type | Energy? | Example
+| Simple diffusion | No | Oxygen into a cell
+| Osmosis | No | Water through a membrane
+| Facilitated diffusion | No | Glucose through a protein
+| Protein pump | Yes | Sodium and potassium pump: 3 Na⁺ out, 2 K⁺ in
+| Endocytosis | Yes | A white blood cell eating a germ
+| Exocytosis | Yes | A nerve cell releasing its signal
+## Water and tonicity
+| Solution outside | Water moves | Animal cell | Plant cell
+| Hypotonic (less solute) | In | Swells, may burst | Firm, healthy
+| Isotonic | Both ways equally | Stays the same | Limp
+| Hypertonic (more solute) | Out | Shrinks | Membrane pulls off the wall
+= water goes to where there is more solute | Hypo is low, hyper is high, iso is equal.
+? A 10 g strip of papaya sits in salt water for an hour and now weighs 8.5 g. What happened?
+- Change = (8.5 − 10) ÷ 10 = −15%.
+- Water left the cells by osmosis, so the salt water was hypertonic.
+Q Why is it dangerous to drink seawater? | It has more salt than your blood, so water leaves your cells.
+Q Why does a drip in the hospital use 0.9% salt? | It is isotonic to blood cells, so they do not swell or shrink.
+Q How does salt keep dried fish from spoiling? | It pulls water out of bacteria.
+L The naked egg | Two raw eggs, vinegar, water and thick sugar syrup | Cover the eggs with vinegar for a day or two, until the shell is gone. Rinse gently. ; Weigh both. ; Leave one in water and one in syrup overnight. ; Weigh again. | Egg, Before (g), After (g), Change (%) | The one in water swells and the one in syrup shrinks. The membrane lets water through but holds back sugar. | Wash your hands after touching raw egg, and don't eat it.
+T Put starch water in a thin plastic bag and set it in iodine water. The inside turns dark and the outside does not. Ask which particle got through.
+T Turn the class into a membrane: students link arms, and "molecules" need the right pass to get in.
+M Osmosis is about water only. Sugar moving is not osmosis.
+S b 5-1-components-and-structure ; b 5-2-passive-transport ; b 5-3-active-transport ; b 5-4-bulk-transport
+@ cell-cycle-and-mitosis | 8,11 | Biology 1 | The cell cycle and mitosis
+Your skin replaces itself about once a month. Mitosis is how.
+& Most of a cell's life is <b>interphase</b>, when it grows and copies its DNA. Then it divides once, making two cells with the same DNA.
+## The cell cycle
+| Phase | What happens
+| G₁ | The cell grows and works
+| S | DNA is copied
+| G₂ | It gets ready and checks for errors
+| M | The nucleus divides, then the cell splits
+## Mitosis, step by step
+| Stage | Look for
+| Prophase | Chromosomes appear, and the nucleus breaks down
+| Metaphase | Chromosomes line up in the middle
+| Anaphase | The copies are pulled apart
+| Telophase | Two new nuclei form
+| Cytokinesis | The cell splits. Animal cells pinch, plant cells build a wall
+## Checkpoints and cancer
+At certain points the cell asks: Is my DNA fine? Did it all copy? Are the chromosomes attached? When the genes that ask these questions break, cells divide without stopping. That is <b>cancer</b>.
+## Bacteria do it differently
+They use <b>binary fission</b>: copy one loop of DNA, grow, and split. Some can do it in 20 minutes.
+= 1 cell, 46 chromosomes → 2 cells, 46 each | Remember the order: PMAT.
+? In a root tip, 85 of 100 cells are in interphase. The cycle takes 20 hours. How long is mitosis?
+- 15 of 100 cells are dividing, which is 15%.
+- 15% of 20 hours = 3 hours.
+Q A cell with 16 chromosomes goes through mitosis. How many does each new cell have? | 16.
+Q When is DNA copied? | In the S phase, before mitosis begins.
+Q A bacterium divides every 20 minutes. How many are there after 3 hours, starting from one? | 512, or 2⁹.
+L Watch an onion divide | Onion or garlic, a glass of water, a microscope, stain, and dilute acid from the school lab | Let roots grow in water for three days. ; Cut the last 2 mm of a root tip. ; Your teacher softens it in warm dilute acid, then you stain and press it flat. ; Count 50 cells by stage. | Stage, Number of cells | Most cells are in interphase because it takes the most time. No microscope? Do the count on printed photos. | Only a teacher handles the acid. Wear eye protection.
+T Use pairs of socks as chromosomes and have students act out each stage on the floor.
+T Give six photos out of order. Teams put them in sequence and say what clue they used.
+M Interphase is not a rest. It is the busiest part of the cycle.
+S b 10-2-the-cell-cycle ; b 10-3-control-of-the-cell-cycle ; b 10-4-cancer-and-the-cell-cycle ; b 10-5-prokaryotic-cell-division
+@ meiosis-and-genetic-variation | 8,11 | Biology 1 | Meiosis and why siblings are different
+Same parents, same house, and your sibling still looks different. Meiosis shuffles the cards every time.
+& <b>Meiosis</b> makes egg and sperm cells. It copies the DNA once but divides twice, so each cell ends up with half the chromosomes.
+& When two of these join, the full number comes back.
+## Mitosis or meiosis?
+| | Mitosis | Meiosis
+| Divisions | 1 | 2
+| Cells made | 2 | 4
+| Chromosomes | The same as the parent | Half
+| DNA compared with the parent | The same | Different
+| Used for | Growth and repair | Egg and sperm
+## Three ways it makes variety
+<b>Crossing over:</b> matching chromosomes trade pieces in prophase I. <b>Independent assortment:</b> each pair lines up at random in metaphase I. <b>Random fertilization:</b> any sperm can meet any egg.
+## When it goes wrong
+If chromosomes fail to separate, a cell gets one too many or too few. An extra chromosome 21 causes Down syndrome. The chance goes up with the mother's age.
+= 2n → n | In humans, 46 → 23. Possible mixes from assortment alone: 2²³, over 8 million.
+? An animal has 2n = 8. How many chromosomes are in its sperm, and how many different mixes are possible without crossing over?
+- Half of 8 is 4.
+- 2⁴ = 16 mixes.
+Q A cell has 20 chromosomes. How many cells does meiosis make, and with how many chromosomes each? | Four cells with 10 each.
+Q In which division do matching pairs separate? | In meiosis I. The copies separate in meiosis II.
+Q Why are identical twins alike if meiosis shuffles? | They come from one fertilized egg that split after the shuffling was done.
+L Shuffle a family | Two colors of paper strips, scissors and tape | Make three pairs of chromosomes. One color is from the mother, one from the father. ; Copy each strip. ; Swap a piece between one matching pair. ; Line them up at random, separate the pairs, then separate the copies. | Trial, Cell 1, Cell 2, Cell 3, Cell 4 | No two groups end up with the same four cells. That is the whole point of meiosis.
+T Flip a coin for each of 10 traits to make two "siblings," then draw them and compare.
+T Give a set of chromosomes with one extra and ask at which step it went wrong.
+M Meiosis does not happen all over your body. It happens only in cells that make eggs and sperm.
+S b 11-1-the-process-of-meiosis ; b 11-2-sexual-reproduction ; b 13-2-chromosomal-basis-of-inherited-disorders
+@ biological-molecules | 11,12 | Biology 3, Chemistry 2 | Biomolecules: carbohydrates, lipids, proteins and nucleic acids
+Rice, oil, fish and DNA. You are built from four kinds of large molecules.
+& Most big biological molecules are <b>polymers</b>, long chains of small units. Cells join units by taking out water (<b>dehydration</b>) and split them by adding water (<b>hydrolysis</b>). Digestion is hydrolysis.
+## The four
+| Kind | Small unit | Elements | Job | Found in
+| Carbohydrates | Simple sugars | C, H, O | Quick energy, plant walls | Rice, fruit
+| Lipids | Fatty acids and glycerol | C, H, O | Stored energy, membranes | Oil, nuts
+| Proteins | Amino acids (20 kinds) | C, H, O, N, S | Enzymes, muscle, antibodies | Fish, beans
+| Nucleic acids | Nucleotides | C, H, O, N, P | Store and carry instructions | Every cell
+Lipids are not true polymers, because they are not long chains of repeating units.
+## Protein shape
+| Level | What it is
+| Primary | The order of amino acids
+| Secondary | Coils and folded sheets
+| Tertiary | The full 3D shape
+| Quaternary | Several chains together, as in hemoglobin
+Heat or acid can unfold a protein. That is <b>denaturation</b>, and it is why a cooked egg never turns clear again.
+## Food tests
+| Test | Finds | Positive result
+| Iodine | Starch | Blue-black
+| Benedict's, with heat | Simple sugars | Green to brick red
+| Biuret | Protein | Purple
+| Brown paper | Fat | See-through spot
+= energy per gram: carbohydrate 4, protein 4, fat 9 kilocalories | Fat stores more than twice as much in the same mass.
+? A snack has 20 g carbohydrate, 5 g protein and 10 g fat. How many kilocalories is that?
+- 20 × 4 = 80, 5 × 4 = 20, 10 × 9 = 90.
+- Total = 190 kcal. Almost half comes from fat.
+Q Which molecule has phosphorus in it? | Nucleic acids. (Phospholipids have it too.)
+Q Why is butter solid and oil liquid? | Butter has more saturated fat, whose straight chains pack closely.
+Q You eat plant starch. How does it become your energy? | Enzymes split it into glucose by adding water, and your cells use the glucose.
+L Test your lunch | Povidone-iodine from the pharmacy, brown paper, and small samples of rice, potato, banana, cheese, nuts and egg white | Put a drop of thinned iodine on each food. ; Rub each on brown paper and let it dry. ; Hold the paper up to the light. ; Record and compare green and ripe banana. | Food, Iodine color, Oily spot? | Rice and potato turn blue-black. Nuts and cheese leave a clear spot. A ripe banana has less starch than a green one because it turned to sugar. | Do not eat food you tested.
+T Build a protein from beads, then change one bead and discuss sickle cell disease.
+T Compare nutrition labels and have groups design a cheap lunch with all four kinds.
+M Fat is not simply bad. Every cell membrane you have is made with it.
+S b 3-1-synthesis-of-biological-macromolecules ; b 3-2-carbohydrates ; b 3-3-lipids ; b 3-4-proteins
+@ enzymes-and-atp | 11 | Biology 1 | Enzymes and ATP
+Without enzymes, digesting one meal could take longer than your whole life.
+& <b>Enzymes</b> are proteins that speed up reactions by lowering the activation energy. Each has an <b>active site</b> that fits its <b>substrate</b>. The enzyme comes out unchanged and does it again.
+& <b>ATP</b> is the cell's rechargeable battery. Breaking off its last phosphate releases energy. Respiration charges it back.
+## What changes enzyme speed
+| Factor | Effect
+| Temperature | Faster up to a best point (about 37 °C in people), then it unfolds
+| pH | Each has a favorite: pepsin about 2, saliva amylase about 7
+| More substrate | Faster, until every enzyme is busy
+| Inhibitors | Block the active site or change its shape
+## Enzymes you know
+| Enzyme | Splits | Where
+| Amylase | Starch | Saliva
+| Lactase | Milk sugar | Small intestine
+| Pepsin | Protein | Stomach
+| Catalase | Hydrogen peroxide | Almost every cell
+| Papain | Protein | Green papaya, used to soften meat
+= substrate + enzyme ⇌ complex → product + enzyme | Names ending in -ase are usually enzymes.
+? An enzyme works at 10 units at 20 °C, 20 units at 30 °C and 1 unit at 60 °C. Explain.
+- From 20 to 30 °C, molecules move faster and collide more, so the rate doubles.
+- At 60 °C, the protein has unfolded and the substrate no longer fits.
+Q Why is a very high fever dangerous? | Body enzymes can start to lose their shape.
+Q Does freezing destroy enzymes? | Usually not. It slows them, and they work again when warm.
+Q Why does fresh pineapple keep gelatin from setting? | Its enzyme bromelain cuts up the gelatin protein. Canned pineapple was heated, so it does not.
+L Potato foam race | Raw potato, 3% hydrogen peroxide, four glasses, hot and iced water, vinegar | Cut equal cubes. Leave one plain, boil one, chill one, and soak one in vinegar. ; Put each in its own glass. ; Add the same amount of peroxide to all. ; Measure the foam after 2 minutes. | Potato, Foam height (cm) | The plain one foams the most. Boiling and acid damage catalase. Cold only slows it. | Peroxide can irritate skin and eyes, so rinse any splash.
+T Chew plain rice or bread for two minutes. It turns sweet. Ask what changed and which enzyme did it.
+T Have students unwrap candies with bare hands, then with tape on their fingers. That is a damaged active site.
+M Enzymes are not alive, so they can't be killed. They are denatured.
+S b 6-5-enzymes ; b 6-4-atp-adenosine-triphosphate
+@ light-reactions-and-the-calvin-cycle | 11 | Biology 1 | Photosynthesis in depth: light reactions and the Calvin cycle
+The oxygen you are breathing came from split water, not from carbon dioxide.
+& Photosynthesis runs in two linked parts. The <b>light reactions</b> catch energy. The <b>Calvin cycle</b> uses it to build sugar.
+& <b>Chlorophyll a and b</b> absorb red and blue light and reflect green. Carotenoids catch other colors and show up when leaves turn yellow.
+## The two parts
+| | Light reactions | Calvin cycle
+| Where | Thylakoid membranes | Stroma
+| Needs | Light, water | CO₂, ATP, NADPH
+| Makes | O₂, ATP, NADPH | G3P, which becomes sugar
+| Runs in the dark? | No | Not for long. It needs what the light makes
+## The light reactions, in order
+Light excites electrons in photosystem II. Water splits to replace them, giving off oxygen. The electrons move down a chain that pumps H⁺ into the thylakoid. H⁺ flows back through ATP synthase and makes ATP. Photosystem I excites the electrons again, and they end up on NADPH.
+## The Calvin cycle, in order
+<b>Fixation:</b> the enzyme rubisco joins CO₂ to RuBP. <b>Reduction:</b> ATP and NADPH turn it into G3P. <b>Regeneration:</b> most of the G3P rebuilds RuBP.
+## Hot and dry places
+| Type | Trick | Example
+| C₃ | None. Loses CO₂ when it is hot | Rice, wheat
+| C₄ | Packs CO₂ into inner cells | Corn, sugarcane
+| CAM | Opens its pores at night | Pineapple, cactus
+= 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂ | What limits it: light, CO₂, temperature or water, whichever is shortest.
+? A cell fixes 6 CO₂. How much ATP and NADPH does the Calvin cycle use, and how much glucose can it make?
+- Each CO₂ costs 3 ATP and 2 NADPH.
+- 6 CO₂ cost 18 ATP and 12 NADPH, enough for one glucose.
+Q Where does the oxygen gas come from? | Water, in the light reactions.
+Q Why are most leaves green? | Chlorophyll absorbs red and blue best, and more of the green is reflected.
+Q A plant is in bright light but its growth stops rising with more light. What might be limiting it? | CO₂, temperature or water.
+L Floating leaf disks | Young spinach or kangkong leaves, a straw, a syringe with no needle, baking soda, dish soap, water and a lamp | Cut 20 disks with the straw. ; Put them in the syringe with water, a pinch of baking soda and one drop of soap. Cover the tip and pull, until they sink. ; Pour them into a clear cup under a lamp. ; Count how many float each minute. Repeat in the dark. | Minute, Floating in light, Floating in dark | Oxygen bubbles inside the leaf make the disks rise. In the dark they stay down. You can test distance, color and CO₂ the same way.
+T Separate leaf pigments with alcohol and a strip of coffee filter. Compare green, red and yellow leaves.
+T Have students act as electrons, carrying a ball from water to NADPH, with "light" pushing them up two steps.
+M Plants respire day and night. They do not switch to it only at night.
+S b 8-2-the-light-dependent-reactions-of-photosynthesis ; b 8-3-using-light-energy-to-make-organic-molecules
+@ cellular-respiration-and-fermentation | 11 | Biology 1 | Cellular respiration in depth, and fermentation
+When you lose weight by exercising, most of it leaves your body as breath.
+& Cells take glucose apart in small steps so the energy can be caught as ATP. If it were released at once, it would only be heat.
+## The steps
+| Step | Where | Goes in | Comes out, for one glucose
+| Glycolysis | Cytoplasm | Glucose | 2 pyruvate, 2 ATP, 2 NADH
+| Pyruvate to acetyl CoA | Mitochondrion | 2 pyruvate | 2 CO₂, 2 NADH
+| Citric acid (Krebs) cycle | Matrix | 2 acetyl CoA | 4 CO₂, 2 ATP, 6 NADH, 2 FADH₂
+| Electron transport and chemiosmosis | Inner membrane | NADH, FADH₂, O₂ | Water and about 26 to 28 ATP
+## Why the mitochondrion is folded
+The folds, called <b>cristae</b>, make more room for the electron chain. The chain pumps H⁺ to one side, and it flows back through ATP synthase, like water through a turbine.
+## Without oxygen
+| | Lactic acid | Alcohol
+| Who | Muscle cells, yogurt bacteria | Yeast
+| Makes | Lactate | Ethanol and CO₂
+| ATP for one glucose | 2 | 2
+| Used in | Yogurt, <i>burong</i> foods | Bread, wine
+= C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy | About 30 to 32 ATP with oxygen, and only 2 without.
+? How many times more ATP does a cell get with oxygen, if it makes 30 instead of 2?
+- 30 ÷ 2 = 15 times more.
+- That is why a hard sprint can't last. Without enough oxygen, muscles burn glucose fast for little ATP.
+Q What is oxygen's job? | It takes the electrons at the end of the chain and becomes water.
+Q Why does cyanide kill? | It blocks the end of the electron chain, so cells can't make enough ATP even when oxygen is there.
+Q Which step makes no CO₂: glycolysis or the Krebs cycle? | Glycolysis.
+L Balloon yeast | Dry yeast, sugar, warm water, four small bottles and four balloons | Put a teaspoon of yeast and half a cup of warm water in each bottle. ; Add 0, 1, 2 and 3 teaspoons of sugar. ; Cover each with a balloon. ; Measure around the balloons every 10 minutes. | Sugar (tsp), 10 min, 20 min, 30 min | More sugar gives more CO₂, up to a point. Too much sugar slows yeast by pulling water out of it. | Do not close the bottles with caps.
+T Blow through a straw into limewater before and after exercise and time how fast it turns cloudy. Blow only, never sip.
+T Give each group one step and a pile of paper ATP. Line them up and add the total.
+M Breathing and cellular respiration are not the same. Breathing moves air. Respiration makes ATP.
+S b 7-2-glycolysis ; b 7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle ; b 7-4-oxidative-phosphorylation ; b 7-5-metabolism-without-oxygen
+@ dna-replication-transcription-and-translation | 10,12 | Biology 3 | From DNA to protein: replication, transcription and translation
+Your cells read a four-letter code and turn it into hair, muscle and insulin.
+& The flow is <b>DNA → RNA → protein</b>. Biologists call it the central dogma.
+## DNA and RNA
+| | DNA | RNA
+| Sugar | Deoxyribose | Ribose
+| Strands | Two | Usually one
+| Letters | A, T, G, C | A, U, G, C
+| Job | Stores the plan | Carries it and helps build
+## Three processes
+| Process | Where (in your cells) | What happens
+| Replication | Nucleus | Helicase opens DNA, and DNA polymerase adds matching letters. Each new DNA has one old strand
+| Transcription | Nucleus | RNA polymerase copies a gene into mRNA
+| Translation | Ribosome | tRNA brings amino acids, three letters at a time
+## The code
+Three letters make a <b>codon</b>. AUG means start, and also methionine. UAA, UAG and UGA mean stop. There are 64 codons for 20 amino acids, so several can mean the same thing.
+## A small piece of the table
+| Codon | Amino acid | Codon | Amino acid
+| AUG | Met (start) | GAA, GAG | Glu
+| UUU, UUC | Phe | GUA, GUG | Val
+| GGU, GGC | Gly | AAA, AAG | Lys
+= DNA A pairs with RNA U | T with A, G with C, C with G.
+? The DNA template reads TAC AAA CCG ATT. What protein does it make?
+- mRNA: AUG UUU GGC UAA.
+- Read it: Met, Phe, Gly, stop.
+Q The DNA template is GCA. What is the mRNA? | CGU.
+Q How many letters code for a protein of 100 amino acids? | 300, plus 3 for the stop codon.
+Q Why must DNA copy itself before a cell divides? | So that each new cell gets the full set.
+L Pull DNA out of a banana | A ripe banana, salt, dish soap, water, a zip bag, a coffee filter, and ice-cold rubbing alcohol | Mash the banana in the bag. ; Add half a cup of water with a teaspoon of salt and two of soap. Mix gently without foam. ; Filter it into a glass. ; Tilt the glass and slowly pour in the cold alcohol. Wait 5 minutes. | Time, What I see between the layers | White, stringy clumps appear. Soap opens the cells, salt helps DNA clump, and DNA does not dissolve in alcohol. | Keep alcohol away from flames.
+T Write a secret message in codons, using one amino acid letter for each. Groups transcribe, translate and read it.
+T Run a "protein factory": one group is DNA, one is mRNA runners, one is tRNA with beads. Change one letter and see what breaks.
+M Every cell in your body has nearly the same DNA. Cells differ because they use different genes.
+S b 14-3-basics-of-dna-replication ; b 15-1-the-genetic-code ; b 15-5-ribosomes-and-protein-synthesis
+@ mutations-and-genetic-engineering | 10,12 | Biology 3, Biology 4 | Mutations, recombinant DNA and biotechnology
+Bacteria now make most of the world's insulin. Someone gave them a human gene.
+& A <b>mutation</b> is a change in DNA. Many do nothing, some harm, and a few help. Only those in egg or sperm cells can pass to children.
+## Kinds of mutation
+| Kind | Change | Effect
+| Silent | One letter | Same amino acid
+| Missense | One letter | A different amino acid, as in sickle cell disease
+| Nonsense | One letter | An early stop
+| Frameshift | Letters added or lost, not in threes | Everything after it changes
+| Chromosome change | A piece is lost, copied, flipped or moved | Often large
+## Making recombinant DNA
+Cut the gene and a plasmid with the same <b>restriction enzyme</b>. Join them with <b>ligase</b>. Put the plasmid into bacteria. Grow the ones that took it. Collect the protein.
+## The toolbox
+| Tool | Does
+| PCR | Copies one piece of DNA millions of times
+| Gel electrophoresis | Sorts DNA by size
+| CRISPR | Cuts DNA at a chosen spot
+| Stem cells | Can become other cell types
+| Cloning | Makes a genetic copy
+## Uses and questions
+| Field | Example | People ask
+| Medicine | Insulin, vaccines, gene therapy | Who can afford it?
+| Farming | Bt corn, Golden Rice | Is it safe, and who owns the seeds?
+| Environment | Microbes that break down oil | What if they spread?
+= copies after n PCR cycles = 2ⁿ | Starting from one double-stranded piece.
+? The DNA code GAG becomes GTG in one hemoglobin gene. What changes?
+- In mRNA, GAG becomes GUG.
+- Glu becomes Val. One change of 146 amino acids makes hemoglobin clump and red cells bend into a sickle.
+Q You run 10 PCR cycles on one DNA molecule. How many copies are there? | 1,024.
+Q Which is worse, losing one letter or losing three in a row? | Losing one, usually. It shifts everything after it. Losing three drops just one amino acid.
+Q Why use the same restriction enzyme on both? | So the cut ends match and stick together.
+L Sort a paper DNA | Paper strips with letters, scissors and tape | Write a 40-letter DNA strand and mark every GAATTC. ; Cut between G and A at each one. ; Cut a paper loop (the plasmid) the same way and tape a piece in. ; Line up all pieces by length, as a gel would. | Piece, Length in letters | The short pieces go farthest in a gel. You just did what a crime lab does, on paper.
+T Hold a town meeting on a GMO crop. Assign a farmer, a scientist, a parent and a seed company, and require sources.
+T Type a sentence of three-letter words, such as THE CAT ATE THE RAT. Remove one letter and regroup. That is a frameshift.
+M Genetically modified food does not change your genes. You digest its DNA like all other DNA.
+S b 14-6-dna-repair ; b 17-1-biotechnology ; b 17-4-applying-genomics
+@ dihybrid-crosses-and-non-mendelian-genetics | 9,12 | Biology 3 | Dihybrid crosses, blood types and sex-linked traits
+Two brown-eyed parents, a child with type O blood, and a color-blind son. Mendel was only the beginning.
+& Mendel's laws: the two copies of a gene separate (<b>segregation</b>), and genes on different chromosomes are sorted separately (<b>independent assortment</b>).
+## When one is not simply dominant
+| Pattern | What you see | Example
+| Incomplete dominance | A blend | Red × white four o'clock flowers give pink
+| Codominance | Both at once | Type AB blood
+| Multiple alleles | More than two versions exist | A, B and O
+| Sex-linked | On the X chromosome | Color blindness, hemophilia
+| Polygenic | Many genes add up | Height, skin color
+## Blood types
+| Type | Possible genes | Can receive red cells from
+| A | IᴬIᴬ or Iᴬi | A, O
+| B | IᴮIᴮ or Iᴮi | B, O
+| AB | IᴬIᴮ | All
+| O | ii | O only
+Rh matters too. O negative can be given to almost anyone.
+## Dihybrid shortcut
+Do each gene by itself, then multiply. For AaBb × AaBb, the ratio is 9:3:3:1.
+= P(both) = P(first) × P(second) | It works when the genes are on different chromosomes.
+? Mother carries color blindness (XᴮXᵇ) and father sees color normally (XᴮY). What are the chances for their children?
+- Daughters: all see normally. Half are carriers.
+- Sons: half are color-blind, because they get their only X from their mother.
+- Overall, 1 in 4 children.
+Q Parents are AaBb × AaBb. What is the chance of aabb? | 1 in 16, from ¼ × ¼.
+Q Can an AB parent and an O parent have an O child? | No, not with ordinary inheritance. The children are A or B.
+Q Pink × pink four o'clocks. What do you expect? | 1 red, 2 pink, 1 white.
+L Family trait survey | Paper and willing relatives or classmates | Pick a trait, such as attached earlobes or a widow's peak. ; Chart it for three generations or for the class. ; Draw a pedigree, with squares for males and circles for females. ; Check whether one gene can explain it. | Person, Trait, Parents' trait | Many "simple" traits in old books, including these two, turn out to involve several genes. Finding where the simple rule fails is the lesson. | Family trees can be private. Let students use a made-up family.
+T Mix milk, vinegar and water as pretend blood and antibodies to run a blood typing test with no real blood.
+T Give a three-generation pedigree and let teams argue: dominant, recessive or sex-linked?
+M Dominant does not mean common. Type O is recessive, and it is the most common type in many countries.
+S b 12-3-laws-of-inheritance ; b 12-2-characteristics-and-traits ; a 18-6-blood-typing
+@ plant-tissues-organs-and-transport | 8,11 | Biology 2 | Plant tissues, organs and transport
+A tall tree lifts water dozens of meters every day with no pump.
+& Plants have two organ systems. The <b>shoot</b> system has stems, leaves and flowers. The <b>root</b> system anchors the plant and takes in water and minerals.
+## Tissues
+| Tissue | Job
+| Meristem | Growth, at the tips and in the stem
+| Dermal | Skin that protects and holds water in
+| Ground | Photosynthesis, storage and support
+| Vascular | Transport
+## Simple permanent tissues
+| Name | Wall | Job
+| Parenchyma | Thin | Stores food, makes food
+| Collenchyma | Uneven | Bendy support, as in celery strings
+| Sclerenchyma | Thick, often dead | Hard support, as in coconut shell
+## Xylem and phloem
+| | Xylem | Phloem
+| Carries | Water and minerals | Sugar
+| Direction | Up | From where it is made to where it is used
+| Cells when working | Dead | Alive
+| Driven by | Water evaporating from leaves | Pressure
+## Inside a leaf
+Cuticle (wax), upper skin, palisade layer (most photosynthesis), spongy layer (air spaces), veins, and lower skin with <b>stomata</b>, the pores that let CO₂ in and water out.
+## Monocot or dicot?
+| | Monocot | Dicot
+| Seed leaves | 1 | 2
+| Leaf veins | Parallel | Net-like
+| Flower parts | In threes | In fours or fives
+| Example | Rice, coconut | Mango, mongo
+= water moves up because it evaporates from the top | Water molecules hold on to each other, so the whole column follows.
+? A cut stem takes up 12 mL of water in 4 hours with 6 leaves. How much does each leaf lose in an hour?
+- 12 ÷ 4 = 3 mL in one hour.
+- 3 ÷ 6 = 0.5 mL for each leaf, almost all of it lost through stomata.
+Q Why does removing a ring of bark kill a tree? | Phloem is in the inner bark. Sugar can't reach the roots.
+Q When do plants close their stomata? | When water is short. It saves water but slows photosynthesis.
+Q Is corn a monocot or dicot? | Monocot. Its leaf veins are parallel.
+L Two-colored flower | A white flower or a pechay leaf with its stem, food color, two glasses and a blade | Cut the stem's end at a slant. ; Split the lower half of the stem into two. ; Put each half in a different color of water. ; Check every hour, then slice the stem across. | Hour, What I see | The color rises in the xylem and splits the flower in two. In the slice, you can see the tubes as colored dots. | An adult should do the cutting.
+T Paint clear nail polish under a leaf, peel it when dry and count stomata under a microscope. Compare top and bottom.
+T Take the class outside to sort ten plants as monocot or dicot using only the leaves.
+M Plants get most of their mass from air, not soil. Carbon comes from CO₂.
+S b 30-1-the-plant-body ; b 30-4-leaves ; b 30-5-transport-of-water-and-solutes-in-plants
+@ plant-reproduction-flowers-and-seeds | 8,11 | Biology 2 | Flowers, pollination, seeds and plant hormones
+A flower is an advertisement. The customer is a bee.
+& <b>Pollination</b> moves pollen from the anther to the stigma. <b>Fertilization</b> happens later, when a sperm cell travels down a tube to the egg.
+## Parts of a flower
+| Part | Job
+| Sepal | Covers the bud
+| Petal | Attracts pollinators
+| Stamen: anther and filament | Makes pollen
+| Carpel: stigma, style and ovary | Catches pollen and holds the eggs
+## After fertilization
+| Becomes | From
+| Seed | Ovule
+| Fruit | Ovary
+| Endosperm (food for the baby plant) | A second fertilization, found only in flowering plants
+## Who carries the pollen?
+| Carrier | The flower is usually
+| Bee | Bright, with a smell and a landing place
+| Bat | Pale, open at night, strong smell, such as durian
+| Bird | Red, with a lot of nectar
+| Wind | Small and plain, such as rice and corn
+## Without seeds
+Runners, tubers, bulbs, cuttings and grafting make copies of the parent. Farmers use them to keep a good mango variety the same.
+## Plant hormones
+| Hormone | Does
+| Auxin | Bends stems toward light
+| Gibberellin | Makes stems longer
+| Cytokinin | Cell division
+| Ethylene | Ripens fruit
+| Abscisic acid | Closes stomata, keeps seeds asleep
+= ovule → seed, ovary → fruit | So a tomato is a fruit, and a carrot is not.
+? You put ripe bananas in a bag with green mangoes and they ripen sooner. Why?
+- Ripe fruit gives off ethylene gas.
+- The bag traps it, so the mangoes get a stronger signal.
+Q Which part of the flower becomes the fruit? | The ovary.
+Q Why does grass bend toward the window? | Auxin collects on the shaded side, so those cells get longer.
+Q Why would a farmer prefer cuttings to seeds? | Cuttings give plants with the same genes and the same quality.
+L What does a seed need? | Mongo seeds, cotton or tissue, and five cups | Put 10 seeds in each cup. ; Give one everything. Take one thing from each of the others: water, light, warmth (use the refrigerator) or air (cover the seeds with boiled, cooled water). ; Count sprouts daily for 5 days. ; Compare. | Cup, Day 1, Day 2, Day 3, Day 4, Day 5 | Light is not needed for mongo to sprout. Water, warmth and air are. Light matters later, when stored food runs out.
+T Take apart a gumamela flower, tape and label every part on paper, and compare it with corn.
+T Turn a pot of seedlings on its side and check it the next morning. Ask how it knew.
+M Pollination and fertilization are not the same event.
+S b 32-1-reproductive-development-and-structure ; b 32-2-pollination-and-fertilization ; b 30-6-plant-sensory-systems-and-responses
+@ classification-and-the-diversity-of-life | 7,12 | Biology 4 | Classification: domains, kingdoms and scientific names
+"Dilis," "anchovy" and "boquerón" can be the same fish. One Latin name ends the argument.
+& <b>Taxonomy</b> names and sorts living things. Linnaeus gave us two-part names in the 1700s. Today we group by shared ancestors, often using DNA.
+## The levels
+| Level | You | Philippine eagle
+| Domain | Eukarya | Eukarya
+| Kingdom | Animalia | Animalia
+| Phylum | Chordata | Chordata
+| Class | Mammalia | Aves
+| Order | Primates | Accipitriformes
+| Family | Hominidae | Accipitridae
+| Genus | <i>Homo</i> | <i>Pithecophaga</i>
+| Species | <i>Homo sapiens</i> | <i>Pithecophaga jefferyi</i>
+## The big groups
+| Group | Cells | Food | Example
+| Bacteria | No nucleus | Varies | <i>E. coli</i>
+| Archaea | No nucleus | Varies | Hot spring microbes
+| Protists | Nucleus, mostly single | Varies | Amoeba, algae
+| Fungi | Nucleus, walls of chitin | Absorb it | Mushroom, yeast
+| Plants | Nucleus, walls of cellulose | Make it | Narra
+| Animals | Nucleus, no wall | Eat it | Tarsier
+## Animals with a backbone
+| Class | Key feature
+| Fishes | Gills and fins
+| Amphibians | Young usually live in water, adults have moist skin
+| Reptiles | Dry scales
+| Birds | Feathers
+| Mammals | Hair and milk
+## Are viruses alive?
+They have genes but no cells, and they can't copy themselves without a host. Most biologists leave them out of the tree.
+= Genus species | Capital for the genus only, and both in italics: <i>Oryza sativa</i> is rice.
+? A whale lives in the sea, has fins, breathes air, has some hair and feeds its young milk. Fish or mammal?
+- Living in water and having fins only show how it lives.
+- Hair and milk are shared by all mammals and no fish. It is a mammal.
+Q What is wrong with "homo Sapiens"? | It should be <i>Homo sapiens</i>.
+Q Are mushrooms closer to plants or animals? | Animals, according to DNA.
+Q Two animals are in the same family. Must they be in the same order? | Yes. Every level sits inside the one above it.
+L Make a key | Ten leaves, shells or kitchen tools | Pick one yes or no question that splits them into two groups. ; Split each group again until each item is alone. ; Write it as a numbered key. ; Trade with a friend and see if it works. | Step, Question, If yes, If no | Good questions use things you can see, such as "smooth edge?" Bad ones use opinions, such as "pretty?"
+T Classify slippers in the room into a full tree, then add a new one and see if the system holds.
+T Assign each student a species found only in the Philippines and build a wall-sized family tree.
+M Humans did not evolve from today's monkeys. We share an ancestor with them.
+S b 20-1-organizing-life-on-earth ; b 20-2-determining-evolutionary-relationships ; b 21-1-viral-evolution-morphology-and-classification
+@ evidence-of-evolution-and-speciation | 10,12 | Biology 3 | Evidence of evolution and how new species form
+A whale has tiny hip bones buried in its body. It has no legs.
+& Evidence for evolution comes from many fields that did not have to agree, and they do.
+## The evidence
+| Kind | Example
+| Fossils | Whale ancestors with smaller and smaller legs
+| Same bones, different jobs (homologous) | Your arm, a bat's wing, a whale's fin
+| Leftovers (vestigial) | Whale hip bones
+| Embryos | Early fish, bird and human embryos all have throat pouches
+| DNA | Closer relatives have more alike DNA
+| Where things live | Island species look like those on the nearest mainland
+| Watching it happen | Bacteria that resist antibiotics
+Bird wings and insect wings do the same job but grew from different parts. They are <b>analogous</b>, so they do not show close ancestry.
+## What changes a population
+| Cause | How
+| Natural selection | Those that fit better leave more young
+| Genetic drift | Luck, strongest in small groups
+| Mutation | New versions of genes
+| Gene flow | Movement between groups
+| Artificial selection | People choose, as with dogs and rice
+## How one species becomes two
+| Mode | What separates them
+| Allopatric | A barrier such as sea or mountain
+| Parapatric | Neighbors in different conditions
+| Sympatric | No barrier. A new food, time or extra chromosome sets
+In the biological species concept, two groups are separate species if they can't produce fertile young in nature.
+## Timeline, in years ago
+| Event | About
+| Oldest widely accepted signs of life | 3.5 billion
+| Oxygen builds up in the air | 2.4 billion
+| Many animal groups appear | 540 million
+| Dinosaurs die out, except birds | 66 million
+| Our species | 300,000
+= p² + 2pq + q² = 1 | Hardy-Weinberg: if nothing is acting, gene shares stay the same. When they change, evolution is happening.
+? In a village, 1 in 100 people has a recessive trait. How many are carriers?
+- q² = 0.01, so q = 0.1 and p = 0.9.
+- Carriers = 2pq = 0.18, or 18 in 100.
+Q Is a dolphin's fin homologous to a shark's? | No, as fins. They look alike because both swim. The dolphin's has arm bones inside.
+Q Why do islands have so many species found nowhere else? | They are cut off, so groups change on their own.
+Q Can a single animal evolve? | No. Populations evolve over generations.
+L Bird beak contest | Chopsticks, spoon, tweezers, clothespin, and "food": rice, mongo, noodles, paper clips | Each person is a bird with one tool and a cup. ; Everyone feeds for 30 seconds on mixed food. ; The two with the least food are out. Winners' "children" replace them. ; Change the food and run it again. | Round, Food, Number with each beak | The common beak changes when the food changes. No bird tried to change. The group did.
+T Put the history of Earth on a 46 m rope, where 1 cm is one million years. Find humans in the last 3 mm.
+T Give five skulls or photos and let groups arrange them, then add a sixth that forces them to rethink.
+M Evolution has no goal. It does not move toward "better" or toward humans.
+S b 18-1-understanding-evolution ; b 18-2-formation-of-new-species ; b 19-2-population-genetics
+@ biogeochemical-cycles | 8,12 | Biology 4, Earth and Space Science 2 | The water, carbon, nitrogen and phosphorus cycles
+The water in your glass has been rain, river, cloud and sea many times over. Nature reuses everything.
+& Energy flows through an ecosystem and leaves as heat. Matter does not leave. The same atoms go around again and again.
+## Four cycles
+| Cycle | Largest active store | How it moves
+| Water | Ocean | Evaporation, transpiration, condensation, rain, runoff
+| Carbon | Deep ocean (rocks hold far more, but slowly) | Photosynthesis, respiration, burning, decay
+| Nitrogen | Air (78%) | Bacteria change its form
+| Phosphorus | Rock and sediment | Weathering, plants, animals. It has almost no gas form
+## The nitrogen steps
+| Step | Change | Who does it
+| Fixation | N₂ → ammonia | Bacteria in soil and in bean roots, lightning, factories
+| Nitrification | Ammonia → nitrite → nitrate | Soil bacteria
+| Assimilation | Nitrate → protein | Plants
+| Ammonification | Dead things → ammonia | Decomposers
+| Denitrification | Nitrate → N₂ | Bacteria where there is no air
+## Where people come in
+| Cycle | We change it by
+| Carbon | Burning fuel and clearing forest
+| Nitrogen and phosphorus | Too much fertilizer. Algae bloom, die and rot, and fish run out of oxygen (<b>eutrophication</b>)
+| Water | Pumping groundwater, covering soil with cement
+= atoms are reused, energy is not | Plants can't use N₂ from the air directly.
+? A pond gets fertilizer runoff. Why do fish die weeks later?
+- Nitrogen and phosphorus feed an algae bloom that blocks the light.
+- The algae die, and bacteria rot them, using up the oxygen.
+- The fish suffocate.
+Q Why do farmers plant peanut or mongo between rice crops? | Bacteria in their roots fix nitrogen and feed the soil.
+Q How does carbon get from air into your muscles? | Plants take in CO₂, and you eat the plants or animals that ate them.
+Q Which cycle has almost no gas stage? | Phosphorus.
+L Sealed garden | A large clear jar with a lid, small stones, soil, small plants and a little water | Layer stones, then soil, then plants. ; Water lightly and seal it. ; Keep it in bright shade, not in direct sun. ; Mark the water drops and plant height every week. | Week, Water on the glass, Plant health | Water rises, condenses and falls again. The plants reuse the CO₂ that they and the microbes release. A good jar can last for months.
+T Play the nitrogen game: students roll dice at stations (air, soil, plant, animal) and keep a travel log.
+T Test two jars of pond water, one with a pinch of fertilizer, on a windowsill for two weeks.
+M Plants do not get nitrogen by breathing it in. They need microbes, lightning or fertilizer.
+S b 46-3-biogeochemical-cycles ; b 46-1-ecology-of-ecosystems
+@ populations-interactions-and-conservation | 8,12 | Biology 4 | Species interactions, populations and biodiversity
+A clownfish and an anemone share a home. A flea and a dog do too, but only one of them is happy.
+& <b>Symbiosis</b> is two species living closely together. Whether it helps or hurts gives it a name.
+## How species affect each other
+| Interaction | Species 1 | Species 2 | Example
+| Mutualism | + | + | Clownfish and anemone
+| Commensalism | + | 0 | Orchid on a tree
+| Parasitism | + | − | Tapeworm and pig
+| Predation | + | − | Snake and rat
+| Competition | − | − | Two plants for the same light
+## Population growth
+With no limits, growth is <b>exponential</b>, a J curve. Real places have limits, so it levels off at the <b>carrying capacity</b>, an S curve.
+| Depends on crowding | Does not depend on crowding
+| Food, disease, predators | Typhoon, drought, fire
+## Succession
+After a volcano or a clearing, simple life comes first, then grasses, shrubs and forest. Starting from bare rock is <b>primary</b>. Starting from soil is <b>secondary</b>, and much faster.
+## Why species disappear
+Remember HIPPO: habitat loss, invasive species, pollution, people (too many or using too much) and overharvesting. Climate change makes each one worse.
+## Protecting them
+Protected areas, less waste, environmental impact assessment before building, restoring mangroves and forests, and letting local communities lead.
+= N = (marked first × caught second) ÷ marked in second | Mark and recapture, a way to count animals you can't see all at once.
+? You mark 40 crabs and let them go. Later you catch 50, and 10 have marks. How many crabs are there?
+- N = 40 × 50 ÷ 10 = 200.
+Q Is a barnacle on a whale mutualism or commensalism? | Usually commensalism. The barnacle gains and the whale is hardly affected.
+Q Why did the golden apple snail become a pest here? | It was brought in for food, has few natural enemies, and eats young rice.
+Q A pond's lily pads double daily and fill it on day 30. When is it half full? | Day 29.
+L Count beans you can't see | A bag of beans, a marker and a cup | Scoop a cup of beans, count them, mark them all and put them back. ; Mix well. ; Scoop again. Count all, and count the marked ones. ; Use the formula, repeat five times, then count the whole bag. | Try, Caught, Marked, Estimate | Single tries can be far off, but the average gets close. Bad mixing gives bad answers, just like in the field.
+T Lay a 1 m square on the school ground in three places. Count species and ask what makes one place richer.
+T Pull blocks from a stacked tower, each named after a species, and talk about which one it could not lose.
+M More species is not only nice to have. Food, medicine, clean water and storm protection depend on them.
+S b 45-6-community-ecology ; b 45-3-environmental-limits-to-population-growth ; b 47-3-threats-to-biodiversity
+@ bacteria-viruses-fungi-and-protists | 7,11 | Biology 4 | Microbes: bacteria, viruses, fungi and protists
+Antibiotics will not cure your cold. Knowing why can save lives.
+& Microbes are everywhere, and most do no harm. Some feed us, some recycle dead things, and a few make us sick.
+## Know them apart
+| | Bacteria | Virus | Fungus | Protist
+| Cell? | Yes, no nucleus | No | Yes, with nucleus | Yes, with nucleus
+| Alive on its own? | Yes | No | Yes | Yes
+| Usual size | 1 to 5 µm | 0.02 to 0.3 µm | From yeast to mushrooms | 10 µm and up
+| Diseases | TB, cholera | Dengue, flu, COVID-19 | Ringworm | Malaria, amoebiasis
+| Treated with | Antibiotics | Vaccines, some antivirals | Antifungals | Antiparasitic drugs
+## How a virus copies itself
+| Lytic cycle | Lysogenic cycle
+| Attach, enter, copy, burst out | Hide in the host's DNA, copy along with it, and wake later
+## Helpful ones
+| Microbe | Gives us
+| <i>Lactobacillus</i> | Yogurt
+| Yeast | Bread
+| <i>Penicillium</i> | Penicillin
+| <i>Rhizobium</i> | Nitrogen for bean plants
+| <i>Komagataeibacter</i> | Nata de coco
+## Antibiotic resistance
+A few bacteria survive the drug by chance and multiply. Take antibiotics only when prescribed, and follow the prescription.
+= growth = start × 2^(number of divisions) | One cell that divides every 30 minutes makes about a million in 10 hours.
+? Food with 100 bacteria is left out for 4 hours. They double every 30 minutes. How many are there?
+- 4 hours is 8 divisions.
+- 100 × 2⁸ = 25,600.
+Q Why don't antibiotics work on viruses? | They attack parts of bacteria, such as the cell wall, that viruses do not have.
+Q Is dengue caused by a mosquito? | It is caused by a virus. The mosquito carries it.
+Q Why does soap stop many viruses? | It breaks the fatty coat around them and washes them off.
+L Bread mold test | Bread without preservatives, zip bags and a marker | Touch one slice with unwashed hands, one with washed hands, and leave one alone. ; Add a drop of water to each, seal the bags and label them. ; Keep them in a warm, dark place for a week. ; Look every day without opening. | Day, Unwashed, Washed, Not touched | The unwashed one usually grows more and sooner. | Never open the bags. Throw them away sealed.
+T Put a little glitter or powder on one student's hand, shake hands around the room, then test soap against water only.
+T Sort 20 diseases by cause and by how they spread, then plan how to stop each one.
+M Not all bacteria are bad. You carry about as many bacterial cells as human cells.
+S b 22-1-prokaryotic-diversity ; b 21-2-virus-infections-and-hosts ; b 24-5-importance-of-fungi-in-human-life ; b 22-4-bacterial-diseases-in-humans

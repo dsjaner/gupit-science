@@ -1,0 +1,265 @@
+@ crush-a-can-with-air | physics | 10 | Crush a can with nothing but air
+The room is pushing on you with about 10 tonnes for each square meter. This is how you show it.
+N Empty soda cans, water, tongs, a stove or burner, and a basin of cold water
+- Put a tablespoon of water in the can and heat it until steam comes out for half a minute.
+- Ask the class to write what will happen next.
+- Hold the can with tongs, turn it over quickly and dip the open end in the cold water.
+- Do it again with no water inside the can, and compare.
+W Steam pushes out most of the air. In the cold water it turns back to liquid, so there is almost nothing left inside. The air outside does the crushing.
+A Would it work if the can had a hole in the bottom?
+P No soda cans? A thin plastic bottle rinsed with warm water, closed and cooled in iced water caves in slowly. It needs no fire.
+D The teacher handles the hot can. Everyone stands back, and nobody wears loose sleeves.
+V Rbudgaiu3K4 | Can Crush Experiment: Explanation | Dr. B. | 2:24
+K physics/pressure-buoyancy-and-pascals-principle
+@ diver-in-a-bottle | physics | 15 | The diver that obeys you
+Squeeze and it sinks. Let go and it comes back up. Tell the class it can hear you.
+N A clear plastic bottle, water, and a pen cap or a bent piece of straw with clay or paper clips
+- Add clay to the pen cap until it only just floats in a glass of water.
+- Fill the bottle to the top, drop in the diver and close the cap.
+- Squeeze the sides secretly while you give it orders.
+- Hand the bottle to a student and let them find the trick. Then look closely at the air bubble.
+W Squeezing raises the pressure everywhere in the water (Pascal). The bubble shrinks (Boyle), water enters, and the diver becomes denser than water, so it sinks (Archimedes).
+A What would happen if you filled the bottle only halfway?
+P Everything here can come from the trash. Each group can make its own.
+V x3bM0UOS4kY | Cartesian diver: how to make | Questacon | 3:31
+K physics/pressure-buoyancy-and-pascals-principle
+@ egg-into-a-glass | physics | 5 | Four eggs, one hit
+Pull the tray away. The eggs don't get the message.
+N A glass of water, a flat tray or cardboard, a short tube from tissue paper, and an egg (or a calamansi for practice)
+- Set the tray on the glass, the tube on the tray, and the egg on the tube, right above the glass.
+- Practice first with a calamansi.
+- Hit the tray sideways, fast and level.
+- Try four glasses at once when you feel brave.
+W The hit moves the tray and drags the tube. The egg has inertia and there is little time for friction to move it, so it stays, then gravity takes it straight down.
+A Why does pulling slowly fail?
+P Use a coin on a card on a glass so that every student can try it at their seat.
+V 8L1ZFWDwJ8k | Egg Drop Inertia: how does it work? | Hungry SciANNtist | 1:20
+K physics/newtons-laws-of-motion
+@ predict-the-landing | physics | 30 | Predict where the marble lands, with no computer
+This is projectile motion without a simulator. One marble, one cup and one try.
+N A marble, a book or ruler for a ramp, a table, a tape measure, a phone timer and a cup
+- Let the marble go from the same mark on the ramp every time. Time it across 1 m of flat table to get its speed. Take five tries and use the average.
+- Measure the height of the table, h. The falling time is √(2h ÷ 9.8).
+- Distance = speed × time. Mark that spot on the floor.
+- Put the cup there with the whole class watching. Let it go once.
+W The marble keeps its sideways speed while gravity pulls it down. The two don't bother each other. A 0.80 m table gives a fall of 0.40 s, so a marble at 1.0 m/s lands about 0.40 m away.
+A The marble is heavier now. Does the cup have to move?
+P No table? Use a wall, a window ledge or the edge of a stage. Only the height changes.
+V b3yqYi6LCkg | How to predict a projectile's landing position | Beat Physics | 9:06
+K physics/projectile-motion-lesson
+@ water-rocket | physics | 45 | Launch a water rocket
+A soft drink bottle, water and a bicycle pump. The whole school will come out to look.
+N A 1.5 L soft drink bottle, a tight rubber stopper or cork, a ball needle, a bicycle pump, water, cardboard for fins, and an open field
+- Push the needle through the stopper. Add fins, and stand the bottle upside down on a frame that points up.
+- Fill it one third with water and push the stopper in.
+- Clear 10 m around it. Pump until the stopper lets go by itself.
+- Change one thing each time: no water, one quarter, one third, one half. Record the time in the air.
+W Air pressure throws the water down, and the water pushes the rocket up. That is Newton's third law. If it is in the air for t seconds, it reached roughly 1.2 × t² meters.
+A Why is it worse with no water, and also worse when full?
+P If you have no pump of your own, a vulcanizing shop nearby usually does.
+D Use only soft drink bottles, never glass or thin water bottles. Stand back, wear eye protection, never lean over it, and keep it away from wires.
+V G9N4A0QL2uU | How to Make a Water Rocket | Greg Hancock | 7:31
+K physics/newtons-laws-of-motion
+@ balloon-that-will-not-burst | physics | 10 | The balloon that will not burst
+Hold a balloon over a candle and it pops. Put water in it and it doesn't.
+N Two balloons, water, a candle, and a basin underneath
+- Blow up one balloon with air and lower it over the flame. It pops.
+- Put half a cup of water in the other and then blow it up.
+- Lower the part with water over the flame for 10 seconds.
+- Look at the bottom. The black stuff is soot, not burnt rubber.
+W Water takes in a lot of heat for each degree it warms, about 4.2 joules for each gram. It carries the heat away before the rubber can melt.
+A Where on the balloon would it burst if you moved the flame?
+P This is also why you can boil water in a paper cup or a banana leaf over coals.
+D Keep hair and sleeves tied back, and keep a basin of water ready.
+V _6rb_WkRJoo | Water Balloon Heat Capacity | NC State Physics | 0:28
+K physics/heat-temperature-and-heat-transfer
+@ floating-ball | physics | 10 | Float a ball on air
+Tilt the hair dryer. The ball should fall. It doesn't.
+N A hair dryer on cool, or a strong fan and paper funnel, and a ping pong ball or a ball of light foam
+- Point the air straight up and let the ball go in it.
+- Tilt it slowly. How far can you go?
+- Hang two sheets of paper 5 cm apart and blow between them.
+- Students explain both with one drawing.
+W The air stream bends around the ball. The ball pushes air one way, so the air pushes the ball back in. Between the papers, the moving air has lower pressure, so they come together.
+A What happens to the roof of a house when a typhoon wind goes over it?
+P No electricity? Use a bent straw with a small ball of foil or a light seed.
+V A7KBeEjIzxE | Ping Pong Ball and Hair Dryer | UMD Physics | 2:37
+K physics/bernoullis-principle-and-fluid-flow
+@ simplest-motor | physics | 30 | Build an electric motor for the price of a snack
+One battery, one magnet and one coil of wire. It spins, and every electric fan works the same way.
+N A 1.5 V battery, about 1 m of enameled copper wire (from an old motor or electric fan), two safety pins, a magnet from an old speaker, tape and fine sandpaper
+- Wind the wire 10 times around the battery. Leave two straight ends and tie them around the coil.
+- Sand one end all the way around. Sand the other end on the top half only.
+- Tape a safety pin to each end of the battery and hang the coil in the loops.
+- Put the magnet under it and give it a small push.
+W Current in the coil makes it a magnet, and the other magnet pushes it. The half-sanded end switches the current off at the right moment, so the push always goes the same way around.
+A What two ways can you make it spin backward?
+P Repair shops often give away burnt motors. One has enough wire for the whole class.
+D The coil gets hot. Take it off after a minute.
+V WI0pGk0MMhg | Build a Simple Electric Motor | Science Buddies | 2:36
+K physics/magnetism-and-magnetic-force
+@ calamansi-battery | chemistry | 30 | Light an LED with calamansi
+It is not the fruit that gives the power. That is the best part of the lesson.
+N Four calamansi or lemons, four galvanized nails, four pieces of copper wire, thin wires or foil strips, and a red LED
+- Roll each fruit to loosen the juice. Push in a nail and a copper wire, not touching.
+- Join the copper of one to the nail of the next.
+- Connect the two free ends to the LED. If it stays dark, turn it around.
+- Try it with salt water in bottle caps, and with vinegar. Compare how bright it is.
+W Zinc on the nail gives up electrons more easily than copper does, so they travel through the wire. The juice only lets the ions move. When the zinc is gone, the battery is dead.
+A What if you use two nails and no copper?
+P Copper can come from scrap electrical wire. In a dark room, the light is easier to see.
+D Don't eat the fruit afterward.
+V WNx-bwlTATI | How To Make A Lemon Battery | Johns Hopkins Center for Talented Youth | 1:27
+K chemistry/redox-reactions-and-electrochemistry
+@ purple-indicator | chemistry | 30 | Make your own pH indicator from the garden
+Pour the same purple juice into eight cups and get eight colors.
+N Red cabbage, purple ube or camote peel, or red gumamela petals, hot water, cups, and things from the kitchen: vinegar, calamansi, soap, baking soda, clear soda, toothpaste, ash in water
+- Tear the leaves or petals and soak them in hot water for 10 minutes. Strain.
+- Put a spoon of each sample in its own cup, with one of plain water to compare.
+- Add the same amount of indicator to each and line them up from red to green.
+- Soak strips of paper in the juice and dry them. Now the class has its own pH paper.
+W The purple comes from anthocyanins. They change shape when H⁺ is added or taken away, and each shape reflects a different color.
+A Mix the vinegar cup into the baking soda cup, a little at a time. Where does it turn back to purple?
+P Red cabbage is expensive in many towns. Test which purple plant near your school works best. That is a real investigation.
+D Don't use bleach or toilet cleaner, and never mix cleaning products.
+V -FD1utMgSOM | iBilib: pH indicator from red cabbage | GMA Playground | 4:54
+K chemistry/acids-bases-and-ph
+@ elephant-toothpaste | chemistry | 15 | Elephant toothpaste, the safe version
+A column of warm foam climbs out of the bottle, and the bottle is warm to touch. Two lessons in one.
+N Half a cup of 3% hydrogen peroxide from the pharmacy, a teaspoon of dry yeast, warm water, dish soap, food color, a narrow bottle and a tray
+- Pour the peroxide, a squirt of soap and some color into the bottle.
+- Mix the yeast with three spoons of warm water and wait a minute.
+- Pour it in and step back.
+- Feel the outside of the bottle. Then try it with raw potato in place of yeast.
+W Peroxide breaks down into water and oxygen. An enzyme in yeast, catalase, makes it happen fast, and soap traps the gas. It gives off heat, so it is exothermic. The catalyst is not used up.
+A How could you test if the yeast is still working after the foam stops?
+P 3% is enough. It is smaller than on social media, and safe enough for a classroom.
+D Use only 3%. The stronger kinds in many videos burn skin and eyes. Wear eye protection.
+V lj4DB5G3ZRE | How to Make Elephant Toothpaste | Science Buddies | 1:51
+K chemistry/reaction-rates-and-catalysts
+@ hidden-colors | chemistry | 25 | Find the colors hiding in black ink
+Black is a team, and water makes them split up.
+N Water-based markers in dark colors, coffee filters or plain tissue, glasses and water
+- Draw a thick dot 2 cm from the end of a paper strip.
+- Hang it so that only the tip touches the water.
+- Take it out before the water reaches the top, and mark how far the water went.
+- Compute Rf = distance the color moved ÷ distance the water moved.
+W Each dye is pulled two ways: by the water and by the paper. The one that likes water more travels farther. Labs use the same idea to test food and medicine.
+A Someone wrote a note with one of these five pens. Which one?
+P Turn it into a crime story. Give each group a "ransom note" and five suspects.
+V ll8luZ2oPME | Separating Marker Pigments with Coffee Filters | Science Classroom | 2:48
+K chemistry/matter-mixtures-and-separation
+@ liquid-tower | chemistry | 20 | Stack liquids like a sandwich
+Honey, soap, water, oil and alcohol, one on top of the other, and none of them mix.
+N Honey or syrup, dish soap, colored water, cooking oil, rubbing alcohol with another color, a tall clear glass, and small things to drop in
+- Weigh 20 mL of each and work out the density first.
+- Students write the order they expect.
+- Pour slowly down the side or over the back of a spoon, densest first.
+- Drop in a grape, a bottle cap and a coin. Each one stops at its own floor.
+W A liquid floats on anything denser than it is. An object sinks until it meets a liquid denser than itself.
+A Will an ice cube float in the oil?
+P You can do it with only sugar water: four cups with 0, 2, 4 and 6 spoons of sugar, each a different color.
+D Keep the alcohol away from flames, and don't drink it.
+V lYITnkFxa5A | Liquid Density Column | Science Buddies | 3:02
+K chemistry/measurement-density-and-significant-figures
+@ see-dna | biology | 40 | Pull DNA out of a fruit
+You can see it with your eyes and lift it with a stick.
+N A ripe banana or strawberries, dish soap, salt, water, a zip bag, a coffee filter or clean cloth, and rubbing alcohol kept in ice overnight
+- Mash the fruit in the bag.
+- Add half a cup of water with a teaspoon of salt and two of soap. Mix gently for a minute without making foam.
+- Strain it into a clear glass.
+- Tilt the glass and pour the cold alcohol slowly down the side. Wait 5 minutes and lift the white strings.
+W Soap opens the cell and nuclear membranes. Salt helps the strands clump, and DNA does not dissolve in cold alcohol.
+A Why can't you see the double helix with your eyes?
+P No freezer? Put the alcohol bottle in a bag of ice from the store for two hours.
+D Keep alcohol away from flames, and don't taste anything.
+V W1DVEtzrl9g | Strawberry DNA Extraction | Science Buddies | 3:30
+K biology/dna-replication-transcription-and-translation
+@ naked-egg | biology | 20 | The naked egg
+Dissolve the shell and you get one giant cell you can hold.
+N Raw eggs, vinegar, water, thick sugar syrup, cups and a kitchen scale. It takes three days, a few minutes each day
+- Day 1: cover the eggs with vinegar. Change it after a day.
+- Day 2 or 3: rub the shell off under water, then weigh the eggs.
+- Leave one in water and one in syrup overnight.
+- Day 4: weigh them again and compute the percent change.
+W The membrane lets water through and holds back sugar. Water goes to the side with more dissolved stuff. That is osmosis.
+A Which egg is like a person who drinks sea water?
+P Three eggs are enough for the whole class if each group owns one measurement.
+D Raw eggs can carry germs. Wash hands and tables, and don't eat them.
+V qGALyEW4ZFY | The egg osmosis experiment | Professor Revell | 8:27
+K biology/cell-transport-diffusion-and-osmosis
+@ bottle-lung | anatomy | 30 | Build a lung that breathes
+Pull the bottom and the balloon fills. You never blew into it.
+N A plastic bottle, two balloons, a straw or pen tube, tape or clay, and scissors
+- Cut the bottom off the bottle.
+- Tape one balloon to the straw and hang it inside through the neck. Seal the neck with clay.
+- Cut the other balloon and stretch it over the open bottom.
+- Pull it down, then let go. Make a small hole in the bottle's side and try again.
+W Pulling down makes more room, so the pressure inside drops below the air outside, and air comes in. That is what your diaphragm does. The hole shows a collapsed lung.
+A In this model, which part is not like a real chest?
+P Each group needs about ₱15 of balloons. Everything else is recycled.
+V 5rbl6PwjyXk | Bell Jar Lung Model | Dr. Dan's Anatomosphere | 1:05
+K anatomy/respiratory-system
+@ human-wave | geology | 10 | Become an earthquake
+No materials at all. Ten students and some space.
+N 10 to 20 students
+- Stand in a line, shoulder to shoulder, with hands on the next person's shoulder.
+- P wave: push the first person gently along the line. Watch the push travel.
+- S wave: the first person bends forward and stands. Each one follows.
+- Let go of each other. That is a liquid. Try both again, and time everything.
+W P waves push and pull, so they pass through solid and liquid. S waves need neighbors that hold on, so they stop at a liquid. That is how we know Earth's outer core is liquid.
+A You feel the P first and the S 10 seconds later. About how far away was it?
+P For a big class, make three lines and let them race the two waves.
+D Push lightly, and bend. Don't shove.
+V VQAZegr_vJY | Human Wave: Modeling Seismic Waves | SAGE and IRIS, shared by Tracy CA Seismograph | 8:28
+K geology/seismic-waves-and-the-interior-of-earth
+@ shake-table | geology | 60 | Shake a building until it falls
+Give every group the same sticks. See whose tower is still standing at the end.
+N Two boards or trays, four marbles or balls of the same size, rubber bands, and barbecue sticks or walis tingting with clay
+- Put the marbles between the two boards and hold them together with rubber bands.
+- Each group gets 20 sticks and some clay to build a tower at least 30 cm high.
+- Fix the tower on the top board. Pull the board 2 cm to the side and let go. Then try 4 cm.
+- Groups repair, add braces and try again.
+W Triangles hold their shape and squares fold. A wide base and a light top also help. Every building has its own rhythm, and shaking at that rhythm is the most dangerous.
+A Where did it break first, and what would you tell a builder?
+P No boards? Shake a thick book or a drawer by hand to the beat of a phone metronome.
+V F8Hl8aILHjU | Build a Shake Table and Seismograph | STEAM Powered Family | 10:51
+K geology/natural-hazards-and-disaster-readiness
+@ ground-turns-to-liquid | geology | 10 | When the ground turns to liquid
+The house was strong. The ground was not.
+N A basin or tray, sand, water, a coin or small brick standing on its edge, and a ball of foam
+- Fill the tray with sand and bury the foam ball. Add water until the sand is wet but no water stands on top.
+- Stand the brick on it. Press to show that it is firm.
+- Tap the side of the tray quickly for 20 seconds.
+- Watch the brick sink and the ball come up.
+W Shaking makes the wet grains pack closer. The water between them has nowhere to go, its pressure rises, and the grains stop holding on to each other. This is liquefaction.
+A Would it happen with dry sand? With rock?
+P Beach or river sand works. Look up the liquefaction map of your town on HazardHunterPH after.
+V b_aIm5oi5eA | Liquefaction Demonstrated | Illinois State Geological Survey | 1:14
+K geology/seismic-waves-and-the-interior-of-earth
+@ cloud-in-a-bottle | geology | 10 | Make a cloud, then make it vanish
+Squeeze and it is gone. Let go and the sky is back.
+N A clear plastic bottle with a cap, a little warm water and a match
+- Swirl the warm water in the bottle.
+- The teacher blows out a match, drops it in, and closes the cap fast.
+- Squeeze hard five or six times, then let go.
+- Open the cap and squeeze gently. A small cloud comes out.
+W Letting go makes the air expand, and expanding air cools. Water vapor gathers on specks of smoke and turns into drops. Real clouds do it on dust and sea salt.
+A What if you skip the match?
+P It shows best against something dark, with a phone light from the side.
+D Only the teacher uses the match.
+V G70y90BVes4 | How to make a cloud in a bottle | Met Office, UK | 1:51
+K geology/atmosphere-winds-and-clouds
+@ pinhole-viewer | astronomy | 25 | Watch the Sun without looking at it
+A box with a hole in it is a camera. It can also show you an eclipse.
+N A long box or a tube, foil, tape, a pin and white paper
+- Cut a window at one end and cover it with foil. Make one clean pinhole.
+- Tape white paper inside the other end. Cut a small hole to look in from the side.
+- Stand with your <b>back</b> to the Sun and let light enter the pinhole. The small circle on the paper is the Sun.
+- Measure the circle and the length of the box.
+W Light goes in straight lines, so the image is upside down. By similar triangles, Sun's width = distance to the Sun × circle ÷ box length. A 1 m box gives a circle of about 9 mm.
+A What will the image look like if the pinhole is a square?
+P Look at the ground under a leafy tree. The gaps between leaves make hundreds of small Suns.
+D Never look at the Sun, not even through the pinhole.
+V tQABWm4tYoI | Making a Pinhole Camera | Midlands Science | 12:32
+K astronomy/the-solar-system

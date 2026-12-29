@@ -1,0 +1,250 @@
+@ life-cycle-of-stars | 9,11 | Earth and Space Science 3 | The life cycle of stars and the H-R diagram
+The iron in your blood was made inside stars that died before the Sun was born.
+& A star is a balance. <b>Gravity</b> pulls in, and pressure from hot gas, heated by <b>fusion</b>, pushes out. Its whole life is the story of that balance.
+## Two endings
+| Stage | Like the Sun | More than about 8 Suns
+| Birth | Cloud (nebula) → protostar | Same, but faster
+| Main sequence | About 10 billion years | A few to tens of million years
+| Swells | Red giant | Red supergiant
+| End | Planetary nebula, white dwarf | Supernova
+| What is left | White dwarf | Neutron star or black hole
+Heavy stars have more fuel, but burn it far faster, so they die young.
+## Color is temperature
+| Class | Color | Surface (K)
+| O | Blue | Over 30,000
+| B | Blue-white | 10,000 to 30,000
+| A | White | 7,500 to 10,000
+| F | Yellow-white | 6,000 to 7,500
+| G | Yellow, like the Sun | 5,200 to 6,000
+| K | Orange | 3,700 to 5,200
+| M | Red | Under 3,700
+## The H-R diagram
+It plots brightness up the side and temperature along the bottom, <b>hotter on the left</b>. Most stars lie on a diagonal band, the main sequence. Giants are at the upper right: cool, but huge. White dwarfs are at the lower left: hot, but tiny.
+## Where elements come from
+| Element | Made in
+| Hydrogen, most helium | The Big Bang
+| Carbon, oxygen, up to iron | Inside stars
+| Gold, uranium | Mostly merging neutron stars, and some stellar explosions
+= lifetime ≈ 10 billion years ÷ M^2.5 | M is the mass in Suns. It is only an estimate.
+? About how long will a star of 4 Suns live on the main sequence?
+- 4^2.5 = 4² × √4 = 16 × 2 = 32.
+- 10 billion ÷ 32 = about 310 million years.
+Q Which is hotter, a red star or a blue star? | The blue one.
+Q Will the Sun explode as a supernova? | No. It does not have enough mass. It will end as a white dwarf.
+Q A star is red but very bright. What must be true? | It must be huge.
+L Star colors at home | A dimmer lamp or a flashlight with an old bulb and a used battery, and a clear night | Turn the lamp slowly from low to high and note the colors. ; Outside, find Orion. Compare Betelgeuse (red) and Rigel (blue-white). ; Decide which star is hotter. ; Sketch both on an H-R diagram. | Star, Color, My guess of temperature | As the wire gets hotter, it goes from red to orange to yellow-white. Stars follow the same order. LED bulbs won't show this.
+T Give each student a star card with temperature and brightness. They stand on a floor grid and form the H-R diagram.
+T Have groups order 12 stage pictures into two life stories and mark where they split.
+M A star doesn't move along the main sequence as it ages. It stays near one spot, then leaves.
+S s 18-4-the-h-r-diagram ; s 22-1-evolution-from-the-main-sequence-to-red-giants ; s 23-2-evolution-of-massive-stars-an-explosive-finish
+@ big-bang-and-the-expanding-universe | 11 | Earth and Space Science 1 | The Big Bang and the expanding universe
+Some of the static on an old TV came from the beginning of the universe.
+& About <b>13.8 billion years</b> ago, everything we can see was in a very hot, dense state. Then space itself expanded and cooled. It still does.
+## A short history
+| Time after | What happened
+| First 3 minutes | Protons, neutrons, then helium
+| 380,000 years | Atoms form and light can travel
+| About 100 to 200 million years | First stars
+| 9.2 billion years | The Sun and Earth
+| 13.8 billion years | Now
+## Three pieces of evidence
+| Clue | Why it matters
+| Redshift | Nearly all far galaxies move away, and the farther, the faster
+| Cosmic microwave background | Leftover glow at 2.7 K from every direction
+| Light elements | About 75% hydrogen and 25% helium by mass, as predicted
+## Other ideas, and why they lost
+| Idea | Problem
+| Steady state: always the same | It does not explain the leftover glow
+| Everything repeats in cycles | No clear evidence so far
+## What it is all made of
+About 5% ordinary matter, 27% dark matter and 68% dark energy. We know the last two from their effects, and nobody knows yet what they are.
+= v = H₀ × d | Hubble-Lemaître law. H₀ is about 70 km/s for each megaparsec. 1 Mpc is 3.26 million light-years.
+? A galaxy is 100 Mpc away. How fast is it moving away from us?
+- v = 70 × 100 = 7,000 km/s.
+- That is about 2% of the speed of light.
+Q Where was the center of the Big Bang? | There is no center. It happened everywhere, and space expanded everywhere.
+Q What is the glow at 2.7 K? | Light from about 380,000 years after the start, stretched into microwaves.
+Q Light from a galaxy has its red line shifted to a longer wavelength. Is it coming or going? | Going away.
+L Balloon universe | A balloon, a marker, a string and a ruler | Blow it up a little and mark ten dots. Choose one as home. ; Measure the distance to five dots. ; Blow it up more and measure again. ; Graph the change against the first distance. | Dot, Before (cm), After (cm), Change (cm) | Farther dots moved more, from any home you choose. Only the skin of the balloon stands for space. There is nothing special at its middle.
+T Stretch a wide rubber band with paper clips on it to show galaxies carried by space.
+T Give each group one claim, such as "it was an explosion in empty space," and have them fix it.
+M The Big Bang was not a bomb going off in empty space. Space itself grew.
+S s 26-5-the-expanding-universe ; s 29-3-the-beginning-of-the-universe ; s 29-4-the-cosmic-microwave-background
+@ galaxies-and-the-milky-way | 9,11 | Earth and Space Science 3 | Galaxies and the Milky Way
+Every star you can see without a telescope belongs to one city of stars. There are at least a hundred billion more.
+& The <b>Milky Way</b> is a barred spiral about 100,000 light-years across, with 100 to 400 billion stars. We live about 26,000 light-years from the center.
+& The Sun goes around it once in about 225 million years. The last time we were here, the first dinosaurs were alive.
+## Kinds of galaxies
+| Kind | Looks like | Stars
+| Spiral | Disk with arms | Young and old, lots of gas
+| Barred spiral | With a bar through the middle | Same
+| Elliptical | Round or oval | Mostly old, little gas
+| Irregular | No clear shape | Often many young ones
+## Parts of the Milky Way
+| Part | What is there
+| Bulge | Old stars, packed close
+| Disk and arms | Gas, dust, young stars and us
+| Halo | Old star clusters, dark matter
+| Center | A black hole of about 4 million Suns, Sagittarius A*
+## Our address
+Earth → Solar System → Orion Arm → Milky Way → Local Group → Laniakea Supercluster → observable universe.
+## Measuring far away
+| Tool | How far
+| Radar | Planets
+| Parallax: a star seems to shift as Earth moves | Nearby stars
+| Stars that pulse (Cepheids) | Nearby galaxies
+| Exploding stars (Type Ia supernovae) | Far galaxies
+= distance (parsecs) = 1 ÷ parallax (arcseconds) | 1 parsec = 3.26 light-years.
+? A star has a parallax of 0.10 arcsecond. How far is it?
+- 1 ÷ 0.10 = 10 parsecs.
+- 10 × 3.26 = about 33 light-years.
+Q How long does light take to cross the Milky Way? | About 100,000 years.
+Q Is a constellation a galaxy? | No. It is a pattern of stars in our own galaxy that only look close together.
+Q How do we know dark matter is there? | Stars far from the center move too fast for the matter we can see.
+L Parallax with your thumb | Your thumb, a wall with marks, and a tape measure | Hold out your thumb at arm's length and close one eye, then the other. ; Count how many marks it jumps. ; Bring it to half the distance and repeat. ; Make a table. | Distance (cm), Jump (marks) | Closer things jump more. Astronomers do the same, with Earth's place in January and July as the two eyes.
+T Print 20 galaxy photos and let students make their own classes before showing Hubble's.
+T Scale it: if the Sun is a grain of sand, how far is the next one? (About 30 km for a 1 mm grain. Have them work it out.)
+M The Solar System is not the galaxy. If the Solar System out to Neptune were a coin, the Milky Way would be more than 2,000 kilometers wide.
+S s 25-1-the-architecture-of-the-galaxy ; s 26-2-types-of-galaxies ; s 19-2-surveying-the-stars
+@ origin-of-the-solar-system | 11 | Earth and Space Science 1 | How the solar system formed, and the planets compared
+All eight planets go around the Sun the same way. That is a clue.
+& About <b>4.6 billion years</b> ago, a cloud of gas and dust fell in on itself. It spun faster, flattened into a disk, and the center became the Sun. Dust stuck together into pebbles, then rocks, then planets. This is the <b>nebular hypothesis</b>.
+## Why two kinds of planets
+Near the young Sun, only rock and metal could stay solid. Past the <b>frost line</b>, ice could too, so planets there grew bigger and held on to gas.
+## The planets
+| Planet | Distance (AU) | Diameter (Earth = 1) | Year | Day (spin)
+| Mercury | 0.39 | 0.38 | 88 days | 59 days
+| Venus | 0.72 | 0.95 | 225 days | 243 days, backward
+| Earth | 1.00 | 1.00 | 365 days | 24 hours
+| Mars | 1.52 | 0.53 | 687 days | 24.6 hours
+| Jupiter | 5.2 | 11.2 | 12 years | 9.9 hours
+| Saturn | 9.5 | 9.4 | 29 years | 10.7 hours
+| Uranus | 19 | 4.0 | 84 years | 17 hours, on its side
+| Neptune | 30 | 3.9 | 165 years | 16 hours
+## Small bodies
+| Body | Made of | Where
+| Asteroid | Rock, metal | Mostly between Mars and Jupiter
+| Comet | Ice, dust | Kuiper Belt, Oort Cloud
+| Dwarf planet | Rock, ice | Pluto, Ceres, Eris
+| Meteoroid, meteor, meteorite | In space, burning in the air, on the ground | Same rock, three names
+A comet's tail always points away from the Sun, even when it is leaving.
+## And the Moon?
+The leading idea is that a body about the size of Mars hit the young Earth, and the pieces gathered.
+= T² = a³ | Kepler's third law. T in years, a in AU.
+? An asteroid is 4 AU from the Sun. How long is its year?
+- a³ = 64.
+- T = √64 = 8 years.
+Q Why is Pluto not called a planet now? | It has not cleared other bodies from its orbit.
+Q Why is Venus hotter than Mercury? | Its thick CO₂ air traps heat.
+Q How do we know the age of the Solar System? | By radioactive dating of meteorites.
+L Make craters | A tray of flour, cocoa or colored powder on top, three marbles and a ruler | Smooth the flour and dust the color over it. ; Drop a marble from 25 cm, 50 cm and 100 cm. ; Measure the width and the rays. ; Change the marble's size next. | Height (cm), Width (cm), Rays? | Faster and bigger marbles make wider craters. The bright rays are material from below, just like those on the Moon.
+T Walk the Solar System with our <a href="../../solar-system-scale-calculator/">scale calculator</a>, then ask students to place the frost line.
+T Swirl loose tea in a cup and watch it gather in the middle. Discuss what is and isn't like a forming disk.
+M The asteroid belt is not crowded. Spacecraft cross it without steering around anything.
+S s 14-3-formation-of-the-solar-system ; s 13-1-asteroids ; s 13-3-the-long-haired-comets
+@ telescopes-light-and-spectra | 11 | Earth and Space Science 3 | Telescopes, light and how we read the stars
+Nobody has touched a star, yet we know what they are made of.
+& Light is the message. A <b>spectrum</b> spreads it by color, and thin dark or bright lines in it act like fingerprints of elements.
+## Three kinds of spectra
+| Spectrum | Comes from
+| Continuous: all colors | A hot, dense object
+| Emission: bright lines | Hot, thin gas
+| Absorption: dark lines | Light passing through cooler gas
+## What a spectrum tells you
+| Look at | Learn
+| Which lines | What it is made of
+| Brightest color | Temperature
+| Shift of the lines | Moving toward or away
+| Width of the lines | Spin, pressure
+## Telescopes
+| Kind | Uses | Example
+| Refractor | Lenses | Galileo's
+| Reflector | Mirrors | Most big ones, Webb
+| Radio | A dish or many | ALMA, in Chile
+| Space | Above the air | Hubble, Webb, Chandra
+Size matters most: a wider mirror gathers more light and sees finer detail. Air blurs and blocks light, which is why we put some in space.
+## Constellations and time
+The stars rise about 4 minutes earlier each night, so the sky changes with the seasons. Orion is up in the evening in December to March, and Scorpius around June to August.
+= light gathered ∝ diameter² | Twice the width gathers four times the light.
+? How much more light does a 6.5 m mirror gather than a dark-adapted eye with a 7 mm pupil?
+- 6.5 ÷ 0.007 = about 929 times wider.
+- 929² = about 860,000 times more light.
+Q Why are the biggest telescopes reflectors? | Big lenses sag and absorb light. Mirrors can be held from behind.
+Q A star's lines are shifted to blue. What is it doing? | Moving toward us.
+Q Why does Webb look in infrared? | It sees through dust, and light from very far galaxies is stretched into infrared.
+L Spectrum from an old CD | A CD, a box with a narrow slit, tape, and different lamps | Cut a thin slit on one side of the box and a viewing hole on top. ; Set the CD inside at a slant, facing the slit. ; Look at an LED, a fluorescent tube and a candle. ; Draw the colors. | Light, Smooth or lines?, Colors | A candle gives a smooth rainbow. A fluorescent tube shows separate bright lines, from mercury. | Never point it at the Sun or look at the Sun.
+T Give students four element spectra and a mystery star, and let them find what is inside.
+T Hold a sky night: find five constellations, one planet and one satellite with a free star map.
+M Telescopes are not mostly for magnifying. They are for gathering light.
+S s 6-1-telescopes ; s 5-3-spectroscopy-in-astronomy ; s 5-5-formation-of-spectral-lines
+@ satellites-and-space-technology | 9,11 | Earth and Space Science 4 | Satellites, rockets and space technology
+You used space today. Your phone's map talked to at least four satellites.
+& A satellite is always falling. It just moves sideways so fast that the ground curves away beneath it.
+## Orbits
+| Orbit | Height (km) | One trip | Used for
+| Low Earth | 160 to 2,000 | About 90 to 130 minutes | Photos, Space Station, internet
+| Medium | About 20,000 | 12 hours | GPS
+| Geostationary | 35,786 | 24 hours, stays over one spot | Weather, TV
+## What satellites do for us
+| Job | Example
+| Weather | Tracking typhoons
+| Mapping | Forest loss, crops, floods
+| Navigation | GPS
+| Communication | Remote islands
+| Science | Looking at the universe
+## The Philippines in space
+Diwata-1 was released from the Space Station in 2016 and Diwata-2 was launched in 2018, built by Filipino engineers with partners in Japan. The Philippine Space Agency was created in 2019.
+## How a rocket works
+It throws gas down, and the gas pushes it up. Newton's third law needs no air to push against. Rockets drop empty stages because carrying them costs fuel.
+## Space junk
+Tens of thousands of tracked pieces circle Earth at around 7 to 8 km/s. Even a flake of paint can crack a window.
+= v = √(GM ÷ r) | r is from the center of Earth. GM = 3.99 × 10¹⁴ m³/s².
+? How fast does the Space Station go, 420 km up?
+- r = 6,371 + 420 = 6,791 km = 6.79 × 10⁶ m.
+- v = √(3.99 × 10¹⁴ ÷ 6.79 × 10⁶) = √(5.88 × 10⁷) = about 7,670 m/s.
+- That is a trip around Earth in about 93 minutes.
+Q Why do astronauts float? | They and the station are falling together. Gravity there is still about 88% as strong.
+Q Why launch from near the equator? | Earth's spin gives an extra push of about 465 m/s.
+Q Why does GPS need at least four satellites? | Three to fix the place, and one more to fix the time.
+L Balloon rocket | A long string, a straw, a balloon and tape | Thread the string through the straw and tie it tight across the room. ; Blow up the balloon, hold it closed and tape it to the straw. ; Let go and measure. ; Change one thing: air, angle or load. | Try, What I changed, Distance (m) | Air rushes back and the balloon goes forward. More air goes farther, and a load slows it.
+T Swing a ball on a string and let go. Ask which way it flies and what would play the part of gravity.
+T Compare satellite photos of your town from two different years and list what changed.
+M There is gravity in orbit. It is the thing that keeps satellites there.
+S s 3-5-motions-of-satellites-and-spacecraft ; p 6-5-newtons-universal-law-of-gravitation ; u https://philsa.gov.ph/ Philippine Space Agency
+@ habitable-planets-and-the-search-for-life | 11 | Earth and Space Science 3 | Exoplanets and what makes a planet livable
+We have confirmed thousands of planets around other stars, and still only one with life.
+& A planet around another star is an <b>exoplanet</b>. The first one around a star like the Sun was announced in 1995.
+## How to find one
+| Method | What we see | Best for
+| Transit | The star dims a little | Planets that cross in front
+| Radial velocity | The star wobbles | Heavy planets, close in
+| Direct image | A dot beside the star | Big, young, far out
+| Microlensing | A background star brightens | Planets that are far away
+## What helps a planet hold life
+| Need | Why
+| Right distance (<b>habitable zone</b>) | Liquid water can stay on the surface
+| Right size | Holds an atmosphere
+| Steady star | Time for life to develop
+| Magnetic field | Shields from solar wind
+| Chemistry | Carbon, nitrogen, water, energy
+Being in the zone does not mean it is livable. Venus is near ours, and its surface is about 465 °C.
+## Closer to home
+| Place | Why we look
+| Mars | Old rivers and lakes
+| Europa | An ocean under ice
+| Enceladus | Water jets with organic molecules
+| Titan | Thick air, lakes of methane
+## Looking for signs
+Oxygen together with methane in a planet's air would be interesting, because they destroy each other unless something keeps making them. No signal so far has been confirmed as life.
+= dimming = (planet radius ÷ star radius)² | Jupiter blocks about 1% of the Sun, and Earth about 0.008%.
+? A star dims by 1% when a planet crosses it. The star is the size of the Sun. How big is the planet?
+- √0.01 = 0.1, so the planet is one tenth as wide as the star.
+- The Sun is about 109 Earths wide, so that is about 11 Earths, close to Jupiter.
+Q Is the habitable zone of a dim red star closer or farther than ours? | Closer, because the star gives less heat.
+Q Why is Earth's Moon outside this story, though it is at the right distance? | It is too small to hold air.
+Q Why are most early finds large and close to their star? | They are the easiest to detect.
+L Find a planet with a lamp | A lamp, a phone with a light meter app, balls of three sizes and string | Set the phone 1 m from the lamp and read the light. ; Move the large ball slowly across and note the lowest reading. ; Repeat with the others. ; Draw light against time. | Ball, Light before, Light during, Dimming (%) | Bigger balls dim it more. The curve is flat, dips, and is flat again, just like Kepler's data.
+T Give a budget and ten things a colony needs. Each group picks five and defends its choices.
+T Design a creature for one real exoplanet. Every feature must have a reason.
+M "Earth-like" in the news often means only similar in size. It rarely means it has air, water or life.
+S s 21-4-planets-beyond-the-solar-system-search-and-discovery ; s 30-3-searching-for-life-beyond-earth ; u https://science.nasa.gov/exoplanets/ NASA: Exoplanets

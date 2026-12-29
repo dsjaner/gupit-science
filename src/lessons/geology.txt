@@ -1,0 +1,452 @@
+@ minerals-and-how-to-identify-them | 11 | Earth and Space Science 1 | Minerals: how to identify and use them
+Your phone has dozens of elements in it, and nearly all of them were dug from the ground.
+& A <b>mineral</b> is natural, solid, usually made by nonliving processes, with a set chemical makeup and an orderly crystal structure. Ice counts. Coal does not.
+& About eight elements make up more than 98% of Earth's crust. Oxygen and silicon lead, so most rocks are made of <b>silicates</b>.
+## What to test
+| Property | How to check | Good for
+| Hardness | Scratch test | Quartz or calcite
+| Streak | Rub on unglazed tile | Metal ores
+| Luster | Metallic or not | First sorting
+| Cleavage or fracture | How it breaks | Mica splits into sheets
+| Density | Mass ÷ volume | Gold or pyrite
+| Acid | Drop of weak acid | Calcite fizzes
+| Color | Look, but do not trust it | Quartz comes in many colors
+## The Mohs hardness scale
+| No. | Mineral | Everyday match
+| 1 | Talc | Powder
+| 2 | Gypsum | Fingernail is about 2.5
+| 3 | Calcite | Copper coin is about 3
+| 4 | Fluorite |
+| 5 | Apatite | Glass and a steel nail are about 5.5
+| 6 | Feldspar |
+| 7 | Quartz | Scratches glass
+| 8 | Topaz |
+| 9 | Corundum | Ruby, sapphire
+| 10 | Diamond |
+## Mineral groups
+| Group | Example | Used for
+| Silicates | Quartz, feldspar | Glass, ceramics
+| Carbonates | Calcite | Cement
+| Oxides | Hematite | Iron
+| Sulfides | Chalcopyrite | Copper
+| Native elements | Gold | Jewelry, electronics
+= hardness: the harder one scratches the softer one | Mohs is an order, not a ruler. Diamond is far more than twice as hard as apatite.
+? A yellow metal lump has a mass of 50 g and a volume of 10 cm³. Gold is 19.3 g/cm³ and pyrite is 5.0. Which is it?
+- Density = 50 ÷ 10 = 5.0 g/cm³.
+- It is pyrite, also called fool's gold.
+Q A mineral scratches a fingernail but not glass. What is its hardness? | Between 2.5 and 5.5.
+Q Why is coal not a mineral? | It came from plants and has no set crystal structure.
+Q Pyrite is gold in color. What color is its streak? | Greenish black. Real gold leaves a gold streak.
+L Rock detective | Five stones, a nail, a coin, a piece of glass, an unglazed tile and vinegar | Number the stones. ; Scratch each with your fingernail, coin and nail, then try it on the glass. ; Rub each on the tile and note the streak. ; Add a drop of vinegar and look for bubbles with a lens. | Stone, Hardness range, Streak, Fizzes? | Limestone and coral fizz. Quartz scratches glass. Many river stones are mixtures, so test one mineral grain at a time. | Lay the glass flat on a table and wear eye protection.
+T Bring salt, chalk, pencil lead, foil and a tile, and trace each to its mineral.
+T Give each group one mine product used in a phone and have them map where it comes from.
+M A crystal shape is not proof. Glass can be cut to look like a crystal, but its atoms have no order.
+S u https://www.nps.gov/subjects/geology/minerals.htm National Park Service: Minerals
+@ weathering-erosion-and-soil | 11 | Earth and Space Science 2 | Weathering, erosion, landslides and soil
+A mountain is only passing through. It is on its way to the sea.
+& <b>Weathering</b> breaks rock where it is. <b>Erosion</b> carries the pieces away. <b>Deposition</b> drops them.
+## Kinds of weathering
+| Kind | How | Example
+| Physical | Breaks it, same material | Roots, heating and cooling, ice, salt
+| Chemical | Changes the material | Acid rain on limestone, rusting iron
+| Biological | Living things do either one | Lichens, tree roots
+Heat and water speed up chemical weathering, so it is strong in the tropics.
+## Who carries it?
+| Agent | Leaves behind
+| Running water | Valleys, deltas
+| Waves | Cliffs, beaches
+| Wind | Dunes
+| Ice | U-shaped valleys
+| Gravity | Landslides, slumps, creep
+## Soil layers
+| Layer | What it is
+| O | Leaves and rotting matter
+| A | Topsoil, dark, where most roots live
+| B | Subsoil, with clay and iron washed down
+| C | Broken rock
+| R | Solid rock
+## Sand, silt, clay
+| | Sand | Silt | Clay
+| Grain size | 0.05 to 2 mm | 0.002 to 0.05 mm | Under 0.002 mm
+| Water | Drains fast | Medium | Holds it
+<b>Loam</b>, a mix of all three, is best for most crops.
+## Landslide warning signs
+New cracks in the ground, tilted trees or posts, doors that begin to stick, and muddy water from a slope. Heavy rain and earthquakes trigger them. Leave first and report after.
+= smaller pieces → more surface → faster weathering | Cut a cube in half each way and the surface doubles.
+? A field loses 2 mm of topsoil a year. The topsoil is 20 cm deep. How long will it last if none forms?
+- 200 mm ÷ 2 = 100 years.
+- Soil can take hundreds of years to make one centimeter, so planting cover is worth it.
+Q Rust forms on iron in rock. What kind of weathering is it? | Chemical.
+Q Why do bare slopes slide more often? | There are no roots to hold soil or take up water.
+Q Which holds water longest: sand, silt or clay? | Clay.
+L Save the slope | Three cut plastic bottles, soil, grass, dry leaves, water and cups | Fill all three with soil. Leave one bare, cover one with leaves, and plant grass in one a week or more ahead. ; Tilt them the same way. ; Pour a cup of water at the top of each. ; Compare the water that runs out. | Bottle, Water color, Water collected (mL) | The bare one gives the most and the muddiest water. Roots and leaves slow the water and hold the soil.
+T Shake soil in a jar of water and let it settle overnight. Measure sand, silt and clay and name the soil.
+T Walk around the school and find five signs of weathering or erosion. Sketch and explain each.
+M Weathering and erosion are different. One breaks, the other moves.
+S u https://opentextbc.ca/physicalgeology2ed/chapter/5-1-mechanical-weathering/ Physical Geology, BCcampus: Mechanical weathering ; u https://opentextbc.ca/physicalgeology2ed/chapter/5-2-chemical-weathering/ Physical Geology, BCcampus: Chemical weathering ; u https://www.usgs.gov/faqs/what-a-landslide-and-what-causes-one USGS: What is a landslide and what causes one?
+@ rivers-floods-and-groundwater | 11 | Earth and Space Science 2 | Rivers, watersheds, floods and groundwater
+Rain that falls on a mountain is someone else's flood tomorrow.
+& A <b>watershed</b> is all the land that drains to one river. What happens upstream arrives downstream.
+& Water that sinks fills the spaces in rock and sand. The top of the full zone is the <b>water table</b>. Rock that stores and passes water is an <b>aquifer</b>.
+## Where Earth's water is
+| Store | Share
+| Ocean | About 97%
+| Ice and glaciers | About 2%
+| Groundwater | Under 1%
+| Lakes, rivers, air and soil | Far less than 1%
+## A river's life
+| Stage | Shape | Mostly does
+| Young | Steep, V-shaped valley, waterfalls | Cuts down
+| Middle | Bends (meanders) | Cuts sideways
+| Old | Wide plain, delta | Drops sediment
+On a bend, the outer side is faster and wears away. The inner side is slow and collects sand.
+## Porosity and permeability
+| Material | Holds water? | Lets it pass?
+| Gravel, sand | Yes | Yes. Good aquifer
+| Clay | Yes, a lot | Hardly
+| Solid granite | Little | Only through cracks
+## When people pump too much
+The water table drops, wells go dry, land can sink (<b>subsidence</b>), and near the coast salt water moves in.
+## What makes a flood worse
+Hard rain in a short time, soil already full, cemented ground, cleared slopes, clogged drains and high tide.
+= Q = A × v | Flow = the area of the river's cross-section × its speed.
+? A creek is 4 m wide, 0.5 m deep and moves at 0.6 m/s. What is its flow?
+- A = 4 × 0.5 = 2 m².
+- Q = 2 × 0.6 = 1.2 m³/s, or 1,200 liters every second.
+Q Where would you build a house, on the inside or outside of a river bend? | Neither is ideal, but the outside is being worn away.
+Q Clay has many tiny pores. Why is it a poor aquifer? | The pores are too small for water to flow through.
+Q Why does cement make floods worse? | Water can't sink in, so it all runs off at once.
+L Build an aquifer | A clear container, gravel, sand, a pump from a soap bottle, a stocking, water and food color | Cover the end of the pump tube with stocking and stand it in the container. Add gravel, then sand. ; Rain on it until water fills half. Mark the water table. ; Pump and watch the line drop. ; Put color on the surface, rain again, then pump. | Pumps, Water table (cm) | The level falls near the pump first. The color reaches the "well" too, which is how spills and septic waste do.
+T Fold and crumple paper, mark the ridges in ink and spray it. Trace the watersheds.
+T Measure how fast a floating leaf travels 10 m in a canal and estimate the flow. Stay on the bank with an adult.
+M Groundwater is not usually an underground lake or river. It sits in the small spaces of rock and sand.
+S u https://www.usgs.gov/special-topics/water-science-school/science/watersheds-and-drainage-basins USGS: Watersheds ; u https://www.usgs.gov/special-topics/water-science-school/science/groundwater-what-groundwater USGS: What is groundwater? ; u https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water USGS: Where is Earth's water?
+@ geologic-time-and-fossils | 11 | Earth and Space Science 1 | Geologic time, fossils and dating rocks
+If Earth's history were one day, people would show up in the last six seconds.
+& Rock layers are pages. <b>Relative dating</b> tells you which page came first. <b>Absolute dating</b> gives a number.
+## Rules for reading layers
+| Rule | Says
+| Superposition | In layers that were not flipped, the lowest is oldest
+| Original horizontality | Layers were laid flat, so tilted ones were moved
+| Cross-cutting | A fault or magma is younger than what it cuts
+| Inclusions | Pieces inside a rock are older than the rock
+| Fossil succession | Fossils appear in the same order everywhere
+A gap in the record is an <b>unconformity</b>.
+## The big divisions
+| Time | Began, years ago | Known for
+| Precambrian | 4.6 billion | First life, then oxygen
+| Paleozoic Era | 539 million | Fish, land plants, amphibians
+| Mesozoic Era | 252 million | Dinosaurs, first birds and flowers
+| Cenozoic Era | 66 million | Mammals, us
+## How fossils form
+| Kind | Example
+| Mold and cast | Shell shape in mud
+| Minerals replace it | Petrified wood
+| Whole body | Insect in amber
+| Trace | Footprints, burrows
+A good <b>index fossil</b> lived for a short time, over a wide area, and is easy to recognize.
+## Clocks in rock
+| Isotope | Half-life | Good for
+| Carbon-14 | 5,730 years | Once-living things up to about 50,000 years
+| Potassium-40 | 1.25 billion years | Volcanic rock
+| Uranium-238 | 4.5 billion years | The oldest rocks
+= age = number of half-lives × half-life | Half left is one, a quarter is two, an eighth is three.
+? A mineral has 25% of its potassium-40 left. How old is it?
+- 25% is two half-lives.
+- 2 × 1.25 = 2.5 billion years.
+Q A fault cuts layers A and B but not C on top. What is the order? | A and B, then the fault, then C.
+Q Why can't carbon-14 date a dinosaur? | After 66 million years there is none left to measure.
+Q Humans have been here for 300,000 years. What share of Earth's 4.6 billion is that? | About 0.0065%.
+L Layers you can eat | Slices of bread, spreads, raisins and a straw | Lay down layers one at a time and add "fossils" to some. ; Trade with a group that did not see it. ; Push the straw through to take cores. ; Write the history in order. | Layer, What it is, What came before | The other group can rebuild your order from cores alone. Bend or cut the sandwich to make a fold and a fault.
+T Toss 100 coins, take out the heads each round, and graph what is left. That is radioactive decay.
+T Mark Earth's history on a 46 m line on the ground. Students are often shocked at how late animals show up.
+M People and dinosaurs never lived together. About 66 million years stand between them, except for birds, which are dinosaurs.
+S u https://pubs.usgs.gov/gip/geotime/ USGS: Geologic Time ; u https://www.nps.gov/subjects/geology/time-scale.htm National Park Service: Geologic time scale ; u https://www.nps.gov/subjects/geology/radiometric-age-dating.htm National Park Service: Radiometric dating
+@ seismic-waves-and-the-interior-of-earth | 10,11 | Earth and Space Science 2 | Seismic waves and what is inside Earth
+The deepest hole people ever drilled is about 12 km. The center is 6,371 km down. So how do we know?
+& Earthquakes ring the planet like a bell. Waves bend, slow down and stop in different materials, and stations around the world record it.
+## The waves
+| Wave | Motion | Passes through | Arrives
+| P | Push and pull | Solid, liquid | First
+| S | Side to side | Solid only | Second
+| Surface | Rolling and shaking | Along the surface | Last, and most damaging
+The S waves do not pass through the outer core, so it must be liquid. That is why there is an <b>S-wave shadow zone</b> on the far side.
+## The layers
+| Layer | Depth (km) | State | Made of
+| Crust | 0 to about 5 to 70 | Solid | Silicate rock
+| Mantle | To 2,900 | Solid, but flows slowly | Iron and magnesium silicates
+| Outer core | To 5,150 | Liquid | Iron and nickel
+| Inner core | To 6,371 | Solid | Iron and nickel
+The moving iron in the outer core makes Earth's magnetic field.
+## Size or shaking?
+| Magnitude | Intensity
+| Energy at the source | What people and buildings felt
+| One number for one quake | Changes from place to place
+| Moment magnitude, Mw | PHIVOLCS Earthquake Intensity Scale, I to X
+One step up in magnitude means 10 times the wave height and about 32 times the energy.
+= distance ≈ 8 km × (S − P time in seconds) | A quick rule for nearby quakes. Three stations give three circles that meet at the epicenter.
+? A station feels P at 10:15:20 and S at 10:15:45. How far away was the quake?
+- S − P = 25 s.
+- 25 × 8 = about 200 km.
+Q How much more energy does a magnitude 7 have than a magnitude 5? | About 1,000 times (32 × 32).
+Q One quake is intensity VII in one town and IV in another. Did the magnitude change? | No. Only the shaking did.
+Q Why is the inner core solid when it is hotter? | The pressure is so high that iron can't melt.
+L Be the wave | 10 or more students in a line | Stand shoulder to shoulder with hands on the next person. ; For a P wave, gently push the first person sideways along the line. Time it. ; For an S wave, bend forward and back one after another. Time it. ; Let go of each other to be a liquid and try both. | Wave, Time (s), Passes when apart? | The P push goes faster. In the "liquid" line, the bending wave can't pass. | Push lightly.
+T Shake a tray of damp sand with a coin and blocks on it to show how ground can act like liquid.
+T Hand out three station times and a map with a compass, and let teams find the epicenter.
+M The mantle is not a sea of lava. It is solid rock that creeps, about as fast as fingernails grow.
+S u https://www.usgs.gov/faqs/what-difference-between-earthquake-magnitude-and-earthquake-intensity-what-modified-mercalli USGS: Magnitude and intensity ; u https://pubs.usgs.gov/gip/interior/ USGS: The Interior of the Earth ; u https://www.iris.edu/hq/inclass/video/human_wave_modeling_seismic_waves_in_the_classroom IRIS: Human wave video
+@ plate-boundaries-and-the-philippine-archipelago | 10,11 | Earth and Space Science 2 | Plate boundaries, folds, faults and how the Philippines formed
+The Philippines was not one piece of land that broke up. Many pieces were pushed together.
+& Plates move a few centimeters a year, driven mostly by old, heavy seafloor sinking back into the mantle (<b>slab pull</b>), helped by ridge push and mantle flow.
+## Three boundaries
+| Boundary | Moves | Makes | Example
+| Divergent | Apart | New seafloor, rift valleys | Mid-Atlantic Ridge
+| Convergent, ocean under land or ocean | Together | Trench, volcanoes, large quakes | Philippine Trench
+| Convergent, land and land | Together | High mountains | Himalayas
+| Transform | Past each other | Shallow quakes, few volcanoes | San Andreas Fault
+## The evidence
+| Clue | What it shows
+| Continents fit | They were once joined
+| Same fossils on far shores | <i>Mesosaurus</i>, in Africa and South America
+| Magnetic stripes on the seafloor | New crust forms at ridges
+| Age of the seafloor | Young at ridges, and none older than about 200 million years, apart from a few old patches
+| GPS | We can measure it now
+## The Philippines
+The country lies in a wide, squeezed zone called the <b>Philippine Mobile Belt</b>. The Philippine Sea Plate goes down along the Philippine Trench on the east. On the west, the Manila, Negros and Cotabato trenches go the other way. The <b>Philippine Fault</b>, more than 1,200 km long, slides sideways through the islands. Palawan and parts of nearby islands are different: they broke off the edge of Asia.
+## Folds and faults
+| Force | Rock breaks as | Rock bends as
+| Pull (tension) | Normal fault |
+| Push (compression) | Reverse or thrust fault | Anticline (arch), syncline (dip)
+| Slide (shear) | Strike-slip fault |
+= rate = distance ÷ time | 1 cm a year is 10 km in a million years.
+? Seafloor 300 km from a ridge is 10 million years old. How fast is that side moving?
+- 300 km = 30,000,000 cm.
+- 30,000,000 ÷ 10,000,000 = 3 cm a year.
+Q Which boundary makes the deepest places in the ocean? | Convergent, where one plate goes down.
+Q Why do trenches come with volcanoes? | The sinking plate gives off water, which lowers the melting point of the mantle above it.
+Q Why is old seafloor so rare? | It sinks back into the mantle.
+L Snack plates | Two crackers, thick peanut butter or cream on paper | Spread a thick layer and set the crackers on it. ; Pull them apart. ; Push one under the other. ; Wet the edges and push them together, then slide them past each other. | Movement, What formed, Real place | Pulling opens a gap where the cream rises. Pushing wet edges makes them crumple into mountains.
+T Give students a list of recent quakes from PHIVOLCS to plot. The dots draw the trenches and faults for them.
+T Press a stack of colored cloth or clay from both sides to make folds, then cut it to make faults.
+M Plates are not only continents. Most carry seafloor too, and the edge of a continent is often not the edge of a plate.
+S u https://pubs.usgs.gov/gip/dynamic/dynamic.html USGS: This Dynamic Earth ; u https://www.nps.gov/subjects/geology/plate-tectonics.htm National Park Service: Plate tectonics ; u https://www.phivolcs.dost.gov.ph/ PHIVOLCS
+@ natural-hazards-and-disaster-readiness | 10,11 | Earth and Space Science 3 | Natural hazards and how to get ready
+A typhoon is a hazard. Whether it becomes a disaster depends a lot on us.
+& <b>Risk</b> grows with the hazard, with how many people and things are in its way (<b>exposure</b>), and with how easily they are hurt (<b>vulnerability</b>). You can't stop a volcano, but you can change the other two.
+## What to do
+| Hazard | Before | During | After
+| Earthquake | Fix heavy furniture, know open areas | Drop, cover, hold | Expect aftershocks, check for damage
+| Tsunami | Know the way uphill | Strong or long shaking by the sea? Go to high ground now | Stay until officials say it is safe
+| Volcano | Follow the alert level, prepare masks | Leave the danger zone, cover nose and mouth | Clear ash from roofs, carefully
+| Typhoon | Check the wind signal, store water | Stay inside, away from windows | Avoid floodwater and wires
+| Storm surge | Know if your home is in reach | Leave early, before the wind | Watch for unsafe buildings
+| Landslide | Look for cracks and tilted trees | Get out of its path, to the side | Stay away from the slope
+## Typhoon wind signals (PAGASA)
+| Signal | Wind (km/h) | Expected within
+| 1 | 39 to 61 | 36 hours
+| 2 | 62 to 88 | 24 hours
+| 3 | 89 to 117 | 18 hours
+| 4 | 118 to 184 | 12 hours
+| 5 | 185 or more | 12 hours
+## Volcanic hazards
+| Hazard | What it is
+| Ashfall | Fine rock and glass. Heavy when wet
+| Pyroclastic flow | Hot gas and rock, too fast to outrun
+| Lahar | Volcanic mud, often after rain, even years later
+| Lava flow | Usually slow, but burns everything
+## The go bag
+Water, food that needs no cooking, medicine, flashlight, radio, batteries, power bank, whistle, copies of documents in plastic, cash, clothes and a mask.
+= risk ≈ hazard × exposure × vulnerability | Lower any one of them and the risk goes down.
+? A roof is 40 m² and wet ash lies 5 cm deep. Wet ash is about 1,500 kg/m³. How much weight is that?
+- Volume = 40 × 0.05 = 2 m³.
+- Mass = 2 × 1,500 = 3,000 kg, about the mass of two small cars.
+Q Is a strong quake on an empty island a disaster? | It is a hazard. With no people exposed, there is little or no disaster.
+Q You feel a strong quake at the beach. Should you wait for a siren? | No. The shaking is your warning.
+Q Why can lahars happen years after an eruption? | Loose ash stays on the slopes, and heavy rain moves it.
+L Map your risk | Paper, pencils and a hazard map from HazardHunterPH or your barangay | Draw your home, school and the streets between them. ; Mark rivers, slopes, posts, open areas and people who need help. ; Color what could happen where. ; Plan two ways out and walk them. | Place, Hazard, Who is there, What we can do | The best maps come from walking. Compare yours with the official one and tell your barangay what is missing.
+T Run a tabletop drill: every five minutes, hand out a new bulletin and let groups decide.
+T Have students weigh a go bag and argue over what to remove to get it to a weight a child can carry.
+M A stronger typhoon is not always the deadliest. Slow storms with heavy rain and storm surge can kill more people than wind.
+S u https://www.phivolcs.dost.gov.ph/ PHIVOLCS ; u https://www.pagasa.dost.gov.ph/learning-tools/tropical-cyclone-wind-signal PAGASA: Wind signals ; u https://www.undrr.org/terminology/disaster-risk UNDRR: Disaster risk
+@ ocean-currents-waves-tides-and-coasts | 11 | Earth and Space Science 2, Earth and Space Science 4 | Ocean currents, waves, tides and changing coasts
+A lost toy duck can cross an ocean. Thousands once did.
+& In 1992, a cargo of bath toys fell into the Pacific, and people found them for years on far shores. Scientists used them to check their maps of currents.
+## What moves the sea
+| Movement | Driven by
+| Surface currents | Wind, bent by Earth's spin (<b>Coriolis effect</b>)
+| Deep currents | Density: cold, salty water sinks
+| Waves | Wind
+| Tides | Gravity of the Moon, and less so the Sun
+| Upwelling | Wind moves surface water away and cold, rich water rises. Good fishing
+## Ocean zones
+| Zone | Depth | Light
+| Sunlight | 0 to 200 m | Enough for photosynthesis
+| Twilight | 200 to 1,000 m | Dim
+| Midnight | Below 1,000 m | None
+## Tides
+| Moon phase | Tide | Range
+| New and full | Spring | Large
+| Quarters | Neap | Small
+The Philippines has mixed tides: some days have two highs, others have one.
+## Coasts change
+| Worn away | Built up
+| Sea cliffs, caves, arches | Beaches, sandbars, spits
+Seawalls protect one spot but can take sand from the beach beside it. Mangroves, reefs and seagrass break waves for free.
+## Rip currents
+If one pulls you out, stay calm, float and swim along the shore, not straight back against it. Wave for help.
+= wave speed = wavelength ÷ period | Water in a wave mostly goes in circles. The energy travels, not the water.
+? Waves come every 8 seconds and are 96 m apart. How fast are they moving?
+- 96 ÷ 8 = 12 m/s, or about 43 km/h.
+Q High tide today is at 9:00 AM. About when is it tomorrow? | About 9:50 AM. The Moon has moved along its orbit.
+Q Why do deep currents sink near the poles? | Water there is cold, and ice leaves salt behind, so it is denser.
+Q Name two reasons a beach could be shrinking. | Sand taken by mining or blocked by walls, stronger waves, sinking land or rising sea level.
+L Two waters | A clear container, warm water, ice water, salt and two food colors | Fill the container with room temperature water and let it settle. ; Make cold, salty blue water and warm red water. ; Pour each slowly down opposite sides. ; Draw what happens. | Time, Blue goes, Red goes | The cold, salty water sinks and slides along the bottom. The warm water stays on top. That is how the deep ocean moves.
+T Give teams tide tables and moon dates for one month and have them find the pattern.
+T Build a beach in a tray, make waves with a ruler, and test a seawall against sticks that stand for mangroves.
+M Seasons and distance from the Sun do not cause tides. The Moon does most of the work.
+S u https://oceanservice.noaa.gov/education/tutorial_currents/welcome.html NOAA: Ocean currents ; u https://oceanservice.noaa.gov/education/tutorial_tides/welcome.html NOAA: Tides and water levels ; u https://oceanservice.noaa.gov/facts/ripcurrent.html NOAA: What is a rip current?
+@ atmosphere-winds-and-clouds | 9,11 | Earth and Space Science 4 | The atmosphere, winds and clouds
+The air above one square meter of ground weighs about 10 tonnes, like two elephants.
+& Air pushes about 101,000 newtons on each square meter. You don't feel it because the pressure inside you matches.
+## Layers of the atmosphere
+| Layer | Height (km) | Going up, it gets | What is there
+| Troposphere | 0 to about 12 | Colder | Weather, us
+| Stratosphere | To 50 | Warmer | Ozone layer
+| Mesosphere | To 85 | Colder | Meteors burn up
+| Thermosphere | To about 600 | Hotter | Auroras, Space Station
+| Exosphere | Beyond | | Fades into space
+## What air is made of
+Nitrogen 78%, oxygen 21%, argon 0.9%, carbon dioxide 0.04%, plus water vapor that changes from place to place.
+## Why wind blows
+The Sun heats land and sea unevenly. Warm air rises and leaves lower pressure. Air moves in from higher pressure, and Earth's spin bends its path.
+| Wind | When | From
+| Sea breeze | Day | Sea to land
+| Land breeze | Night | Land to sea
+| Amihan | About November to March | Northeast, cooler
+| Habagat | About June to September | Southwest, wet
+| Trade winds | All year, in the tropics | East
+## Clouds
+| Cloud | Looks like | Often means
+| Cirrus | Thin, high wisps | Change may be coming
+| Cumulus | Cotton | Fair
+| Stratus | Flat gray sheet | Drizzle
+| Cumulonimbus | Tall tower | Thunderstorm
+## Fronts and the ITCZ
+A <b>front</b> is where two air masses meet. The <b>intertropical convergence zone</b> is where trade winds meet, rise and bring rain.
+= relative humidity = vapor in the air ÷ most it can hold × 100% | Warm air can hold more. Cool it to the <b>dew point</b> and clouds or dew form.
+? The air has 18 g of water in each m³. At this temperature it can hold 24 g. What is the humidity?
+- 18 ÷ 24 = 0.75.
+- 75%. If the air cools, the same 18 g becomes 100% and water condenses.
+Q Why do rainy mountains often have a dry side? | Air rises and drops its rain on the windy side, then sinks and warms on the other.
+Q Why does an ice-cold glass "sweat"? | Air near it cools below its dew point, and water condenses.
+Q Is ozone good or bad? | High up, it blocks UV. Near the ground, it is pollution that hurts lungs.
+L Cloud in a bottle | A clear plastic bottle, a little warm water, a match | Put in the warm water and shake. ; An adult drops in a just-blown-out match for smoke, then closes the cap. ; Squeeze hard, then let go. ; Repeat and watch. | Action, What I see | A cloud forms when you let go. Air expands, cools and the vapor gathers on the smoke. Without smoke it is much weaker. | Only an adult should handle the match.
+T Keep a two-week weather log: sky, wind direction, temperature and rain. Then try to predict tomorrow.
+T Make a rain gauge from a straight bottle and compare the school's rain with PAGASA's.
+M Clouds are not water vapor. Vapor is invisible. Clouds are tiny drops or ice.
+S s 8-3-earths-atmosphere ; u https://www.noaa.gov/jetstream/atmosphere/layers-of-atmosphere NOAA JetStream: Layers of the atmosphere ; u https://www.pagasa.dost.gov.ph/information/climate-philippines PAGASA: Climate of the Philippines
+@ el-nino-and-la-nina | 9,11 | Earth and Space Science 4 | El Niño and La Niña
+A patch of warm water near South America can dry up a rice field in Iloilo.
+& In normal years, trade winds push warm water west toward us. Warm water means rising air and rain.
+& In <b>El Niño</b>, those winds weaken and the warm water spreads east. The rain follows it. In <b>La Niña</b>, the winds get stronger and pile up more warm water in the west.
+## Side by side
+| | Normal | El Niño | La Niña
+| Trade winds | Blow west | Weaker | Stronger
+| Warm water | West | Spreads east | Farther west
+| Central and east Pacific | Cool | Warmer | Cooler
+| The Philippines | Usual | Often drier, drought | Often wetter, floods
+Together they are called <b>ENSO</b>, the El Niño-Southern Oscillation. It comes back every 2 to 7 years and each one usually lasts 9 to 12 months, sometimes longer.
+## How scientists know
+They watch the sea temperature in one part of the Pacific, called Niño 3.4. When it is 0.5 °C or more above average for long enough, along with changes in the air, it may be El Niño. At 0.5 °C or more below, it may be La Niña.
+## What a community can do
+| For a dry spell | For a wet one
+| Store rainwater, fix leaks | Clear canals
+| Plant crops that need less water | Harvest early
+| Protect watersheds | Check slopes and evacuation routes
+= anomaly = measured − average | A plus sign means warmer than usual.
+? The average in Niño 3.4 is 27.0 °C. This month it is 28.4 °C. What is the anomaly?
+- 28.4 − 27.0 = +1.4 °C.
+- That passes the 0.5 °C mark, so if it lasts, it points to El Niño.
+Q What happens to fishing off Peru in El Niño? | It drops. Cold, nutrient-rich water stops rising, so there is less food for fish.
+Q Is El Niño a typhoon? | No. It is a change in sea temperature and wind over a whole ocean.
+Q Did climate change create El Niño? | No. It is natural and very old. How warming may change it is still being studied.
+L Pacific in a tray | A long clear tray, water, warm water with red color, and a straw or small fan | Fill the tray with cool water. "Asia" is at one end. ; Pour the red warm water gently on top. ; Blow steadily toward Asia. That is a normal year. ; Blow softer, then harder. | Wind, Where the red water is, Which year | The warm water piles up downwind. When you stop, it slides back, just as in El Niño.
+T Pull PAGASA rain data for your province in one El Niño year and one normal year and graph them.
+T Assign a farmer, a fisher, a mayor and a dam operator the same forecast. What will each do first?
+M El Niño does not mean "hot season." Our dry months come every year. El Niño makes some of them worse.
+S u https://oceanservice.noaa.gov/facts/ninonina.html NOAA: What are El Niño and La Niña? ; u https://www.climate.gov/enso NOAA Climate.gov: ENSO
+@ climate-change-causes-and-evidence | 9,11 | Earth and Space Science 4 | Climate change: causes, evidence and solutions
+The CO₂ from a jeepney ride today will still be warming someone in a hundred years.
+& <b>Weather</b> is today. <b>Climate</b> is the average over 30 years or more.
+& Sunlight warms the ground, and the ground gives off heat. <b>Greenhouse gases</b> hold some of that heat in. Without any, Earth would average about −18 °C. With too much, it warms.
+## The gases
+| Gas | Main human sources
+| Carbon dioxide | Coal, oil, gas, cement, clearing forest
+| Methane | Livestock, rice fields, landfills, gas leaks
+| Nitrous oxide | Fertilizer
+| Fluorinated gases | Cooling and industry
+## The evidence
+| Clue | What we see
+| Air temperature | Every year since 2015 is among the warmest on record
+| CO₂ | From about 280 ppm before factories to over 420 ppm
+| Ice | Glaciers and ice sheets are losing mass
+| Sea level | Up about 21 to 24 cm since 1880
+| Ocean | Warmer and more acidic
+## How do we know it is us?
+Carbon from fossil fuel has its own isotope mark, and that mark is growing in the air. The upper atmosphere is cooling while the lower part warms, which more sunlight would not do. The natural causes alone don't add up to what we measure.
+## What we can do
+| Cut the cause (mitigation) | Live with the change (adaptation)
+| Solar, wind, geothermal | Early warning systems
+| Better public transport | Crops that handle heat and salt
+| Protect and restore forests, mangroves | Homes and roads built for floods
+| Waste less food and power | Move out of danger zones
+= more greenhouse gas → more heat kept → higher temperature | It takes decades to centuries for much of the CO₂ to leave the air.
+? CO₂ rose from 280 to 420 ppm. What is the percent increase?
+- 420 − 280 = 140.
+- 140 ÷ 280 = 50%.
+Q One cold week in Baguio. Does it disprove warming? | No. That is weather. Climate is the long average.
+Q Does melting sea ice raise sea level much? | Very little, because it already floats. Ice on land does, and so does water expanding as it warms.
+Q Is the ozone hole the cause of global warming? | No. They are different problems, though a few gases are part of both.
+L Greenhouse in a jar | Two thermometers, two jars, plastic wrap and sunlight | Put a thermometer in each jar. Cover only one. ; Set both in the sun. ; Read both every 2 minutes for 20 minutes. ; Move them to the shade and keep reading. | Minute, Open (°C), Covered (°C) | The covered jar gets warmer. A real greenhouse traps warm air, while gases in the sky trap heat radiation, so this is a comparison and not the same process. | Do not leave the glass in the sun unattended.
+T Give groups real CO₂ and temperature data to graph, with no title, and have them tell the story.
+T Have students audit the school's lights, fans and waste, then present one change with its numbers.
+M "Climate always changes" is true, but past causes were different and mostly slower. The speed now is the problem.
+S u https://science.nasa.gov/climate-change/evidence/ NASA: Evidence ; u https://science.nasa.gov/climate-change/causes/ NASA: Causes ; u https://www.climate.gov/news-features/understanding-climate/climate-change-global-sea-level NOAA Climate.gov: Global sea level ; s 8-4-life-chemical-evolution-and-climate-change
+@ energy-and-mineral-resources | 11 | Earth and Space Science 1, Earth and Space Science 4 | Energy and mineral resources, and how we use them
+Steam from under Leyte lights homes far from Leyte.
+& The Philippines is among the largest producers of <b>geothermal</b> power in the world, because it sits on so many volcanoes.
+## Fossil fuels
+| Fuel | Formed from | Where
+| Coal | Swamp plants, buried and pressed | Peat → lignite → bituminous → anthracite
+| Oil and gas | Tiny sea life | Source rock, reservoir rock, and a seal on top
+They take millions of years to form, so they are <b>nonrenewable</b>.
+## Other energy
+| Source | Good | Hard part
+| Solar | Clean, price has dropped | Night, clouds, needs storage
+| Wind | Clean | Needs steady wind
+| Hydro | Steady, stores water | Floods land, blocks fish
+| Geothermal | Day and night | Only in some places
+| Biomass | Uses waste | Smoke, land use
+| Nuclear | Little CO₂, steady | Waste, cost, safety
+## Metals and mining
+An <b>ore</b> has enough metal to be worth mining. In the Philippines, the main ones are nickel, copper and gold.
+| Step | What happens | Risk
+| Explore | Map and drill | Disturbs land
+| Mine | Surface or underground | Forest loss, accidents
+| Process | Separate the metal | Waste called tailings, chemicals
+| Rehabilitate | Refill, replant, monitor | Often done badly or not at all
+## Using less
+Reduce first, then reuse, repair and recycle. Recycling aluminum saves about 95% of the energy needed to make it new.
+= metal = mass of ore × grade | A 0.5% grade means 5 kg of metal in each tonne.
+? A mine digs 2,000 tonnes of ore with 0.5% copper. How much copper is that?
+- 2,000 × 0.005 = 10 tonnes.
+- The other 1,990 tonnes is waste that must be stored safely.
+Q Why is geothermal limited to some places? | It needs hot rock and water close to the surface.
+Q Is wood renewable? | Only if trees grow back as fast as they are cut.
+Q A 100 W solar panel gets 4.5 hours of full sun. How much energy is that a day? | 450 watt-hours.
+L Cookie mining | One chocolate chip cookie each, toothpicks and graph paper | Trace the cookie on paper. That is your land. ; Mine the chips using only toothpicks for 5 minutes. ; Count your chips and the squares covered with crumbs. ; Put the land back as it was with only the picks. | Chips mined, Squares disturbed, Restored? | More chips usually means more damage, and nobody can fully put it back.
+T Hold a hearing on a proposed mine or power plant with real stakeholders played by students.
+T Build a solar cooker from a box and foil and compare the best temperature of each design.
+M Renewable does not mean no impact. Dams, panels and turbines all have costs. They are usually much lower for climate.
+S u https://www.eia.gov/energyexplained/ US EIA: Energy explained ; u https://www.usgs.gov/faqs/what-difference-between-a-rock-and-a-mineral USGS: Rocks and minerals
