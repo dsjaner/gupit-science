@@ -1,0 +1,100 @@
+@ Numbers and algebra
+M Which is the same as 35%? | 7/20 | 3/5 | 35/10 | 1/35
+M x⁵ · x³ = | x⁸ | x¹⁵ | 2x⁸ | x²
+M Which line is parallel to y = 3x − 1? | y = 3x + 7 | y = −3x − 1 | y = x/3 | y = 3
+M How many solutions does the system y = 2x + 1 and y = 2x − 4 have? | None | One | Two | Infinitely many
+M You multiply both sides of −2x < 8 by −1. What must you also do? | Flip the inequality sign | Square both sides | Add 1 | Nothing
+M What is the greatest common factor of 12x² and 18x? | 6x | 6x² | 3x | 36x²
+M The discriminant b² − 4ac is negative. The quadratic has | no real roots | one real root | two real roots | infinitely many roots
+P A jacket costs 1,200. It is 25% off, then another 10% off the new price. What do you pay? | 810 | 1200*.75*.9=810
+P Is 25% off plus 10% off the same as 35% off? Show it with a 1,000 item. | No. You pay 675, not 650. | 1000*.75*.9=675
+P Four painters finish a wall in 6 hours. How long would 3 painters take at the same speed? | 8 hours | 4*6/3=8
+P Simplify √72. | 6√2 | Math.sqrt(72)=6*Math.sqrt(2)
+P Find the slope of the line through (2, 5) and (6, 13). | 2 | (13-5)/(6-2)=2
+P Solve: 2x + y = 11 and x − y = 1. | x = 4, y = 3 | 2*4+3=11
+P Factor x² + 2x − 15. | (x + 5)(x − 3)
+P Solve 2x² − 5x − 3 = 0. | x = 3 or x = −1/2 | (5+Math.sqrt(25+24))/4=3
+P Solve 5 − 3x ≥ 14 and show it on a number line. | x ≤ −3. Closed dot at −3, shaded to the left.
+P A phone plan costs 150 a month plus 2 for each minute. Another costs 5 a minute with no monthly fee. When do they cost the same? | At 50 minutes, 250 each | 150+2*50=5*50
+W A friend says (x + 3)² = x² + 9. Prove them wrong with one number, then with a drawing. | With x = 1: 16 is not 10. A square with side x + 3 has two extra rectangles of 3x, so it is x² + 6x + 9.
+W Write a real situation that y = −4x + 20 could describe. Say what x, y, −4 and 20 mean. | Any that fits, such as a 20 liter tank that loses 4 liters every hour.
+@ Geometry
+M Two triangles have the same three angles. They must be | similar | congruent | right | isosceles
+M Which three lengths can make a right triangle? | 9, 12, 15 | 4, 5, 6 | 5, 10, 15 | 7, 8, 9
+M An angle inside a circle sits on a diameter, with its corner on the circle. How big is it? | 90° | 45° | 60° | 180°
+M You double the radius of a sphere. Its volume becomes | 8 times bigger | 2 times bigger | 4 times bigger | 6 times bigger
+M x²/25 + y²/9 = 1 is | an ellipse | a circle | a parabola | a hyperbola
+M In a right triangle, cos θ is | adjacent ÷ hypotenuse | opposite ÷ hypotenuse | opposite ÷ adjacent | hypotenuse ÷ adjacent
+M The angles of any triangle add up to | 180° | 90° | 270° | 360°
+P A 1.6 m student has a 2 m shadow. A tree has a 15 m shadow at the same time. How tall is the tree? | 12 m | 1.6/2*15=12
+P A ladder 5 m long stands 1.4 m from a wall. How high does it reach? | 4.8 m | Math.sqrt(25-1.4**2)=4.8
+P You stand 30 m from a tower and look up 40° to its top. Your eyes are 1.5 m high. How tall is it? (tan 40° = 0.839) | About 26.7 m | 30*.839+1.5=26.7
+P Two angles of a triangle are 47° and 68°. Find the third. | 65° | 180-47-68=65
+P Find the length of a 60° arc in a circle with radius 9 cm. | 3π, about 9.42 cm | 60/360*2*Math.PI*9=9.42
+P A central angle is 110°. What is the inscribed angle on the same arc? | 55° | 110/2=55
+P A cylinder has radius 7 cm and height 10 cm. Find its volume. | 490π, about 1,539 cm³ | Math.PI*49*10=1539.4
+P Which holds more: a cone with radius 6 and height 10, or a cylinder with radius 4 and height 8? | The cylinder: 128π against 120π | Math.PI*36*10/3=120*Math.PI
+P Find the center and radius of (x − 2)² + (y + 5)² = 49. | Center (2, −5), radius 7
+P Where is the focus of y = x²/8? | (0, 2) | 8/4=2
+W A pizza with a 12 inch diameter costs 300. One with 16 inches costs 450. Which is the better deal, and why is the answer surprising? | The 16 inch. It has 1.78 times the area for 1.5 times the price. We compare widths, but we eat area.
+W How could you measure the height of your school building without climbing it? Give two ways. | Shadows and similar triangles, or an angle and tangent. A phone timer and a dropped ball also works.
+@ Functions
+M Which is NOT a function of x? | x = y² | y = x² | y = 5 | y = 2x + 1
+M f(x) = 3x − 6. What is f⁻¹(x)? | (x + 6)/3 | (x − 6)/3 | 6 − 3x | 1/(3x − 6)
+M Where is the vertical asymptote of y = 5/(x − 4)? | x = 4 | y = 4 | x = 0 | y = 5
+M log₂ 32 = | 5 | 16 | 6 | 64
+M Money that doubles every 10 years grows | exponentially | linearly | like a parabola | not at all
+M 3, 6, 12, 24, … is | geometric | arithmetic | neither | both
+M The limit of (x² − 9)/(x − 3) as x goes to 3 is | 6 | 0 | 3 | It does not exist
+P f(x) = x² + 1 and g(x) = 2x. Find f(g(3)) and g(f(3)). | 37 and 20 | 6*6+1=37
+P Solve 3ˣ = 81. | x = 4 | 3**4=81
+P Solve log x + log 5 = 2 (base 10). | x = 20 | 20*5=100
+P You put 10,000 in a bank at 5% a year, compounded yearly. How much after 3 years? | 11,576.25 | 10000*1.05**3=11576.25
+P About how many years does money take to double at 6%? Use the rule of 72. | About 12 years | 72/6=12
+P Find the 20th term of 5, 8, 11, 14, … | 62 | 5+19*3=62
+P Add all the whole numbers from 1 to 100. | 5,050 | 100*101/2=5050
+P Find the sum of 8 + 4 + 2 + 1 + … forever. | 16 | 8/(1-.5)=16
+P Find the coefficient of x³ in (x + 2)⁵. | 40 | 10*4=40
+P f(x) = x². Find the average rate of change from x = 1 to x = 4, then the slope at x = 4. | 5 and 8 | (16-1)/3=5
+W You can take 10,000 today, or 1 today that doubles every day for 30 days. Which one, and why? | The doubling. On day 30 it is 2²⁹, about 537 million.
+W Sketch a graph of how full the school canteen is from 6 AM to 6 PM. Is it a function? Where is it increasing fastest? | Any sensible sketch. It is a function, since each time has one number. It climbs fastest just when recess starts.
+@ Trigonometry and matrices
+M 180° in radians is | π | 2π | π/2 | 1
+M The largest value of 4 sin x is | 4 | 1 | 8 | There is none
+M sin²x + cos²x = | 1 | 0 | tan²x | 2
+M i² = | −1 | 1 | i | −i
+M You can multiply a 2 × 3 matrix by a | 3 × 4 matrix | 2 × 3 matrix | 2 × 2 matrix | 4 × 3 matrix
+M A matrix with determinant 0 has | no inverse | two inverses | only zeros in it | no rows
+M In which quadrant are sine and cosine both negative? | III | I | II | IV
+P Change 225° to radians. | 5π/4 | 225/180=1.25
+P Find the exact value of sin 150°. | 1/2 | Math.sin(150*Math.PI/180)=.5
+P Find the amplitude and period of y = 3 cos(4x). | Amplitude 3, period π/2 | 2*Math.PI/4=Math.PI/2
+P Solve 2 sin x = 1 for 0° ≤ x < 360°. | 30° and 150° | 2*Math.sin(Math.PI/6)=1
+P Use a sum formula to find the exact value of sin 75°. | (√6 + √2)/4 | Math.sin(75*Math.PI/180)=(Math.sqrt(6)+Math.sqrt(2))/4
+P Multiply (2 + 3i)(1 − i). | 5 + i | 2+3=5
+P Find the size of 3 + 4i and its angle. | 5, at about 53.1° | Math.atan(4/3)*180/Math.PI=53.1
+P Find the determinant of [4 2; 3 5], where the semicolon starts a new row. | 14 | 4*5-2*3=14
+P Multiply [1 2; 3 4] by [5; 6]. | [17; 39] | 3*5+4*6=39
+P Solve with a matrix or Cramer's rule: 2x + 3y = 13 and x − y = −1. | x = 2, y = 3 | 2*2+3*3=13
+W High tide comes about every 12.4 hours. Explain how you would build a sine or cosine function for the tide at your nearest coast. | Middle line from the average height, amplitude from half the range, 2π ÷ 12.4 inside, and a shift to match the first high tide.
+W Why is a radian a natural way to measure an angle, and a degree is not? | A radian comes from the circle itself, arc divided by radius. 360 was a human choice.
+@ Statistics and probability
+M Salaries in a company are 15k, 16k, 17k, 18k and 500k. Which number describes a typical worker best? | The median | The mean | The range | The largest
+M You flip a fair coin and get 5 heads in a row. The chance that the next is heads is | 1/2 | 1/64 | less than 1/2 | more than 1/2
+M The order matters in a | permutation | combination | mean | sample
+M In a normal curve, about how much is within 2 standard deviations? | 95% | 50% | 68% | 100%
+M A correlation of −0.9 means | one goes up as the other goes down, strongly | there is no link | one causes the other | a mistake in the data
+M A p-value of 0.03 is the chance of | data this extreme, if nothing is really going on | the idea being false | the idea being true | making a mistake
+M P(A) = 0.3. The chance that A does not happen is | 0.7 | 0.3 | 1.3 | 0
+P Find the mean and median of 4, 8, 6, 5, 3, 10. | Mean 6, median 5.5 | (4+8+6+5+3+10)/6=6
+P How many ways can 5 people stand in a line? | 120 | 5*4*3*2*1=120
+P How many groups of 3 can you choose from 10 students? | 120 | 10*9*8/6=120
+P How many 4-digit PINs have no repeated digit? | 5,040 | 10*9*8*7=5040
+P You roll two dice. What is the chance of a total of 7? | 1/6 | 6/36=1/6
+P A bag has 4 red and 6 blue marbles. You take 2 without putting any back. What is the chance both are red? | 2/15, about 13% | 4/10*3/9=2/15
+P Test scores have mean 70 and standard deviation 8. What is the z-score of 86? | 2 | (86-70)/8=2
+P In that same test, about what percent of students scored between 62 and 78? | About 68%
+P Find the standard deviation of 2, 4, 6, 8 (whole population). | √5, about 2.24 | Math.sqrt((9+1+1+9)/4)=2.236
+P A fair die is rolled once. You win 60 on a six and lose 15 on anything else. What do you win on average? | You lose 2.50 a roll | (60-5*15)/6=-2.5
+W Ice cream sales and drownings go up together. Does ice cream cause drowning? What is going on? | No. Hot weather raises both. That is a hidden third cause.
+W A shampoo ad says "9 out of 10 users agree." List three questions you would ask before believing it. | How many people, how they were chosen, what exactly they were asked, and who paid for it.

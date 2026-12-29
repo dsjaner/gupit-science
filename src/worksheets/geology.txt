@@ -1,0 +1,60 @@
+@ Rocks and the land
+M Granite has big crystals because it | cooled slowly underground | cooled fast in the air | is very old | formed in water
+M Limestone that was heated and pressed becomes | marble | granite | sandstone | basalt
+M Which mineral scratches glass? | Quartz | Talc | Gypsum | Calcite
+M Roots splitting a rock is | physical weathering | chemical weathering | erosion | deposition
+M In undisturbed layers, the oldest is | at the bottom | on top | in the middle | the thickest
+M A river drops its sand when it | slows down | speeds up | gets colder | gets deeper
+M Which soil layer is richest in dead plants? | The topsoil | The bedrock | The subsoil | The parent rock
+P A mineral has a mass of 52 g and a volume of 20 cm³. Find its density. Could it be quartz (2.65)? | 2.6 g/cm³, so it could be | 52/20=2.6
+P A rock has 1/8 of its uranium-235 left. Half-life is 704 million years. How old is it? | About 2.1 billion years | 3*704=2112
+P Mud settles at 2 mm a year. How long does it take to build 10 m? | 5,000 years | 10000/2=5000
+P A cliff wears back 0.3 m a year. A house is 24 m from the edge. How many years are left at this rate? | 80 years | 24/.3=80
+P A dike of basalt cuts across layers of sandstone. Which is younger? | The dike
+P Which came first: dinosaurs, fish, humans, flowers? Put them in order. | Fish, dinosaurs, flowers, humans
+P Name the rock group: sandstone, basalt, slate, coal, pumice. | Sedimentary, igneous, metamorphic, sedimentary, igneous
+P A white stone fizzes with vinegar or weak acid. Which mineral is probably in it? | Calcite
+P A gold mine moves 1,000,000 g of rock to get 5 g of gold. What percent of the rock is gold? | 0.0005% | 5/1000000*100=.0005
+P Water sinks well through sand and slowly through clay. Which one makes a better well, and which one a better pond floor? | Sand for the well, clay for the pond
+W Pick up a stone near your house. Describe it, and tell the story of how it got there. | Good answers use color, grain size, layers and shape, and name a way it traveled.
+W A town wants a new quarry. Who gains, who loses, and what would you measure first? | Jobs and building materials against dust, water, land and slopes. Measure water, air and slope before digging.
+@ Inside Earth
+M Which layer is liquid? | Outer core | Inner core | Mantle | Crust
+M Which waves can't pass through liquid? | S waves | P waves | Sound waves | Surface waves
+M Two plates slide past each other at a | transform boundary | divergent boundary | convergent boundary | hot spot
+M A trench forms where | one plate sinks under another | plates move apart | a plate stands still | a river meets the sea
+M Magma that explodes the most is | thick and full of gas | thin and runny | cold | made of iron
+M The point on the ground right above where the quake starts is the | epicenter | focus | fault | crater
+M Magnitude measures | the size of the earthquake | the damage in one town | how deep it is | how long it lasts
+P Two places move apart 5 cm a year. How far do they move in 1 million years? | 50 km | 5*1000000/100000=50
+P Hawaii's plate moves 7 cm a year. An old island is 350 km from the hot spot. About how old is it? | 5 million years | 35000000/7=5000000
+P How much more energy does a magnitude 7 have than a magnitude 5? (About 32 times for each step) | About 1,000 times | 32*32=1024
+P P waves go 6 km/s and S waves 3.5 km/s. How far apart do they arrive at a town 84 km away? | 10 s | 84/3.5-84/6=10
+P With the same speeds, the gap is 20 s. How far is the earthquake? | 168 km | 20/(1/3.5-1/6)=168
+P How many stations do you need to find an epicenter, and why? | Three. Each gives a circle, and three circles meet at one point.
+P The crust gets hotter by about 25 °C per km. The surface is 25 °C. How hot is it 4 km down? | 125 °C | 25+4*25=125
+P A mudflow moves at 10 m/s. How long does it take to reach a town 18 km away? | 30 minutes | 18000/10/60=30
+P The same fossil lizard is found in Africa and South America. What does it suggest? | The two were once joined
+P Name three signs that a volcano may erupt. | For example more small quakes, swelling ground, more gas
+W You feel strong shaking on the beach. Write what you do in the next 10 minutes. | Drop, cover and hold during the shaking, then go to high ground right away, without waiting for a warning. Stay there until officials say it is safe.
+W People still farm on the slopes of volcanoes. Why, and what would make it safer? | The soil is rich and it is home. Hazard maps, alerts, practiced routes and good roads help.
+@ Air, ocean and climate
+M Weather happens mostly in the | troposphere | stratosphere | mesosphere | thermosphere
+M Seasons are caused by | Earth's tilt | distance from the Sun | the Moon | clouds
+M Warm air rises because it is | less dense | heavier | drier | cleaner
+M The Coriolis effect makes winds in the Northern Hemisphere turn | right | left | up | nowhere
+M During El Niño, the eastern Pacific is | warmer than usual | colder than usual | frozen | saltier
+M A tropical cyclone gets its energy from | warm ocean water | cold air | the Moon | mountains
+M Which gas makes up most of the air? | Nitrogen | Oxygen | Carbon dioxide | Argon
+P Air at 30 °C can hold 30 g/m³ of vapor. It has 24 g/m³. Find the relative humidity. | 80% | 24/30*100=80
+P Air cools 6.5 °C per km. The coast is 30 °C. How warm is a town at 1,500 m? | About 20 °C | 30-1.5*6.5=20.25
+P Thunder comes 9 s after lightning. How far is the storm? (Sound: 340 m/s) | About 3 km | 9*340=3060
+P Rain of 50 mm falls on a 60 m² roof. How many liters can you collect? | 3,000 L | 60*50=3000
+P Sea level rises 4 mm a year. How much is that in 50 years? | 20 cm | 4*50/10=20
+P Carbon dioxide was about 280 ppm before factories and about 420 ppm in the early 2020s. Find the percent rise. | 50% | 140/280*100=50
+P A sonar sound comes back in 4 s. How deep is the sea? (1,500 m/s) | 3,000 m | 4*1500/2=3000
+P Seawater has 35 g of salt per kg. How much salt is in 20 kg? | 700 g | 35*20=700
+P It is summer in Canada. What season is it in Australia? | Winter
+P Which side of a mountain is wetter, the side facing the wind or the other? Why? | The side facing the wind. Air rises there, cools, and drops its rain.
+W One cold week doesn't cancel global warming. Explain it to a neighbor. | Weather is a few days in one place. Climate is the average of many years, over large areas.
+W Your school has three days before a storm arrives. Make a list for the class. | Follow official news, store water and food, charge phones and lights, know the evacuation place, secure loose things, help neighbors.

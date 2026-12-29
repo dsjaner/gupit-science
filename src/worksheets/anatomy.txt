@@ -1,0 +1,80 @@
+@ Structure and movement
+M Which is the correct order, small to big? | Cell, tissue, organ, system | Tissue, cell, organ, system | Organ, tissue, cell, system | Cell, organ, tissue, system
+M Which joint can turn in almost every direction? | Shoulder | Elbow | Knee | Finger
+M Muscles can only | pull | push | push and pull | stretch by themselves
+M Red blood cells are made in | bone marrow | muscle | skin | the heart
+M A tendon joins | muscle to bone | bone to bone | skin to muscle | nerve to muscle
+M Which muscle works without you thinking about it? | Heart | Biceps | Thigh | Tongue
+M The outer layer of skin is the | epidermis | dermis | fat layer | tendon
+P Your biceps shortens. What does your elbow do, and what does your triceps do? | The elbow bends, and the triceps relaxes and lengthens
+P A newborn has about 270 bones and an adult has 206. How many were joined together, and give an example. | About 64 fewer bones. The skull bones fuse. | 270-206=64
+P Name the two proteins that slide past each other when a muscle shortens. | Actin and myosin
+P Which mineral makes bones hard? | Calcium (with phosphate)
+P Is the elbow above or below the wrist? Use the anatomy word. | Above it, or proximal
+P Name the four basic kinds of tissue. | Epithelial, connective, muscle, nervous
+P The skin of a 60 kg adult is about 15% of body weight. How heavy is it? | About 9 kg | 60*.15=9
+P Name three jobs of the skin. | For example protection, temperature control, touch
+P You hold a 2 kg bag with your elbow at a right angle. The hand is 30 cm from the elbow and the biceps pulls 4 cm from it. How big is the pull, compared with the bag? (Leave out the arm's own weight.) | 7.5 times the weight of the bag, about 147 N | 2*9.8*30/4=147
+P Astronauts lose bone in space. Give the reason. | Their bones carry almost no weight, and bone that isn't loaded breaks down faster than it is built
+W A classmate says bones are dead, like sticks. Give two facts that show they are alive. | They have blood vessels and cells, they heal, they grow, and they make blood cells.
+W Why do you warm up before a basketball game? Try to answer with muscles, joints and blood. | More blood reaches the muscles, they get warmer and move more easily, and the joints move more freely.
+@ Control
+M The gap between two neurons is a | synapse | axon | dendrite | reflex
+M Which part of the brain keeps your balance? | Cerebellum | Cerebrum | Brain stem | Optic nerve
+M Hormones travel in the | blood | nerves | lungs | bones
+M Insulin | lowers blood sugar | raises blood sugar | makes you grow tall | wakes you up
+M Which part of the eye changes the size of the pupil? | Iris | Lens | Retina | Cornea
+M The hearing organ shaped like a snail is the | cochlea | eardrum | hammer | ear canal
+M Sweating when you are hot is an example of | negative feedback | positive feedback | a hormone | digestion
+P Put in order: spinal cord, muscle, skin receptor, motor neuron, sensory neuron. | Receptor, sensory neuron, spinal cord, motor neuron, muscle
+P A signal moves at 100 m/s. How long does it take to go 1 m from your toe to your spine? | 0.01 s | 1/100=.01
+P You catch a falling ruler after 20 cm. Find your reaction time. (t = √(2d ÷ g), g = 9.8 m/s²) | About 0.20 s | Math.sqrt(2*.2/9.8)=.202
+P A fast bus moves at 25 m/s. How far does it go in 0.7 s, before the driver even brakes? | 17.5 m | 25*.7=17.5
+P You skip lunch. Which hormone raises your blood sugar, and which organ makes it? | Glucagon, from the pancreas
+P Name the two kinds of light cells in the retina and their jobs. | Rods for dim light, cones for color
+P Type 1 or type 2: the body makes almost no insulin. | Type 1
+P Which gland controls many others and is as small as a pea? | The pituitary
+P Is childbirth, where contractions make stronger contractions, negative or positive feedback? | Positive
+P Why does food taste bland when you have a cold? | Most of flavor is smell, and your nose is blocked
+W Nerves and hormones both carry messages. Which is like a phone call and which is like a letter to everyone in town? | A nerve is the call, fast and to one place. A hormone is the letter, slower, sent everywhere, and it lasts longer.
+W Design an experiment to find out if phone use slows reaction time. What stays the same? | Same people, same ruler, same hand, several tries each, with and without the phone, in mixed order.
+@ Transport and exchange
+M Blood leaving the right side of the heart goes to the | lungs | brain | legs | stomach
+M Which vessels let food and oxygen pass into tissue? | Capillaries | Arteries | Veins | Valves
+M Oxygen in the blood is carried mostly by | hemoglobin | plasma | platelets | white cells
+M Most food is absorbed in the | small intestine | stomach | large intestine | esophagus
+M The working unit of the kidney is the | nephron | neuron | alveolus | villus
+M When you breathe in, the diaphragm | moves down | moves up | stays still | closes
+M Bile helps digest | fat | protein | starch | water
+P A heart beats 70 times a minute and pumps 70 mL each time. Find the liters per minute. | 4.9 L/min | 70*70/1000=4.9
+P At 70 beats a minute, how many beats is that in a day? | 100,800 | 70*60*24=100800
+P You breathe 15 times a minute, 0.5 L each. How many liters is that in an hour? | 450 L | 15*.5*60=450
+P Put in order: left ventricle, lungs, right atrium, body, right ventricle, left atrium. Start with the body. | Body, right atrium, right ventricle, lungs, left atrium, left ventricle
+P Kidneys filter 180 L a day and make 1.5 L of urine. What percent goes back to the blood? | About 99.2% | (180-1.5)/180*100=99.17
+P A person can donate to and receive from people of the same blood type. Which type can also receive red cells from all types? | AB positive
+P Put in order: stomach, mouth, small intestine, esophagus, large intestine. | Mouth, esophagus, stomach, small intestine, large intestine
+P A snack has 10 g of fat, 20 g of carbohydrates and 5 g of protein. Find its kilocalories. (9, 4 and 4 per gram) | 190 kcal | 90+80+20=190
+P Blood pressure is 120/80. What does each number mean? | 120 when the heart squeezes, 80 when it rests between beats, in mmHg
+P Why do the lungs have hundreds of millions of tiny sacs and not two big bags? | Many small sacs give far more surface for gases to cross
+W Trace a grain of rice from your mouth to a muscle in your leg. | Mouth, stomach, small intestine, broken down to glucose, into the blood, through the liver and heart, to the muscle.
+W Your pulse goes up on the stairs. List everything your body is trying to do at that moment. | Bring more oxygen and glucose to muscles, carry away carbon dioxide and heat.
+@ Defense and reproduction
+M Which makes antibodies? | B cells | Red blood cells | Platelets | Nerve cells
+M A vaccine works by | training the immune system | killing germs already in you | replacing blood | lowering fever
+M The first line of defense is the | skin | antibody | lymph node | fever
+M Fertilization usually happens in the | fallopian tube | uterus | ovary | vagina
+M Sperm are made in the | testes | prostate | bladder | penis
+M The placenta | passes food and oxygen to the baby | mixes the two bloods | makes eggs | protects from every virus
+M An allergy is | the immune system reacting to something harmless | an infection | a missing organ | a kind of vaccine
+P A cycle is 28 days. Ovulation comes about 14 days before the next period. On what day is it? | About day 14 | 28-14=14
+P For a 35-day cycle, about what day is ovulation? | About day 21 | 35-14=21
+P If one sick person infects 5 others and 80% of people are immune, about how many will one case infect? | 1 | 5*.2=1
+P Put in order: embryo, zygote, fetus, baby. | Zygote, embryo, fetus, baby
+P Pregnancy lasts about 40 weeks from the last period. How many days is that? | 280 | 40*7=280
+P Name two things that happen in inflammation, and why each helps. | For example, more blood brings white cells, and swelling brings fluid and proteins
+P Why don't you usually get chickenpox twice? | Memory cells answer faster the second time
+P Which cells are destroyed by HIV? | Helper T cells
+P Flu is caused by a virus. Will antibiotics help? | No. They act on bacteria.
+P Which hormone jumps just before ovulation? | LH, luteinizing hormone
+W Someone online says vaccines give you the disease. What would you check before sharing the post? | What the vaccine contains, who is speaking, what health agencies and studies say, and whether the post gives a source.
+W Why does your body heat up when you are sick, if a fever feels so bad? | A mild fever helps immune cells work and slows some germs. A very high or long fever needs a health worker.

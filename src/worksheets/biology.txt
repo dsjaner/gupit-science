@@ -1,0 +1,120 @@
+@ Cells
+M Which part makes most of the cell's ATP? | Mitochondrion | Nucleus | Golgi | Ribosome
+M Which one has no nucleus? | A bacterium | An onion cell | A muscle cell | A yeast cell
+M Ribosomes build | proteins | DNA | fats | sugar
+M A cell shrinks in salt water. The salt water is | hypertonic | hypotonic | isotonic | sterile
+M In metaphase, chromosomes | line up in the middle | pull apart | disappear | copy themselves
+M Meiosis makes | 4 different cells with half the chromosomes | 2 identical cells | 4 identical cells | 2 cells with half the chromosomes
+M Which is found in plant cells but not in yours? | Cell wall | Membrane | Ribosome | Nucleus
+P Trace a protein from the place it is made to the outside of the cell. | Rough ER, vesicle, Golgi, vesicle, membrane
+P A human body cell has 46 chromosomes. How many are in each cell after mitosis? After meiosis? | 46 and 23 | 46/2=23
+P A cell divides every 20 minutes. How many cells come from one after 2 hours? | 64 | 2**6=64
+P A potato strip weighs 12.0 g. After an hour in water it weighs 13.2 g. Find the percent change and say what happened. | +10%. Water went in by osmosis. | 1.2/12*100=10
+P A cell looks 4 cm wide in a picture magnified 400 times. How wide is it really? | 0.1 mm, or 100 μm | 40/400=.1
+P A cube-shaped cell is 1 mm wide, another is 2 mm. Compare surface ÷ volume. | 6 and 3. The bigger one has half as much. | 24/8=3
+P Match: lysosome, chloroplast, Golgi with ships, breaks down, makes sugar. | Lysosome breaks down, chloroplast makes sugar, Golgi ships
+P Name the process: glucose enters through a protein, from more to less. | Facilitated diffusion
+P In which stage does DNA get copied? | S phase, before mitosis starts
+P How many different gametes can come from 3 pairs of chromosomes, with no crossing over? | 8 | 2**3=8
+W Compare a cell to your town. What would be the city hall, the power plant, the post office and the walls? | Nucleus, mitochondria, Golgi, membrane. Any fair match with a reason works.
+W Why are you made of trillions of small cells and not one giant one? | A big cell has too little surface for its insides, so food and oxygen could not get in fast enough.
+@ Molecules and energy
+M Enzymes are mostly | proteins | fats | sugars | salts
+M Which holds energy for the long term in animals? | Fat | DNA | Water | Vitamins
+M Photosynthesis takes in | carbon dioxide and water | oxygen and sugar | sugar and water | only light
+M The Calvin cycle happens in the | stroma | thylakoid | nucleus | mitochondrion
+M Most ATP in respiration comes from | the electron transport chain | glycolysis | the Krebs cycle | fermentation
+M With no oxygen, yeast makes | alcohol and carbon dioxide | lactic acid | oxygen | starch
+M High heat stops an enzyme because it | changes its shape | uses it up | makes it colder | turns it to sugar
+P Write the overall equation for cellular respiration. | C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy
+P Balance the atoms of oxygen on both sides of that equation. | 18 on each side | 6+12=12+6
+P Name the building block of: protein, starch, DNA. | Amino acid, glucose, nucleotide
+P Glucose can give about 32 ATP with oxygen and 2 without. How many times more is that? | 16 times | 32/2=16
+P An enzyme works at a rate of 5 at 20 °C, 20 at 37 °C and 1 at 60 °C. What happened at 60 °C? | It lost its shape, or denatured
+P Where do the oxygen atoms you breathe come from: water or carbon dioxide? | Water, split in the light reactions
+P A plant in the dark: does it still respire? | Yes. All its living cells need ATP all the time.
+P How many turns of the Calvin cycle fix enough carbon for one glucose? | 6 | 6*1=6
+P Why do your muscles burn when you sprint? Name the pathway. | They need energy faster than oxygen arrives, so they use lactic acid fermentation too. The burn has more than one cause.
+P Which gives more energy per gram, fat (9 kcal) or sugar (4 kcal)? How much from 10 g of each? | Fat: 90 kcal against 40 kcal | 10*9=90
+W A tree weighs tons, but it did not eat soil. Where did its mass come from? | Mostly from carbon dioxide in the air, plus water.
+W Rice slowly tastes sweet if you keep chewing it. Explain. | An enzyme in saliva, amylase, breaks starch into sugar.
+@ Genetics
+M Two parents are both Aa. The chance of an aa child is | 25% | 0% | 50% | 75%
+M Which pairs with adenine in DNA? | Thymine | Guanine | Cytosine | Uracil
+M mRNA is read three bases at a time. Each group is a | codon | gene | chromosome | nucleus
+M A person with blood type O can donate red cells to | everyone, if Rh negative | only type O | only type A | no one
+M Pink flowers from red and white parents show | incomplete dominance | codominance | a mutation | linkage
+M A mutation is | a change in DNA | always harmful | always inherited | a kind of cell
+M A father passes his Y chromosome to | his sons | his daughters | all his children | half his sons
+P DNA reads TAC GGA CTT. Write the mRNA. | AUG CCU GAA
+P How many amino acids does an mRNA of 300 coding bases make? | 100, before counting the stop | 300/3=100
+P Cross Bb × bb. What part of the children show the dominant trait? | 1/2 | 2/4=.5
+P Cross AaBb × AaBb. What part shows both recessive traits? | 1/16 | .25*.25=1/16
+P Parents have blood types AB and O. What types can their children have? | A or B
+P A carrier mother and an unaffected father have a son. What is the chance he is color-blind? (X-linked recessive) | 1/2
+P DNA is 30% adenine. How much is guanine? | 20% | (100-60)/2=20
+P Out of 400 peas, about how many should be wrinkled from Rr × Rr? | 100 | 400/4=100
+P One base is deleted from a gene. Why can that be worse than swapping one? | Every codon after it shifts, so all the amino acids after it can change
+P Insulin is made by bacteria. Name the steps in order. | Cut out the human gene, join it to a plasmid, put it in bacteria, grow them, collect the insulin
+W Identical twins have the same DNA, but one is taller. How can that be? | Food, illness and chance act on the same genes. Traits come from genes and surroundings together.
+W Should parents be allowed to choose their baby's traits? Give one argument for and one against. | Any respectful answer with reasons, such as preventing disease against fairness and unknown risks.
+@ Plants
+M Water moves up a plant in the | xylem | phloem | stomata | cortex
+M Sugar moves in the | phloem | xylem | root hairs | guard cells
+M Gases go in and out of a leaf through | stomata | veins | petals | roots
+M Pollen is made in the | anther | stigma | ovary | sepal
+M After fertilization, the ovary becomes the | fruit | seed | petal | root
+M A flower that is small, green and has no smell is probably pollinated by | wind | bees | birds | bats
+M Roots grow down because of | gravitropism | phototropism | osmosis | pollination
+P A leaf has 24 stomata in 0.2 mm². How many are there in 1 mm²? | 120 | 24/.2=120
+P Name the male and female parts of a flower. | Stamen (anther and filament), pistil (stigma, style, ovary)
+P A mango has one big seed. How many ovules were fertilized? | One
+P Put in order: germination, pollination, seed spread, fertilization. | Pollination, fertilization, seed spread, germination
+P A plant wilts at noon and recovers at night. Why? | It lost water faster than the roots could replace it. At night the stomata mostly close.
+P 50 seeds are planted and 42 sprout. Find the germination rate. | 84% | 42/50*100=84
+P Is a tomato a fruit? Use the science meaning. | Yes. It grows from the ovary and holds seeds.
+P How do coconuts, dandelions and guavas spread their seeds? | Water, wind, animals that eat them
+P A potted plant leans toward the window. Name the response and the hormone. | Phototropism, auxin
+P What would happen if you removed a ring of bark all around a tree? | The phloem is cut, sugar can't reach the roots, and the tree slowly dies
+W Design a flower that only bats would visit. Describe its color, smell, shape and opening time. | Pale, strong smell, wide and sturdy, opens at night, with lots of nectar.
+W Farmers worry when bees disappear. Which foods in your lunch needed a pollinator? | Many fruits and vegetables did. Rice and corn are pollinated by wind or by themselves.
+@ Evolution and the variety of life
+M Natural selection acts on | traits that differ and can be inherited | what an animal wants | muscles built by exercise | only strong animals
+M Which is the best evidence that whales had land ancestors? | Tiny hip bones | Their size | Their song | Their diet
+M Two populations can no longer have fertile young together. They are | different species | different genders | extinct | the same species
+M The wing of a bat and the arm of a human are | homologous | analogous | identical | unrelated
+M Which is the correct way to write our species name? | Homo sapiens | homo Sapiens | HOMO SAPIENS | Homo Sapiens
+M Antibiotics do not work on | viruses | bacteria | any infection | wounds
+M Mushrooms belong to the | fungi | plants | animals | bacteria
+P In a population, 36% of people show a recessive trait. Find q and p. | q = 0.6, p = 0.4 | .6**2=.36
+P In that population, what percent are carriers? | 48% | 2*.4*.6*100=48
+P Put in order from biggest to smallest group: genus, kingdom, species, family, class. | Kingdom, class, family, genus, species
+P 1,000 bacteria meet an antibiotic and 2 survive. They double every 30 minutes. How many are there after 5 hours? | 2,048, all of them resistant | 2*2**10=2048
+P Name the four things needed for natural selection. | Variation, inheritance, more young than can survive, and a difference in who survives and breeds
+P Snails on brown sand are mostly brown. What would happen if the sand turned white over many years? | Birds would catch more brown ones, so white snails would become common
+P Is a virus alive? Give one reason for each side. | It has genes and evolves, but it can't make anything without a cell
+P Which two are closest relatives: shark, dolphin, bat? | Dolphin and bat. Both are mammals.
+P Name one useful thing done by bacteria, by fungi and by protists. | For example yogurt, bread, and making oxygen in the sea
+P Birds were blown to an island 1 million years ago and now look different from the mainland ones. Name the process. | Speciation by isolation, or allopatric speciation
+W Your cousin says "If we came from monkeys, why are there still monkeys?" Answer kindly. | We did not come from today's monkeys. We share an ancestor, the way you and your cousin share a grandmother.
+W Pick an animal near your home. Name one trait and tell the story of how natural selection could have shaped it. | A good story names variation, a pressure, who survived, and what was passed on.
+@ Ecology
+M Energy enters most food webs through | plants and algae | the top predator | bacteria | the soil
+M About how much energy passes to the next level? | 10% | 50% | 90% | 100%
+M A clownfish and an anemone both benefit. This is | mutualism | parasitism | predation | competition
+M Which one breaks down dead things? | A fungus | A hawk | Grass | A deer
+M The largest population a place can support is its | carrying capacity | biomass | niche | habitat
+M Burning coal adds carbon to the air as | carbon dioxide | carbon monoxide only | oxygen | methane only
+M Bacteria turn nitrogen gas into a form plants can use. This is | nitrogen fixation | respiration | evaporation | photosynthesis
+P Grass holds 20,000 kcal. About how much reaches a hawk that eats snakes that eat mice that eat the grass? | 20 kcal | 20000*.1**3=20
+P Draw a food chain with four links from a rice field. | For example rice, insect, frog, snake
+P You mark 50 fish. Later you catch 60 and 12 have marks. How many fish are there? | 250 | 50*60/12=250
+P A population of 200 has 30 births and 10 deaths in a year. Find the growth rate. | 10% | 20/200*100=10
+P Fertilizer runs into a lake. Put in order: fish die, algae bloom, oxygen drops, bacteria feed on dead algae. | Algae bloom, bacteria feed, oxygen drops, fish die
+P All the snakes in a field are killed. What happens to the rats, then to the rice? | More rats, then less rice
+P A mangrove area shrinks from 400 to 340 hectares. Find the percent lost. | 15% | 60/400*100=15
+P Which is a parasite: a tick, a bee, a lion, an earthworm? | The tick
+P Name two ways carbon leaves the air. | Photosynthesis and dissolving in the ocean
+P Poison gets stronger at each step of a food chain. Name this, and say who is hit worst. | Biomagnification. The top predators.
+W A hotel wants to clear a mangrove forest. Write three questions you would ask before you decide. | For example, who fishes there, what protects the coast from storms, and what the jobs are worth compared with what is lost.
+W Why are there fewer eagles than grasshoppers? Answer with energy, not with size. | Energy is lost at every step, so little is left at the top to feed many eagles.

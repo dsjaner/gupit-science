@@ -1,0 +1,120 @@
+@ Motion and forces
+M Which is a vector? | Velocity | Speed | Mass | Time
+M A flat line on a distance and time graph means the object is | not moving | moving at a steady speed | speeding up | slowing down
+M With no air, a feather and a hammer dropped together | land together | land hammer first | land feather first | float
+M At the very top of its path, a ball thrown straight up has | zero velocity but still accelerates | zero acceleration | zero velocity and zero acceleration | its highest speed
+M You push a wall with 50 N. The wall pushes you with | 50 N | 0 N | 25 N | 100 N
+M Which ball, thrown from the ground at the same speed with no air, goes farthest? | The one at 45° | The one at 30° | The one at 60° | The one at 80°
+M A car turns a corner at a steady speed. Its acceleration points | toward the center of the turn | forward | away from the center | nowhere, it is zero
+P Change 90 km/h to m/s. | 25 m/s | 90/3.6=25
+P You walk 3 km east and 4 km north. How far are you from the start? | 5 km | Math.hypot(3,4)=5
+P A bus goes from 0 to 15 m/s in 6 s. Find its acceleration. | 2.5 m/s² | 15/6=2.5
+P A stone falls for 2 s from rest. How far does it fall, and how fast is it moving? (g = 9.8 m/s²) | 19.6 m, 19.6 m/s | .5*9.8*4=19.6
+P A ball rolls off a 1.25 m high table at 3 m/s. How far from the table does it land? (g = 10 m/s²) | 1.5 m, after 0.5 s | 3*Math.sqrt(2*1.25/10)=1.5
+P What force gives a 1,200 kg car an acceleration of 2 m/s²? | 2,400 N | 1200*2=2400
+P Find the weight of a 50 kg student on Earth and on the Moon (g = 9.8 and 1.6 m/s²). | 490 N and 80 N | 50*9.8=490
+P A 10 kg box sits on a floor with friction coefficient 0.4. What is the largest friction force that slides against it? (g = 9.8) | 39.2 N | .4*10*9.8=39.2
+P You pull that same box with 60 N, sideways. Find its acceleration. | About 2.1 m/s² | (60-39.2)/10=2.08
+P A 0.2 kg ball moves in a circle of radius 0.5 m at 3 m/s. What force keeps it there? | 3.6 N | .2*9/.5=3.6
+W A bus stops suddenly and everyone leans forward. Did a force push them forward? Explain. | No. Their bodies kept moving because no force had stopped them yet. That is inertia.
+W Draw every force on a book at rest on a tilted board. What happens to each as you tilt it more? | Weight stays the same, the normal force shrinks, and friction grows until it reaches its limit and the book slides.
+@ Energy and momentum
+M You double your speed. Your kinetic energy becomes | 4 times bigger | 2 times bigger | 8 times bigger | the same
+M A pulley or a ramp lets you use less force, but over | more distance | less distance | less time | no distance
+M Watts measure | energy each second | force | total energy | speed
+M In every collision with no outside force, what stays the same? | Total momentum | Total kinetic energy | The speed of each object | The shape of each object
+M Bending your knees when you land helps because it | gives you more time to stop | lowers your mass | removes gravity | raises your momentum
+M To open a heavy door easily, push | far from the hinge | near the hinge | on the hinge | toward the hinge
+M To make a pendulum swing more slowly, make it | longer | heavier | shorter | lighter
+P Find the kinetic energy of a 2 kg ball at 5 m/s. | 25 J | .5*2*25=25
+P How much energy does a 60 kg person gain climbing 3 m of stairs? (g = 9.8) | 1,764 J | 60*9.8*3=1764
+P That person climbs in 4 s. Find their power. | 441 W | 1764/4=441
+P A roller coaster starts from rest 20 m up. How fast is it at the bottom, with no friction? (g = 9.8) | About 19.8 m/s | Math.sqrt(2*9.8*20)=19.8
+P You push a cart with 40 N for 12 m. How much work do you do? | 480 J | 40*12=480
+P Find the momentum of a 0.15 kg ball at 20 m/s. | 3 kg·m/s | .15*20=3
+P A 2 kg cart at 3 m/s hits a still 1 kg cart and they stick. How fast do they move? | 2 m/s | 2*3/3=2
+P How much kinetic energy was lost in that crash? | 3 J, from 9 J to 6 J | 9-.5*3*4=3
+P A 30 kg child sits 2 m from the middle of a seesaw. Where must a 40 kg child sit to balance? | 1.5 m from the middle, on the other side | 30*2/40=1.5
+P Find the period of a 1 m pendulum. (g = 9.8) | About 2.0 s | 2*Math.PI*Math.sqrt(1/9.8)=2.007
+W Follow the energy of your breakfast from the Sun to you climbing the stairs. Name every change. | Light to chemical energy in plants, to chemical energy in you, to movement, then height, with heat at every step.
+W Why do cars have parts that crumple on purpose? | They make the stop last longer, so the force on the people is smaller for the same change in momentum.
+@ Fluids and heat
+M Why does a sharp knife cut better than a dull one? | Same force on a smaller area, so more pressure | It weighs less | It has more friction | It is colder
+M An object floats when it is | less dense than the fluid | lighter than 1 kg | made of wood | hollow
+M Where a fluid moves faster in a level pipe, its pressure is | lower | higher | the same | zero
+M A metal chair feels colder than a wooden one in the same room because metal | carries heat away from you faster | is at a lower temperature | has no heat | makes cold
+M Heat from the Sun reaches Earth by | radiation | conduction | convection | evaporation
+M Heat flows by itself from | hot to cold | cold to hot | big to small | low to high
+M No engine can turn all of its heat into work. This is | the second law of thermodynamics | the first law of thermodynamics | Newton's third law | Pascal's principle
+P A 600 N person stands on shoes with a total area of 0.03 m². Find the pressure. | 20,000 Pa | 600/.03=20000
+P How much pressure does 10 m of fresh water add? (g = 9.8) | 98,000 Pa, about 1 atmosphere | 1000*9.8*10=98000
+P A hydraulic lift has a small piston of 0.01 m² and a large one of 0.5 m². You push with 200 N. What force comes out? | 10,000 N | 200/.01*.5=10000
+P A stone pushes away 0.002 m³ of water. How big is the buoyant force? (g = 9.8) | 19.6 N | 1000*9.8*.002=19.6
+P Water moves at 2 m/s in a pipe. The pipe narrows to one fourth of its area. How fast is it now? | 8 m/s | 2*4=8
+P How much heat warms 0.5 kg of water from 25 °C to 75 °C? (c = 4,186 J/kg·°C) | 104,650 J | .5*4186*50=104650
+P Mix 1 kg of water at 80 °C with 3 kg at 20 °C. What is the final temperature? | 35 °C | (80+60)/4=35
+P An engine takes in 500 J and does 150 J of work. Find its efficiency and the heat it throws away. | 30%, 350 J | 150/500=.3
+P What is the best possible efficiency between 600 K and 300 K? | 50% | 1-300/600=.5
+P Change 37 °C to kelvin. | 310 K | 37+273.15=310.15
+W A steel ship floats but a steel nail sinks. Explain it to a 10-year-old. | The ship is mostly air inside. It pushes away a lot of water, and that water pushes back enough to hold it.
+W Would leaving the refrigerator door open cool your kitchen? | No. It moves heat to the coils at the back and adds the motor's heat, so the room gets warmer.
+@ Waves, sound and light
+M A wave carries | energy | matter | water | air
+M Sound cannot travel through | empty space | water | steel | wood
+M An ambulance drives away from you. Its siren sounds | lower | higher | louder | the same
+M A pencil in a glass of water looks bent because of | refraction | reflection | diffraction | absorption
+M Which has the most energy per photon? | X-rays | Radio waves | Red light | Microwaves
+M A green leaf looks green because it | reflects green light | absorbs green light | makes green light | bends green light
+M Two waves meet and cancel. This is | destructive interference | refraction | resonance | polarization
+P A wave has frequency 5 Hz and wavelength 0.4 m. Find its speed. | 2 m/s | 5*.4=2
+P You hear thunder 6 s after the lightning. How far away was it? (sound: 340 m/s) | 2,040 m, about 2 km | 340*6=2040
+P A wave has a period of 0.02 s. Find its frequency. | 50 Hz | 1/.02=50
+P A string 0.6 m long is fixed at both ends. What is the wavelength of its lowest note? | 1.2 m | 2*.6=1.2
+P Light goes from air into glass with n = 1.5. How fast is it in the glass? | 2 × 10⁸ m/s | 3e8/1.5=2e8
+P Light hits water (n = 1.33) at 45°. Find the angle inside. | About 32° | Math.asin(Math.sin(Math.PI/4)/1.33)*180/Math.PI=32.1
+P An object is 30 cm from a converging lens with f = 10 cm. Where is the image? | 15 cm behind the lens | 1/(1/10-1/30)=15
+P Is that image upright or upside down, and how big is it? | Upside down, half the size | 15/30=.5
+P A radio station sends at 90 MHz. Find its wavelength. | About 3.3 m | 3e8/90e6=3.33
+P An echo returns from a cliff in 1.5 s. How far is the cliff? (340 m/s) | 255 m | 340*1.5/2=255
+W Why can you hear someone around a corner but not see them? | Sound waves are about as long as the doorway, so they bend around it. Light waves are far too short.
+W Design a room where nobody outside can hear the band. What would you put on the walls, and why? | Heavy walls to block sound, soft layers to absorb it, an air gap, and no small holes.
+@ Electricity and magnetism
+M Two objects with the same kind of charge | push each other away | pull together | do nothing | cancel out
+M You double the distance between two charges. The force becomes | one fourth | one half | double | four times
+M One bulb burns out and the others stay lit. They are connected in | parallel | series | a loop | nothing
+M Resistance goes up when a wire is | longer | thicker | shorter | colder
+M You cut a bar magnet in half. You get | two smaller magnets | one north and one south piece | two pieces with no magnetism | nothing
+M A magnet sitting still inside a coil makes | no current | a steady current | a growing current | a spark
+M A capacitor stores | charge and energy | current | resistance | magnetism
+P A 12 V battery is connected to a 6 Ω resistor. Find the current. | 2 A | 12/6=2
+P Find the power used in that resistor. | 24 W | 12*2=24
+P Find the total resistance of 4 Ω and 12 Ω in series, then in parallel. | 16 Ω and 3 Ω | 1/(1/4+1/12)=3
+P A 1,000 W iron runs for 30 minutes a day. How many kWh in 30 days? | 15 kWh | 1*.5*30=15
+P At 12 per kWh, what does that cost? | 180 | 15*12=180
+P Two charges of 2 μC and 3 μC are 0.3 m apart. Find the force. (k = 9 × 10⁹) | 0.6 N | 9e9*2e-6*3e-6/.09=.6
+P A 100 μF capacitor is charged to 9 V. How much charge does it hold? | 900 μC | 100*9=900
+P How much energy is in it? | About 0.004 J | .5*100e-6*81=.00405
+P A wire 0.5 m long carries 4 A across a 0.2 T field. Find the force. | 0.4 N | .2*4*.5=.4
+P The magnetic flux through a 50-turn coil changes by 0.02 Wb in 0.1 s. Find the voltage. | 10 V | 50*.02/.1=10
+W Why can a bird sit on one power line safely, but a person on the ground must never touch one? | Both of the bird's feet are at nearly the same voltage. A person gives the current a path to the ground.
+W Draw a circuit for a room with two lights and one switch each. Which kind of circuit is it, and why? | Parallel. Each light gets the full voltage and works alone.
+@ Modern physics
+M Light knocks electrons out of a metal only if it has enough | frequency | brightness | speed | time
+M An electron in an atom drops to a lower level. The atom | gives off a photon | takes in a photon | loses a proton | splits
+M After three half-lives, how much is left? | 1/8 | 1/3 | 1/6 | 0
+M The Sun gets its energy from | fusion | fission | burning | gravity alone
+M Which particle leaves in alpha decay? | A helium nucleus | An electron | A neutron | A photon
+M A moving clock, seen by you, runs | slow | fast | the same | backward
+M The speed of light in empty space is | the same for everyone | faster if the lamp moves toward you | slower at night | different for each color
+P Find the energy of a photon of 500 nm light, in eV. (hc = 1,240 eV·nm) | 2.48 eV | 1240/500=2.48
+P A metal needs 2.3 eV. Does 600 nm light free any electrons? | No. It has only 2.07 eV. | 1240/600=2.07
+P Light of 400 nm hits that metal. What is the most energy an electron can have? | 0.8 eV | 1240/400-2.3=.8
+P A hydrogen electron falls from −1.51 eV to −3.40 eV. Find the wavelength. | About 656 nm, red | 1240/(3.4-1.51)=656
+P A sample of 80 g has a half-life of 5 days. How much is left after 20 days? | 5 g | 80/16=5
+P Iodine-131 has a half-life of 8 days. How long until only 1/32 is left? | 40 days | 5*8=40
+P Uranium-238 gives off an alpha particle. What is left? | Thorium-234 | 238-4=234
+P How much energy is in 1 gram of matter? (E = mc²) | 9 × 10¹³ J | .001*9e16=9e13
+P Find the Lorentz factor at 0.6c. | 1.25 | 1/Math.sqrt(1-.36)=1.25
+P A trip at 0.6c takes 10 years on Earth's clocks. How long for the traveler? | 8 years | 10/1.25=8
+W Your phone's map uses satellites with very precise clocks. Why must it correct for relativity? | The satellites' clocks run at a slightly different rate from ours. Without a correction, the position would drift by kilometers in a day.
+W Would you want a nuclear plant in your province? Give two facts for and two against. | Any answer backed by facts, such as low carbon and steady power, against waste, cost, and earthquake risk.

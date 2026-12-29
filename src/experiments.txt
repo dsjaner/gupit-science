@@ -263,3 +263,17 @@ P Look at the ground under a leafy tree. The gaps between leaves make hundreds o
 D Never look at the Sun, not even through the pinhole.
 V tQABWm4tYoI | Making a Pinhole Camera | Midlands Science | 12:32
 K astronomy/the-solar-system
+
+@ toothpick-pi | math | 25 | Find pi by dropping toothpicks
+No circles, no formula. Just toothpicks on the floor, and pi comes out.
+N 30 toothpicks, a big sheet of paper, a ruler and a marker
+- Measure one toothpick. Draw straight lines across the paper, two toothpicks apart.
+- Drop all 30 from knee height. Count how many touch or cross a line.
+- Pick them up and do it nine more times. Now you have 300 drops.
+- Divide the drops by the crossings: 300 ÷ crossings. With about 95 crossings, that is close to 3.14.
+W A toothpick can land at any angle, and every possible angle together makes a circle. That is where pi hides. When the lines are two toothpicks apart, the chance of a crossing is exactly 1 ÷ π, about 32%.
+A Nothing here is round. So where is the circle?
+P Use matchsticks with the heads removed, or cut straws. Any floor with lines works, if the lines are two sticks apart.
+D Pick up every toothpick after, before someone steps on one.
+V sJVivjuMfWA | Pi and Buffon's Matches | Numberphile | about 10 minutes
+K math/averages-and-probability

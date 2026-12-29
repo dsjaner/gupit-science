@@ -1,0 +1,140 @@
+@ Matter and measurement
+M Which is a mixture? | Seawater | Pure water | Oxygen gas | Table salt
+M Which is a chemical change? | An iron gate rusts | Ice melts | Sugar dissolves | Paper is cut
+M Particles are farthest apart in a | gas | liquid | solid | crystal
+M How would you separate sand from water? | Filter it | Use a magnet | Freeze it | Shake it
+M How many significant figures does 0.0450 have? | 3 | 2 | 4 | 5
+M While water boils, its temperature | stays the same | keeps rising | falls | doubles
+M Dry ice goes straight from solid to gas. This is | sublimation | evaporation | condensation | melting
+P A stone has a mass of 54 g and pushes up the water in a cylinder from 30 mL to 50 mL. Find its density. | 2.7 g/mL | 54/20=2.7
+P What is the mass of 250 mL of oil with density 0.92 g/mL? | 230 g | 250*.92=230
+P Change 3.5 km to centimeters. | 350,000 cm | 3.5*100000=350000
+P Write 0.00072 in scientific notation. | 7.2 × 10⁻⁴ | 7.2e-4=.00072
+P Multiply 2.5 cm × 3.42 cm and round correctly. | 8.6 cm² (two significant figures) | 2.5*3.42=8.55
+P How much heat melts 50 g of ice at 0 °C? (334 J/g) | 16,700 J | 50*334=16700
+P How much heat boils away 50 g of water at 100 °C? (2,260 J/g) | 113,000 J | 50*2260=113000
+P Will an egg with mass 60 g and volume 55 mL float in fresh water? | No. Its density is about 1.09 g/mL. | 60/55=1.09
+P The true value is 9.80 and you measured 9.60. Find the percent error. | About 2% | .2/9.8*100=2.04
+P Name a way to separate the parts of: ink, salt water, iron filings and sand. | Chromatography, evaporation or distillation, a magnet
+W A steam burn is worse than a boiling water burn at the same temperature. Why? | Steam gives off a lot of extra heat when it turns to water on your skin.
+W You find a gold-colored ring. How can you test whether it is pure gold without damaging it? | Weigh it, find its volume with water, and compare its density with gold's, 19.3 g/mL.
+@ Atoms and the periodic table
+M The number of protons tells you | which element it is | its mass | its charge | its state
+M Isotopes of an element have different numbers of | neutrons | protons | electrons | shells
+M Which element behaves most like sodium? | Potassium | Neon | Magnesium | Chlorine
+M How many valence electrons does oxygen have? | 6 | 2 | 8 | 16
+M Going left to right across a row, atoms get | smaller | bigger | softer | more metallic
+M Which one pulls hardest on shared electrons? | Fluorine | Sodium | Carbon | Iodine
+M An orbital is | a region where an electron is likely to be | a path like a planet's | a kind of proton | a bond
+P How many protons, neutrons and electrons are in a neutral atom of iron-56? (Fe is 26) | 26, 30, 26 | 56-26=30
+P How many electrons does Ca²⁺ have? (Ca is 20) | 18 | 20-2=18
+P Write the electron configuration of phosphorus (15). | 1s² 2s² 2p⁶ 3s² 3p³ | 2+2+6+2+3=15
+P How many unpaired electrons does nitrogen (7) have? | 3
+P Chlorine is 75.8% Cl-35 (34.97 u) and 24.2% Cl-37 (36.97 u). Find the average mass. | About 35.45 u | .758*34.97+.242*36.97=35.45
+P Put in order from smallest to largest atom: K, Li, Na. | Li, Na, K
+P Which has the higher first ionization energy, Mg or Ca? | Mg. Its outer electrons are closer to the nucleus.
+P Which quantum numbers describe a 3d orbital? Give n and ℓ. | n = 3, ℓ = 2
+P How many electrons fit in the third shell (n = 3)? | 18 | 2*9=18
+P Cobalt-60 has a half-life of 5.3 years. What part is left after 15.9 years? | 1/8 | 15.9/5.3=3
+W Mendeleev left empty boxes in his table. Why was that brave, and what happened next? | He predicted elements nobody had found, with their properties. Gallium and germanium turned up later and matched.
+W An atom's nucleus is tiny, yet you can't put your hand through a table. Why? | The electrons of your hand and the table repel each other, and electrons can't share the same state.
+@ Bonds and compounds
+M Sodium and chlorine form | an ionic bond | a covalent bond | a metallic bond | no bond
+M The formula of magnesium chloride is | MgCl₂ | MgCl | Mg₂Cl | Mg₂Cl₃
+M What is the shape of a methane molecule, CH₄? | Tetrahedral | Flat square | Linear | Bent
+M Water boils much hotter than methane because of | hydrogen bonds | its color | its larger mass | ionic bonds
+M CO₂ has polar bonds but is not polar because | its pulls cancel out | it is a gas | it has no electrons | it is bent
+M Metals conduct electricity because their electrons | move freely | are locked in place | are missing | are heavier
+M Which one is an alcohol? | CH₃CH₂OH | CH₃CH₃ | CH₃COOH | CH₂=CH₂
+P Name Fe₂O₃. | Iron(III) oxide
+P Name N₂O₄. | Dinitrogen tetroxide
+P Write the formula of calcium phosphate. (Ca²⁺ and PO₄³⁻) | Ca₃(PO₄)₂ | 3*2=2*3
+P Write the formula of aluminum sulfate. (Al³⁺ and SO₄²⁻) | Al₂(SO₄)₃ | 2*3=3*2
+P Draw the Lewis structure of CO₂. How many valence electrons do you use? | O=C=O with two lone pairs on each O, 16 electrons | 4+12=16
+P What is the shape of NH₃, and what makes it that way? | Trigonal pyramid. One lone pair pushes the bonds down.
+P Rank by boiling point, low to high: CH₄, H₂O, H₂S. | CH₄, H₂S, H₂O
+P Is the bond in HCl polar? (H is 2.2, Cl is 3.2) | Yes. The difference is 1.0. | 3.2-2.2=1
+P How many hydrogens does a chain alkane with 6 carbons have, and what is it called? | 14, hexane | 2*6+2=14
+P Draw two different molecules with the formula C₄H₁₀. | Butane, a straight chain, and 2-methylpropane, a branched one
+W Why can geckos and insects hold on to smooth surfaces with no glue? Think about attractions between molecules. | Many tiny contacts add up. Weak attractions between molecules become strong when there are billions of them.
+W Salt shatters when you hit it, but a copper wire bends. Explain with bonds. | In salt, a shift puts like charges together and they push apart. In copper, the free electrons keep holding the atoms.
+@ Reactions and the mole
+M 2Na + Cl₂ → 2NaCl is a | combination reaction | decomposition | combustion | double replacement
+M A mole of anything has | 6.022 × 10²³ of it | 100 of it | 22 grams | 1 kilogram
+M In a balanced equation, both sides have the same number of | atoms of each element | molecules | moles of gas | compounds
+M Burning a fuel in plenty of oxygen makes | carbon dioxide and water | carbon and hydrogen | salt and water | only heat
+M The reactant that runs out first is the | limiting reactant | catalyst | product | excess reactant
+M Zinc in copper sulfate gets a copper coat. This is | single replacement | double replacement | combustion | decomposition
+M Which one is balanced? | 2H₂ + O₂ → 2H₂O | H₂ + O₂ → H₂O | H₂ + O₂ → 2H₂O | 2H₂ + 2O₂ → 2H₂O
+P Balance: Fe + O₂ → Fe₂O₃. | 4Fe + 3O₂ → 2Fe₂O₃ | 3*2=2*3
+P Balance: C₃H₈ + O₂ → CO₂ + H₂O. | C₃H₈ + 5O₂ → 3CO₂ + 4H₂O | 5*2=3*2+4
+P Find the molar mass of glucose, C₆H₁₂O₆. (C 12, H 1, O 16) | 180 g/mol | 72+12+96=180
+P How many moles are in 36 g of water? (18 g/mol) | 2 mol | 36/18=2
+P How many molecules is that? | 1.2 × 10²⁴ | 2*6.022e23=1.204e24
+P Find the percent of carbon in CO₂. | 27.3% | 12/44*100=27.3
+P A compound is 40.0% C, 6.7% H and 53.3% O. Find its empirical formula. | CH₂O | 40/12=53.3/16
+P How many grams of water form from 8 g of H₂ with plenty of O₂? | 72 g | 8/2*18=72
+P 10 g of H₂ meets 64 g of O₂. Which runs out, and how much water forms? | O₂ runs out. 72 g of water. | 64/32*2*18=72
+P You should get 25 g but got 20 g. Find the percent yield. | 80% | 20/25*100=80
+W A log weighs 5 kg and its ash weighs 50 g. Where did the rest go? Design a test to prove it. | Into the air as carbon dioxide and water vapor. Burn something small in a closed container and weigh it before and after.
+W Explain limiting reactants using sandwiches. | Any recipe works. The ingredient that runs out decides how many you can make, whatever is left of the others.
+@ Gases and solutions
+M You squeeze a gas to half its volume at the same temperature. Its pressure | doubles | halves | stays the same | becomes zero
+M A sealed can is heated. The pressure inside | goes up | goes down | stays the same | disappears
+M In gas laws, temperature must be in | kelvin | °C | °F | joules
+M Which law explains a balloon that shrinks in the freezer? | Charles's law | Boyle's law | Hess's law | Avogadro's law
+M Molarity is | moles per liter of solution | grams per liter of water | moles per gram | liters per mole
+M Salt on ice makes it | melt at a lower temperature | boil faster | weigh less | harder to melt
+M Which dissolves best in water? | Salt | Oil | Wax | Gasoline
+P A gas has 3 L at 2 atm. It expands to 12 L at the same temperature. Find the pressure. | 0.5 atm | 3*2/12=.5
+P A balloon has 4 L at 300 K. What is its volume at 375 K? | 5 L | 4*375/300=5
+P A tire has 220 kPa at 300 K. Find the pressure at 330 K. | 242 kPa | 220*330/300=242
+P A gas has 2 L at 1 atm and 300 K. Find the volume at 2 atm and 600 K. | 2 L | 2*1*600/300/2=2
+P How many liters does 0.5 mol of gas take up at 1 atm and 273 K? (R = 0.0821) | About 11.2 L | .5*.0821*273=11.2
+P Air is 21% oxygen. What is the pressure of the oxygen at 1 atm? | 0.21 atm | .21*1=.21
+P Find the molarity of 11.7 g of NaCl in 500 mL. (58.5 g/mol) | 0.4 M | 11.7/58.5/.5=.4
+P How much 6 M acid do you need to make 300 mL of 1 M? | 50 mL | 300/6=50
+P What is the boiling point of water with 1 mol of sugar in 1 kg? (Kb = 0.512) | 100.51 °C | 100+.512=100.512
+P Which moves faster at the same temperature, H₂ or O₂, and by how much? | H₂, 4 times | Math.sqrt(32/2)=4
+W Why do your ears pop when a van climbs a mountain road? | The air outside has less pressure. The air trapped in your ear pushes out until it escapes.
+W Warm soda goes flat faster than cold soda. Give the reason, and a tip for the store owner. | Gases dissolve less in warm liquid. Keep it cold and closed.
+@ Energy, speed and equilibrium
+M A reaction feels cold to the touch. It is | endothermic | exothermic | finished | a catalyst
+M A catalyst makes a reaction faster by | lowering the activation energy | adding heat | making more product | raising the pressure
+M At equilibrium, | both reactions go at the same speed | everything stops | all reactants are gone | there are equal amounts of everything
+M You add more reactant to a system at equilibrium. It shifts | toward products | toward reactants | nowhere | to a new K
+M Powder reacts faster than a lump because it has more | surface | mass | energy | moles
+M ΔG is negative. The reaction | can happen by itself | can never happen | is always fast | is at equilibrium
+M Which has the most entropy? | Steam | Ice | Water | Snow
+P Bonds broken take 900 kJ. Bonds formed release 1,200 kJ. Find ΔH. | −300 kJ, exothermic | 900-1200=-300
+P 200 g of water warms by 10 °C. How much heat did it take in? (4.18 J/g·°C) | 8,360 J | 200*4.18*10=8360
+P ΔH = −890 kJ for burning 1 mol of CH₄. How much heat comes from 32 g? (16 g/mol) | 1,780 kJ | 32/16*890=1780
+P A → B has ΔH = 50 kJ and B → C has ΔH = −120 kJ. Find ΔH for A → C. | −70 kJ | 50-120=-70
+P Write K for N₂ + 3H₂ ⇌ 2NH₃. | [NH₃]² ÷ ([N₂][H₂]³)
+P For that reaction, what does more pressure do? | It makes more NH₃, because that side has fewer moles of gas. | 1+3=4
+P K = 100 for a reaction. Does it favor reactants or products? | Products
+P ΔH = −100 kJ and ΔS = −200 J/K. Find ΔG at 300 K. | −40 kJ | -100+300*.2=-40
+P Above what temperature does that reaction stop being spontaneous? | 500 K | 100/.2=500
+P A reaction doubles its speed for every 10 °C. How much faster is it at 50 °C than at 20 °C? | 8 times | 2**3=8
+W Food lasts for days in the refrigerator and months in the freezer. Explain using rates. | Cold slows the reactions and the germs that spoil food. Fewer collisions have enough energy.
+W Paper has everything it needs to burn. Why is this page not on fire? | It needs activation energy first. A match gives it a push over the hill.
+@ Acids, bases and electrochemistry
+M A solution with pH 3 is | an acid | a base | neutral | a salt
+M pH 4 compared with pH 6 has | 100 times more H⁺ | 2 times more H⁺ | 20 times more H⁺ | less H⁺
+M Which one is a base? | Soap | Vinegar | Lemon juice | Cola
+M Losing electrons is | oxidation | reduction | neutralization | hydration
+M A buffer | resists changes in pH | is always pH 7 | is a strong acid | makes water boil
+M In a battery, electrons leave from the | anode | cathode | salt bridge | wire
+M An acid and a base make | salt and water | only water | a metal | oxygen
+P Find the pH when [H⁺] = 1 × 10⁻⁵ M. | 5 | -Math.log10(1e-5)=5
+P Find the pH of 0.01 M NaOH. | 12 | 14-2=12
+P Find [H⁺] in a solution with pH 8. | 1 × 10⁻⁸ M | 10**-8=1e-8
+P 25 mL of HCl is neutralized by 20 mL of 0.1 M NaOH. Find the molarity of the HCl. | 0.08 M | 20*.1/25=.08
+P Name the conjugate base of H₂CO₃ and the conjugate acid of NH₃. | HCO₃⁻ and NH₄⁺
+P A buffer has equal amounts of acetic acid and acetate. pKa = 4.76. What is its pH? | 4.76 | 4.76+Math.log10(1)=4.76
+P Find the oxidation number of Mn in KMnO₄. | +7 | 8-1=7
+P In Zn + Cu²⁺ → Zn²⁺ + Cu, what is oxidized and what is reduced? | Zn is oxidized, Cu²⁺ is reduced
+P Find the voltage of a zinc and copper cell. (Zn −0.76 V, Cu +0.34 V) | 1.10 V | .34+.76=1.1
+P How many electrons balance Al → Al³⁺ and Ag⁺ → Ag? How many Ag form for each Al? | 3 electrons, 3 Ag | 3*1=3
+W A bee sting is slightly acidic and people say to put toothpaste on it. How would you test if that idea works? | Compare it with something that is not a base, on many people, without telling them which is which. The venom goes under the skin, so it may do little.
+W Why do boats carry blocks of zinc on their steel hulls? | Zinc gives up electrons more easily, so it corrodes first and the steel is spared.

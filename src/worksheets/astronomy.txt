@@ -1,0 +1,40 @@
+@ Earth, Moon and planets
+M We see phases of the Moon because | we see different parts of its sunlit half | Earth's shadow covers it | it makes its own light | clouds cover it
+M A solar eclipse happens at | new moon | full moon | first quarter | any time
+M The highest tides come | at new and full moon | at the quarters | only in summer | at noon
+M Which planet is the biggest? | Jupiter | Saturn | Earth | Neptune
+M Planets move fastest when they are | closest to the Sun | farthest from the Sun | in summer | in shadow
+M We always see the same side of the Moon because it | turns once for each trip around Earth | does not turn | is flat | is too far
+M The asteroid belt is between | Mars and Jupiter | Earth and Mars | Jupiter and Saturn | the Sun and Mercury
+P Light takes how long to reach Earth from the Sun? (150 million km, 300,000 km/s) | 500 s, about 8.3 minutes | 150000000/300000=500
+P Jupiter is 5.2 AU from the Sun. Find its year. (T² = a³) | About 11.9 years | Math.sqrt(5.2**3)=11.86
+P A comet has a period of 27 years. Find its average distance. | 9 AU | (27*27)**(1/3)=9
+P You weigh 600 N on Earth. What do you weigh on the Moon, where gravity is one sixth? | 100 N | 600/6=100
+P What is your mass on the Moon if it is 50 kg here? | 50 kg, the same
+P Earth is a 12 cm ball. How big is the Moon on that scale? (Earth 12,700 km, Moon 3,470 km) | About 3.3 cm | 12*3470/12700=3.28
+P On that scale, how far away is the Moon? (384,000 km) | About 3.6 m | 384000/12700*12/100=3.63
+P The Moon was full on June 3. About when is the next new moon? | About June 18, two weeks later | 3+14.8=17.8
+P It is noon in Manila (UTC+8). What time is it in London in winter (UTC+0)? | 4 a.m. | 12-8=4
+P Why don't we have an eclipse every month? | The Moon's path is tilted about 5°, so it usually passes above or below the line
+W Your friend says the Moon landing was the only way to know what the Moon is made of. What else could tell us? | Light it reflects, meteorites from the Moon, spacecraft, and robots that brought samples back.
+W Would you send people to Mars, or robots? Give your best argument, then the best argument against you. | Any answer with cost, risk, speed of work and what we want to learn.
+@ Stars, galaxies and the universe
+M The hottest stars look | blue | red | yellow | orange
+M The Sun shines because of | fusion of hydrogen | burning gas like a fire | fission of uranium | reflected light
+M The Sun will end as a | white dwarf | black hole | neutron star | supernova
+M Our galaxy is a | spiral with a bar | perfect ball | ring | cloud with no shape
+M Light from faraway galaxies is redshifted because | space is expanding | they are red | they are hot | of dust in our air
+M A light-year measures | distance | time | speed | brightness
+M A transit is when | a planet passes in front of its star | a star explodes | two galaxies meet | a comet lands
+P A star has a parallax of 0.1 arcsecond. How far is it? | 10 parsecs, about 32.6 light-years | 1/.1*3.26=32.6
+P A star is 3 times as far as its twin. How bright does it look compared with the twin? | 1/9 as bright | 1/3**2=1/9
+P A star's light peaks at 290 nm. Find its temperature. (2.9 × 10⁶ nm·K) | 10,000 K | 2.9e6/290=10000
+P How many kilometers are in a light-year? (300,000 km/s, 3.15 × 10⁷ s in a year) | About 9.5 × 10¹² km | 300000*3.15e7=9.45e12
+P A galaxy moves away at 7,000 km/s. How far is it? (70 km/s per Mpc) | 100 Mpc | 7000/70=100
+P From 1/70, estimate the age of the universe. (1/H = 978 ÷ 70 billion years) | About 14 billion years | 978/70=13.97
+P A planet blocks 1% of its star's light. How wide is it, compared with the star? | One tenth | Math.sqrt(.01)=.1
+P A telescope mirror is 10 times wider than another. How much more light does it catch? | 100 times | 10**2=100
+P Andromeda is 2.5 million light-years away. When did the light you see tonight leave? | 2.5 million years ago
+P Put in order, small to large: galaxy, planet, universe, star, solar system. | Planet, star, solar system, galaxy, universe
+W "We are made of star stuff." Is that poetry or science? | Both. Carbon, oxygen and iron in your body were made in stars that lived before the Sun.
+W We have found thousands of planets around other stars. What would convince you that one has life? | Several clues together, such as gases that shouldn't last without life, water, and other explanations ruled out by different teams.

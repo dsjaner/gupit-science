@@ -52,3 +52,8 @@ const set=o=>{box.classList.toggle("full",o);document.documentElement.classList.
 b.onclick=()=>{const o=!box.classList.contains("full");set(o);if(o)box.requestFullscreen?.().catch(()=>{});else if(document.fullscreenElement)document.exitFullscreen()};
 document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&box.classList.contains("full"))set(false);else dispatchEvent(new Event("resize"))});
 document.addEventListener("keydown",e=>{if(e.key=="Escape"&&box.classList.contains("full"))set(false)})}
+{const t=document.querySelector(".slide");if(t){const n=t.children.length,at=()=>Math.round(t.scrollLeft/(t.clientWidth+20)),say=document.querySelector("#sln");
+const go=i=>{busy=Date.now()+1200;t.scrollTo({left:((i+n)%n)*(t.clientWidth+20)})};let i=0,to,busy=0;
+const show=()=>{say.textContent=t.children[i].dataset.n+", "+(i+1)+" of "+n};
+document.querySelector("#nx").onclick=()=>{i=(i+1)%n;go(i);show()};document.querySelector("#pv").onclick=()=>{i=(i-1+n)%n;go(i);show()};
+t.addEventListener("scroll",()=>{clearTimeout(to);to=setTimeout(()=>{if(Date.now()>busy&&i!=at()){i=at();show()}},160)});addEventListener("resize",()=>{t.style.scrollBehavior="auto";go(i);t.style.scrollBehavior=""});show()}}

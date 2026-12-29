@@ -1,0 +1,9 @@
+{const $=s=>document.querySelector(s),M=["January","February","March","April","May","June","July","August","September","October","November","December"],L=[31,28,31,30,31,30,31,31,30,31,30,31];
+let who=new Map,n=0,hit=null;
+const date=d=>{let m=0;while(d>=L[m])d-=L[m++];return M[m]+" "+(d+1)},odds=n=>{let p=1;for(let i=0;i<n;i++)p*=(365-i)/365;return 1-p},pct=p=>p>.9995?"more than 99.9%":(p*100).toFixed(p<.1||p>.99?1:0)+"%";
+const draw=()=>{let h="",d=0;L.forEach((len,m)=>{h+=`<text x="0" y="${m*27+22}" font-size="13" font-weight="600" fill="#10154a">${M[m].slice(0,3)}</text>`;for(let i=0;i<len;i++,d++){const c=(who.get(d)||[]).length,x=44+i*14,y=m*27+17;h+=c>1?`<circle cx="${x}" cy="${y}" r="11" fill="#d8ff3e" stroke="#10154a" stroke-width="2.5"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="14" font-weight="700" fill="#10154a">${c}</text>`:`<circle cx="${x}" cy="${y}" r="5" fill="${c?"#1730c8":"#fff"}" stroke="#10154a" stroke-width="1"/>`}});$("#v").innerHTML=h;
+$("#say").textContent=!n?"Empty. How many people do you think it takes before two share a birthday?":hit?`Twins! Person ${hit[0]} and person ${hit[1]} were both born on ${hit[2]}. It took ${hit[1]} people.${n>hit[1]?` There are ${n} here now.`:""}`:`${n} ${n==1?"person":"people"}, no twins yet. In a room this size, the chance of a match is ${pct(odds(n))}.`};
+const add=k=>{while(k--&&n<365){n++;const d=Math.floor(Math.random()*365),a=who.get(d)||[];a.push(n);who.set(d,a);if(a.length==2&&!hit)hit=[a[0],n,date(d)]}draw()};
+$("#one").onclick=()=>add(1);$("#ten").onclick=()=>add(10);$("#zero").onclick=()=>{who=new Map;n=0;hit=null;draw()};
+$("#k").onclick=()=>{let w=0;for(let r=0;r<1000;r++){const s=new Set;for(let i=0;i<23;i++)s.add(Math.floor(Math.random()*365));w+=s.size<23}$("#many").textContent=`${w} of the 1,000 rooms had birthday twins. The math says about 507. Press again, it changes a little every time.`};
+draw()}
