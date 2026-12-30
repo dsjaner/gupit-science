@@ -763,3 +763,34 @@ Q Find Earth's escape speed at the surface. | 11.2 km/s
 Q How long is that transfer? | Half of T = 2π√(a³/GM), or about 5.3 hours
 Q A comet has a = 100 AU. How long is its year? | 1,000 years
 S u1 13-4-satellite-orbits-and-energy ; u1 13-5-keplers-laws-of-planetary-motion ; s 3-6-gravity-with-more-than-two-bodies
+
+@ ocean-circulation-ekman-and-geostrophic-flow | oceanography | College physical oceanography | Ocean circulation: Ekman, geostrophy and the Kuroshio
+The sea has hills. Water goes around them instead of down.
+& Wind pushes the surface, but Earth's spin turns the push sideways. Water piles up in the middle of each ocean, and the big currents are what happens when that pile tries to flow downhill and gets turned again.
+## From wind to current
+| Step | What balances | Result
+| Ekman layer, about the top 100 m | Wind stress and Coriolis | Net flow 90° from the wind: right in the north, left in the south
+| Pile in the middle of the gyre | Ekman flows that meet | A low, wide hill of water
+| Geostrophic flow | Pressure and Coriolis | Water circles the hill, clockwise in the north
+The Coriolis parameter is f = 2Ω sin φ, with Ω = 7.29 × 10⁻⁵ per second. It is zero at the equator, so this balance fails there.
+## Ekman transport
+For each meter along the wind, the sideways flow is τ ÷ (ρf). A steady stress of 0.1 N/m² at 18.75° N moves about 2.1 m² each second. Over 1,000 km of ocean, that is about 2 million m³ each second, or 2 <b>sverdrups</b> (Sv).
+## Sverdrup balance
+Where Ekman flows meet, they push the water below down and squash it. A squashed column has to move toward the equator, where f is smaller: βV = f w_E, with β the change of f with latitude and V the flow added up over depth.
+## Why the west side is fast
+Something has to bring all that water back. Wind keeps adding spin of one sign, and only a narrow current along the western side has friction with the opposite sign to remove it. This is true in both hemispheres.
+| | Kuroshio, west | California Current, east
+| Speed | About 15 times faster | Slow
+| Width | 20 times narrower | Wide
+| Depth | 5 times deeper | Shallow
+## Where the Kuroshio begins
+It starts beside Luzon. Instruments kept at 18.75° N from June 2012 to June 2013 measured about 16 Sv on average, give or take 4. Under it, the Luzon Undercurrent carries about 2.7 Sv the other way.
+= v = (g ÷ f) × (Δη ÷ Δx) | Surface geostrophic speed from the slope of the sea. η is the height of the surface. Satellites measure it.
+? The sea surface rises 0.5 m across 100 km at 18.75° N. How fast is the current?
+- f = 2 × 7.29 × 10⁻⁵ × sin 18.75° = 4.69 × 10⁻⁵ per second.
+- Slope: 0.5 ÷ 100,000 = 5 × 10⁻⁶.
+- v = 9.81 × 5 × 10⁻⁶ ÷ 4.69 × 10⁻⁵ = 1.05 m/s, along the slope, not down it.
+Q A current is 100 km wide, 400 m deep and moves at 0.4 m/s. What is its transport? | 16 Sv, the same as the Kuroshio beside Luzon
+Q The same slope sits at 40° N instead. Is the current faster or slower? | Slower, about 0.52 m/s, because f is bigger
+Q Wind blows south along the coast of California. Which way does the Ekman flow go, and what comes up? | To the right, which is offshore. Cold, rich water rises to replace it.
+S w https://rwu.pressbooks.pub/webboceanography/chapter/9-3-the-ekman-spiral-and-geostrophic-flow/ Introduction to Oceanography, Webb: Ekman spiral and geostrophic flow ; w https://rwu.pressbooks.pub/webboceanography/chapter/9-4-western-intensification/ Introduction to Oceanography, Webb: Western intensification ; w https://sam.ucsd.edu/ltalley/sio210/dynamics_sverdrup/index.html Scripps, SIO 210: Sverdrup balance and western boundary currents ; w https://tos.org/oceanography/article/the-kuroshio-and-luzon-undercurrent-east-of-luzon-island Oceanography magazine: The Kuroshio east of Luzon

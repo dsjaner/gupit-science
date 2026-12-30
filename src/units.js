@@ -32,7 +32,7 @@ geology:[["Rocks and the land","minerals-and-how-to-identify-them rocks-and-mine
 ["Inside Earth","plate-tectonics plate-boundaries-and-the-philippine-archipelago earthquakes-and-faults seismic-waves-and-the-interior-of-earth volcanoes geologic-time-and-fossils","geophysics-isostasy-and-seismic-waves geochemistry-isochron-dating"],
 ["Weather and climate","atmosphere-winds-and-clouds typhoons-weather-and-climate el-nino-and-la-nina climate-change-causes-and-evidence natural-hazards-and-disaster-readiness","marine-geology-and-sediments differential-equations"]],
 oceanography:[["Seawater","why-the-sea-is-salty-salinity-and-density ocean-zones-light-and-pressure ocean-acidification-and-the-carbon-cycle","marine-geology-and-sediments"],
-["Currents, waves and tides","ocean-currents-waves-tides-and-coasts deep-ocean-circulation-and-upwelling","marine-geology-and-sediments differential-equations"],
+["Currents, waves and tides","ocean-currents-waves-tides-and-coasts deep-ocean-circulation-and-upwelling","ocean-circulation-ekman-and-geostrophic-flow marine-geology-and-sediments differential-equations"],
 ["Seafloor and sea level","how-scientists-map-the-seafloor-with-sonar sea-level-rise-how-it-is-measured","marine-geology-and-sediments geophysics-isostasy-and-seismic-waves"],
 ["Life in the sea","plankton-and-the-ocean-food-web coral-reefs-mangroves-and-seagrass","marine-geology-and-sediments"]],
 astronomy:[["Earth, Moon and planets","day-night-and-seasons moon-phases-eclipses-and-tides the-solar-system origin-of-the-solar-system gravity-and-orbits satellites-and-space-technology habitable-planets-and-the-search-for-life","orbital-mechanics"],

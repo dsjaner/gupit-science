@@ -1,0 +1,12 @@
+{const $=s=>document.querySelector(s),v=$("#v"),r=$("#r"),calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+let q=11;const rnd=()=>(q=q*16807%2147483647)/2147483647,S=Array.from({length:160},()=>({a:(rnd()-.5)*1.5,h:.35+.65*rnd(),p:rnd(),r:2+rnd()*2.6}));
+const word=t=>t<15?"A clean cut. A few drops get out, and your eyes barely notice.":t<45?"The skin bends before it breaks. That's pressure building up, and more juice comes out.":t<80?"Now you're squashing the onion more than cutting it. Here come the tears.":"Up to 40 times more drops than with the sharpest blade. Somebody hand this cook a tissue.";
+const draw=ms=>{const t=+r.value,n=Math.round(4*Math.pow(40,t/100)),b=t/100,w=2+b*9;
+let h='<path d="M0 330H480V380H0Z" fill="#1730c8"/><path d="M90 330C90 236 150 206 240 200C330 206 390 236 390 330Z" fill="#fff" stroke="#10154a" stroke-width="4"/>';
+for(const k of [.8,.6,.4,.2])h+=`<path d="M${240-150*k} 330C${240-150*k} ${330-94*k} ${240-90*k} ${330-124*k} 240 ${330-130*k}C${240+90*k} ${330-124*k} ${240+150*k} ${330-94*k} ${240+150*k} 330Z" fill="${k==.2?"#d8ff3e":"none"}" stroke="#1730c8" stroke-width="3"/>`;
+h+=`<path d="M${240-w} ${206+b*10}L232 96H248L${240+w} ${206+b*10}Q240 ${212+b*10} ${240-w} ${206+b*10}Z" fill="#10154a" stroke="#fff" stroke-width="3"/><rect x="228" y="34" width="24" height="66" rx="6" fill="#d8ff3e" stroke="#10154a" stroke-width="3"/>`;
+const red=t>=45;h+=`<g transform="translate(400 62)"><path d="M-62 0Q0 -52 62 0Q0 52 -62 0Z" fill="#fff" stroke="#10154a" stroke-width="4"/><circle r="21" fill="#1730c8"/><circle r="9" fill="#10154a"/>${red?'<path d="M-30 30Q-16 52 -30 62Q-44 52 -30 30Z" fill="#8f9cf0" stroke="#10154a" stroke-width="2.5"/>':""}${t>=80?'<path d="M22 34Q36 58 22 70Q8 58 22 34Z" fill="#8f9cf0" stroke="#10154a" stroke-width="2.5"/>':""}</g>`;
+for(let i=0;i<n;i++){const s=S[i],u=calm?s.p:(s.p+ms/1700)%1,H=175*s.h,y=208-H*4*u*(1-u)*.98,x=240+(s.a<0?-10:10)+s.a*190*u;h+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${s.r.toFixed(1)}" fill="#8f9cf0" stroke="#10154a" stroke-width="1.2"/>`}
+v.innerHTML=h;if(!calm)requestAnimationFrame(draw)};
+const set=()=>{$("#say").textContent=word(+r.value);document.querySelectorAll("[data-v]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v==r.value));if(calm)draw(0)};
+r.oninput=set;document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{r.value=b.dataset.v;set()});set();requestAnimationFrame(draw)}
