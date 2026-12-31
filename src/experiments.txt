@@ -292,3 +292,17 @@ P No food color? Use coffee for one color. A clear food container or a cut plast
 D Use warm water, not hot. Wipe up spills.
 V aB-gBvX-524 | Ocean Currents Activity | Ocean First Institute | 3:41
 K oceanography/deep-ocean-circulation-and-upwelling
+@ catch-a-ruler | anatomy | 15 | Catch a ruler, time your nerves
+You see it fall. By the time your fingers close, it's already gone. How far tells you how fast you are.
+N One 30 cm ruler for each pair, and paper to write on
+- One holds the ruler at the top. The other keeps thumb and finger open at the zero mark, without touching.
+- Drop it without warning. Write down the number where it was caught.
+- Do it five times each and take the average.
+- Turn centimeters into time: 10 cm is 0.14 s, 15 cm is 0.17 s, 20 cm is 0.20 s and 30 cm is 0.25 s.
+- Now close your eyes, and have your partner say "now" while dropping it. Were you faster?
+W Light hits your eye, the signal goes to the back of your brain, then to the part that plans movement, down the spinal cord and out to your fingers. The ruler falls the whole time. From d = ½gt², the time is √(2d ÷ 9.81), with d in meters.
+A A jeepney runs at 60 km/h and the driver needs 0.25 s just to react. How far does it go before the brakes even start?
+P No ruler? Mark a strip of cardboard every centimeter. For a real investigation, test before and after recess, or the hand you don't write with.
+D Use a plastic or wooden ruler, not a metal one, and keep faces away from it.
+V kwXr8odzDvY | Reaction Time: The Ruler Drop Test Experiment | Kids Fun Science | 2:19
+K anatomy/nervous-system

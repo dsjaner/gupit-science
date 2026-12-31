@@ -1,0 +1,16 @@
+{const $=s=>document.querySelector(s),v=$("#v"),r=$("#r"),calm=matchMedia("(prefers-reduced-motion:reduce)").matches;let t0=0,done=true,ac,on=true,raf;
+const C=["#d8ff3e","#fff","#8f9cf0"],px=()=>+r.value/3000*330+60,F=[70,96],km=m=>m<1000?m+" meters":(m/1000)+(m==1000?" kilometer":" kilometers");
+const boom=d=>{if(!on)return;ac=ac||new (window.AudioContext||window.webkitAudioContext)();const n=ac.sampleRate*1.2,b=ac.createBuffer(1,n,ac.sampleRate),a=b.getChannelData(0);let y=0;for(let i=0;i<n;i++){y+=((Math.random()*2-1)-y)*.06;a[i]=y*Math.exp(-i/n*6)*3}const s=ac.createBufferSource(),g=ac.createGain();s.buffer=b;g.gain.value=Math.max(.12,.6-d/6000);s.connect(g).connect(ac.destination);s.start()};
+const draw=()=>{const d=+r.value,T=d/343,t=t0?(performance.now()-t0)/1000:-1,x=px(),gy=300,D=Math.hypot(x-F[0],gy-22-F[1]);
+let h='<rect width="480" height="360" fill="#10154a"/>';
+if(t>=0){const g=calm?1:Math.min(1,t/.5),f=Math.max(.25,1-t/3);for(let i=0;i<20;i++){const a=i/20*6.283,l=(i%2?58:40)*g;h+=`<path d="M${F[0]+12*Math.cos(a)*g} ${F[1]+12*Math.sin(a)*g}L${F[0]+l*Math.cos(a)} ${F[1]+l*Math.sin(a)}" stroke="${C[i%3]}" stroke-width="6" stroke-linecap="round" opacity="${f.toFixed(2)}"/>`}
+if(t<T)h+=`<circle cx="${F[0]}" cy="${F[1]}" r="${(D*t/T).toFixed(1)}" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="9 8"/>`}else h+=`<path d="M${F[0]} 300V${F[1]+20}" stroke="#d5dcff" stroke-width="3" stroke-dasharray="3 10"/>`;
+h+=`<path d="M0 360V300H480V360Z" fill="#1730c8"/><path d="M0 300H480" stroke="#fff" stroke-width="5"/><path d="M62 300L64 276H76L78 300Z" fill="#fff"/>`;
+const heard=t>=T;h+=`<g fill="#d8ff3e" stroke="#10154a" stroke-width="2"><circle cx="${x}" cy="258" r="11"/><path d="M${x-11} 300L${x-9} 272H${x+9}L${x+11} 300Z"/></g>${heard&&t<T+1.6?`<text x="${Math.min(x,420)}" y="232" text-anchor="middle" fill="#fff" font-size="30" font-weight="700" font-family="Libre Franklin,sans-serif">Boom!</text>`:""}<text x="240" y="340" text-anchor="middle" fill="#fff" font-size="22" font-weight="700" font-family="Libre Franklin,sans-serif">${(t<0?0:Math.min(t,T)).toFixed(1)} s</text>`;
+v.innerHTML=h;
+if(t0&&heard&&!done){done=true;boom(d);$("#say").textContent=T<.5?`Only ${T.toFixed(1)} seconds late. This close, it feels like one thing. It's also too close, so step back.`:`${T.toFixed(1)} seconds late, because you're ${km(d)} away. The party moved on, and the sound had to walk.`}
+if(t0&&t<T+1.7)raf=requestAnimationFrame(draw)};
+const set=()=>{cancelAnimationFrame(raf);t0=0;done=true;$("#say").textContent=`You're ${km(+r.value)} away. Guess how late the boom will be, then light it.`;document.querySelectorAll("[data-v]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v==r.value));draw()};
+$("#go").onclick=()=>{cancelAnimationFrame(raf);if(on){ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}t0=performance.now();done=false;$("#say").textContent="There's the flash. Now wait for it.";draw()};
+$("#mu").onclick=e=>{on=!on;e.target.textContent=on?"Sound on":"Sound off";e.target.setAttribute("aria-pressed",on)};
+r.oninput=set;document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{r.value=b.dataset.v;set()});set()}
