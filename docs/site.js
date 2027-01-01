@@ -36,14 +36,14 @@ $("#cp").onclick=()=>print();
 }
 if(document.querySelector("#fq")){
 // Search box on the students page. Runs in the visitor's browser and sends nothing anywhere.
-const $=s=>document.querySelector(s),src=$("#fq").dataset.src,base=src.split("find.json")[0],low=s=>s.toLowerCase();let I=[],asked;
+const $=s=>document.querySelector(s),src=$("#fq").dataset.src,base=src.split("find.json")[0],low=s=>s.toLowerCase();let I=[],asked;const first=$("#fs").textContent;
 const load=()=>asked||(asked=fetch(src).then(r=>r.json()).then(d=>{I=d;run()}).catch(()=>{asked=0;$("#fs").textContent="The search did not load. Check your connection and try again."}));
 const skip=new Set("the and are was were what why how who when where which does did can could would should for from with that this its our you your about into have has had not but there they them than then is it in on of to do we if an be as at or by me my so tell explain".split(" "));
 const has=(t,w)=>(" "+low(t).replace(/[^\p{L}\p{N}]+/gu," ")).includes(" "+w);
 const run=()=>{const q=$("#fq").value.trim(),ws=[...new Set(low(q).split(/[^\p{L}\p{N}]+/u).filter(w=>w.length>1&&!skip.has(w)).map(w=>w.length>4?w.replace(/(ies|es|s|y)$/,""):w))];
 const r=ws.length?I.map(x=>{let n=0,p=0;for(const w of ws){const v=has(x[1],w)?6:has(x[3],w)?3:has(x[4],w)?1:0;n+=v>0;p+=v}return {x,n,p}}).filter(o=>o.n>=Math.ceil(ws.length/2)&&o.n>0).sort((a,b)=>b.n-a.n||b.p-a.p).slice(0,8):[];
 $("#fr").replaceChildren(...r.map(({x})=>{const li=document.createElement("li"),h=document.createElement("h3"),a=document.createElement("a"),s=document.createElement("small"),p=document.createElement("p");a.href=base+x[0]+"/";a.textContent=x[1];h.append(a);s.textContent=x[2];p.textContent=x[3];li.append(h,s,p);return li}));
-$("#fs").textContent=q&&!I.length?"Searching...":!q?"Search every lesson, college topic, experiment and article on this site.":r.length&&r[0].n<ws.length?"Nothing on exactly that yet, but these come close."+($("#ask")?" You can also ask us below.":""):r.length?(r.length==1?"1 page":r.length+" pages")+" to read":ws.length?"We don't have that one yet."+($("#ask")?" Ask us below, and it might become our next story.":""):"Type a topic, like gravity or atoms."};
+$("#fs").textContent=q&&!I.length?"Searching...":!q?first:r.length&&r[0].n<ws.length?"Nothing on exactly that yet, but these come close."+($("#ask")?" You can also ask us below.":""):r.length?(r.length==1?"1 page":r.length+" pages")+" to read":ws.length?"We don't have that one yet."+($("#ask")?" Ask us below, and it might become our next story.":""):"Type a topic, like gravity or atoms."};
 $("#fq").onfocus=load;$("#fq").oninput=()=>{load();run()}}
 
 // Full screen for the simulators: fills the window, and the whole screen where the browser allows it (not on iPhone)
@@ -68,5 +68,6 @@ const end=(h,links,more,from)=>{const d=el("div","nd end"),u=el("ul");d.setAttri
 const m=el("p");more.forEach(([a,t])=>{const k=el("a","btn k",t);k.href=R+a;m.append(k)});d.append(m);return add(d,from)};
 const subj=(list,name,done)=>from=>ask("Which subject?",D.s.filter(s=>list.some(l=>l[2]==s[0])).map(s=>[s[1],f=>done(s,list.filter(l=>l[2]==s[0]),f)]),from);
 const high=(lv,say)=>subj(D.l.filter(l=>l[3].includes(lv)),say,(s,a,f)=>end(`${s[1]} for ${say}`,a,[["worksheets/"+D.w[s[0]],"Download the worksheets"],["experiments/#"+s[0],"Try an experiment"]],f));
-const basics=subj(D.l,"",(s,a,f)=>end(s[1]+", from the start",a,[["deeper/#"+s[0],"Then go deeper"]],f)),college=subj(D.c,"",(s,a,f)=>end(s[2],a,[[s[0]+"/","Review the basics"]],f));
-ask("Are you in college?",[["Yes",f=>ask("Do you want to review the basics first?",[["Yes, start easy",basics],["No, college level",college]],f)],["Not yet",f=>ask("What grade are you in?",[...["7","8","9","10"].map(g=>["Grade "+g,high(g,"Grade "+g)]),["Senior high",high("s","senior high")]],f)],["Done with school, just curious",f=>end("Then start with a story",D.y,[["episodes/","All the stories"],["simulations/","Play with a simulation"]],f)]])}).catch(()=>{})}
+const basics=subj(D.l,"",(s,a,f)=>end(s[1]+", from the start",a,D.c.length?[["deeper/#"+s[0],"Then go deeper"]]:[["worksheets/"+D.w[s[0]],"Download the worksheets"]],f)),college=subj(D.c,"",(s,a,f)=>end(s[2],a,[[s[0]+"/","Review the basics"]],f));
+const grade=[...["7","8","9","10"].map(g=>["Grade "+g,high(g,"Grade "+g)]),["Senior high",high("s","senior high")]],done=["Done with school, just curious",f=>end("Then start with a story",D.y,[["episodes/","All the stories"],["simulations/","Play with a simulation"]],f)];
+if(D.c.length)ask("Are you in college?",[["Yes",f=>ask("Do you want to review the basics first?",[["Yes, start easy",basics],["No, college level",college]],f)],["Not yet",f=>ask("What grade are you in?",grade,f)],done]);else ask("What grade are you in?",[...grade,["In college, or just reviewing",basics],done])}).catch(()=>{})}

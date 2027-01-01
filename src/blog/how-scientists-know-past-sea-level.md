@@ -45,7 +45,7 @@ The boat goes up and down with the tide. The seafloor doesn’t. The tide is dra
 
 After we correct the tides, we generate the bathymetry data by mapping. We plot all the points, and the computer fills in the gaps between our lines. For the deeper areas, we used a more detailed map from NAMRIA, the country’s mapping agency. This is the part where a list of numbers becomes a place, with flat areas, slopes and cliffs that nobody can see from the boat.
 
-**The science: bathymetry.** Bathymetry is a map of the shape of the seafloor, like a map of hills and valleys on land, only underwater. [Learn about the ocean floor](https://gupitscience.com/deeper/marine-geology-and-sediments/)
+**The science: bathymetry.** Bathymetry is a map of the shape of the seafloor, like a map of hills and valleys on land, only underwater. [Learn about the ocean floor](https://gupitscience.com/oceanography/how-scientists-map-the-seafloor-with-sonar/)
 
 ## What the map showed
 

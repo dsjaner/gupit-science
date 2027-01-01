@@ -12,3 +12,6 @@ Artwork, text and video: all rights reserved. The fonts keep their own open lice
 - Worksheet problems: `src/worksheets/<subject>.txt` (format explained in `src/sheets.js`). After a change to a unit, a lesson's practice questions or a problem, run `PLAYWRIGHT=<folder> node src/pdf.js`, then `node src/build.mjs`. Needs pypdf.
 - Big stories: add an entry in `src/stories.js`, the text in `src/stories/<id>.html` and the moving part in `src/stories/<id>.js`. `PAIRS` in the same file is the slider on the front page.
 - The Simulations page and menu come from `SIML` in `src/build.mjs`.
+
+## College pages on or off
+`COLLEGE_ON` in `src/config.json`. With `false`, the college pages are offline: they leave the menu, lessons, search box and sitemap, and each old address shows a short note with the basics. Their text stays in `src/deeper/college.txt`. Set it to `true` and rebuild to bring them all back.
