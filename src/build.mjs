@@ -2,7 +2,7 @@
 import fs from "node:fs"; import path from "node:path";
 const D=path.dirname(new URL(import.meta.url).pathname), OUT=path.join(D,"../docs");
 const rd=f=>fs.readFileSync(path.join(D,f),"utf8");
-const {SITE,EMAIL,PACK,FACEBOOK,YOUTUBE,CLASS_VIDEO,REQUEST_FORM,SHIRT_FORM,FOUNDER=[],ADSENSE="",ASK_FORM="",COLLEGE_ON=true,RESEARCH_TAB=["Paper Cuts","Big research, cut to size."]}=JSON.parse(rd("config.json"));   // public address of the site, contact email or "", classroom pack link or ""
+const {SITE,EMAIL,PACK,FACEBOOK,YOUTUBE,CLASS_VIDEO,REQUEST_FORM,SHIRT_FORM,FOUNDER=[],ADSENSE="",ASK_FORM="",COLLEGE_ON=true,RESEARCH_TAB=["Science in Chunks","Big research, cut to size."]}=JSON.parse(rd("config.json"));   // public address of the site, contact email or "", classroom pack link or ""
 // A price in US dollars that money.js turns into the visitor's currency, and the note that explains it
 const usd=n=>`<span data-usd="${n}">US$${n}</span>`,FX='<p class="fx" hidden></p>';
 const {TOPICS,EPISODES}=new Function(rd("episodes.js")+";return {TOPICS,EPISODES}")();
