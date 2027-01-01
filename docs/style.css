@@ -97,10 +97,10 @@ body,.band,.scale,.top .strip,.top .lead{background:#fff!important;color:#000!im
 .ask-tool{max-width:760px}.ask-tool h2{margin:0 0 12px}.ask-tool .fine{font-size:15px;margin:14px 0 0}@media print{#request{display:none}}
 /* shirts page */
 .pre{background:var(--yel);color:var(--black);padding:clamp(20px,3vw,32px);display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}.pre>div{flex:1 1 380px}.pre h2{margin:0 0 8px}.pre p{margin:0;max-width:56ch}.pre .btn{background:var(--black)}
-.shirts{list-style:none;margin:32px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:32px 24px}.shirts li{flex:0 1 calc((100% - 48px)/3)}.shirts img{width:100%;background:#d5dcff}.shirts h3{margin-top:12px}.shirts p{margin:2px 0 0}.shirts h3 a{color:inherit}
+.shirts{list-style:none;margin:32px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:32px 24px}.shirts li{flex:0 1 calc((100% - 72px)/4)}.shirts img{width:100%;background:#d5dcff}.shirts h3{margin-top:12px}.shirts p{margin:2px 0 0}.shirts h3 a{color:inherit}
 .zoom{display:block;position:relative;cursor:zoom-in}.zoom img{display:block;height:auto}.zoom span{position:absolute;right:10px;bottom:10px;background:var(--black);color:#fff;font-size:15px;font-weight:600;line-height:1;padding:10px 12px}
 #zoom{border:0;padding:0;margin:auto;width:min(94vw,86vh,760px);max-width:none;max-height:none;background:none;overflow:visible;cursor:zoom-out}#zoom::backdrop{background:rgba(10,13,50,.88)}#zoom img{display:block;width:100%;height:auto}#zoom button{display:block;margin:0 0 10px auto;min-height:44px;padding:0 20px;border:0;background:var(--yel);color:#10154a;font:600 17px "Libre Franklin",sans-serif;cursor:pointer}
-@media(max-width:600px){.shirts li{flex-basis:100%}}@media print{.zoom span{display:none}}
+@media(max-width:960px){.shirts li{flex-basis:calc((100% - 24px)/2)}}@media(max-width:600px){.shirts li{flex-basis:100%}}@media print{.zoom span{display:none}}
 .know .fx,.fx{font-size:15px;margin-top:12px}
 /* motor and generator */
 .mg [hidden]{display:none!important}.mg .tools{margin:0 0 14px}.mg .tools button{min-height:50px;padding:0 24px;font-size:18px}
