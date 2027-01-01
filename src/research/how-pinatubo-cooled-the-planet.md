@@ -10,13 +10,22 @@ In June 1991, Mount Pinatubo in the Philippines exploded. Over the next year and
 
 Here is the whole thing in one line. A volcano put a thin haze around the Earth, the haze blocked some sunlight, and the cooler air lost some of its water vapor, which cooled it even more.
 
+![A huge gray and white column of ash rising above Mount Pinatubo, with flat fields in front](pinatubo-photo-eruption.webp)
+Pinatubo on June 12, 1991, three days before the biggest eruption, seen from Clark Air Base. Photo: [Dave Harlow, US Geological Survey](https://www.usgs.gov/media/images/june-12-1991-eruption-column-mount-pinatubo-taken-th).
+
 ## Ten weeks of warning
 
 Pinatubo had been quiet for about 500 years ([Newhall et al 1996](https://pubs.usgs.gov/pinatubo/newhall/)). Then on April 2, 1991, steam started bursting out of it. Scientists from PHIVOLCS, the country’s volcano agency, and the US Geological Survey had about ten weeks to work out what it would do ([Wolfe and Hoblitt 1996](https://pubs.usgs.gov/pinatubo/wolfe/index.html)). They read the earthquakes, the swelling of the ground and the gas coming out, and they told people to leave. About 200,000 people left the lowlands around the volcano ([USGS 2016](https://www.usgs.gov/news/remembering-mount-pinatubo-25-years-ago-mitigating-crisis)).
 
 The biggest eruption came on June 15, and the ash went up about 35 kilometers ([Self et al 1996](https://pubs.usgs.gov/pinatubo/self/index.html)). On the same day, Typhoon Yunya passed about 75 kilometers away. Its rain soaked the ash, and wet ash is heavy, so roofs collapsed ([Oswalt et al 1996](https://pubs.usgs.gov/pinatubo/oswalt/)). More than 840 people died, many of them under those roofs ([USGS 2016](https://www.usgs.gov/news/remembering-mount-pinatubo-25-years-ago-mitigating-crisis)). The warning saved at least 5,000 lives ([USGS 1997](https://pubs.usgs.gov/fs/old.1997/fs113-97/fs113-97.pdf)).
 
+![A passenger jet tipped back on its tail, its nose in the air, on a runway covered in ash](pinatubo-photo-wet-ash.webp)
+Wet ash is this heavy. It pushed a DC-10 airplane down onto its tail at Cubi Point. Photo: [R. L. Rieger, US Navy, June 17, 1991](https://www.usgs.gov/media/images/world-airways-dc10-airplane-sitting-its-tail-because-weight-wet-volcanic-ash-mount).
+
 **The science: volcanoes give signs.** Rising magma cracks rock, pushes the ground up and lets out gas. Each of those can be measured before anything explodes ([USGS, volcano monitoring](https://www.usgs.gov/programs/VHP/comprehensive-monitoring-provides-timely-warnings-volcano-reawakening)). [Learn about volcanoes](https://gupitscience.com/geology/volcanoes/)
+
+![Two seismographs on a desk, their pens drawing lines on paper drums, under a map on the wall](pinatubo-photo-seismographs.webp)
+Seismographs at Clark Air Base on June 18, 1991. When the ground shakes, the lines on the paper jump. Photo: [US Geological Survey](https://www.usgs.gov/media/images/mount-pinatubo-monitoring-observatory-site-clark-air-base).
 
 ## The ash fell. The gas stayed.
 
@@ -28,6 +37,9 @@ You might think the ash cooled the planet, because the ash is what we see in the
 The gas picks up oxygen and water, so it ends up heavier. Image made by Claude (AI).
 
 The drops were about 0.3 to 0.5 micrometers wide after several months ([Self et al 1996](https://pubs.usgs.gov/pinatubo/self/index.html)). That’s more than a hundred times thinner than a hair. Things that small fall very slowly. And most of them were 20 to 25 kilometers up, in the stratosphere, above the clouds ([McCormick and Veiga 1992](https://doi.org/10.1029/91gl02790)). Rain washes the lower air clean, but there is almost no rain up there. So more than three years later, the haze was still not back to normal ([Self et al 1996](https://pubs.usgs.gov/pinatubo/self/index.html)).
+
+![The edge of the Earth at sunset from space, with thin dark bands in the blue air above the clouds and red arrows pointing at the layers](pinatubo-photo-haze.webp)
+The haze itself, seen from the Space Shuttle on August 8, 1991. The dark bands high above the clouds are Pinatubo’s layers ([NASA](https://science.nasa.gov/earth/earth-observatory/astronauts-photograph-mount-pinatubo/)). Photo and arrows: courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center, [STS043-22-23](https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=STS043&roll=22&frame=23), cropped.
 
 **The science: layers of air.** Weather happens in the lowest layer, the troposphere. The stratosphere sits on top of it, and it is dry and calm ([UCAR, layers of the atmosphere](https://scied.ucar.edu/learning-zone/atmosphere/layers-earths-atmosphere)), so what gets in takes a long time to get out. [Learn about the atmosphere](https://gupitscience.com/geology/atmosphere-winds-and-clouds/)
 
