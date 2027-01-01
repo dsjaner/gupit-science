@@ -207,3 +207,6 @@ nav .links a.merch{background:var(--yel);color:var(--black);font-weight:700;padd
 .sl2 .steps{margin:0;font-size:17px}.sld .slide .sl2{min-height:380px}
 #stories h2+p,#write h2+p{margin-top:16px}
 .post figure{margin:30px 0}.post figure img{margin:0;width:100%;height:auto;display:block}.post figcaption{font-size:16px;line-height:1.5;color:var(--soft);margin-top:10px}.post .scr{margin:22px 0}@media(max-width:620px){.post figure a{display:block;margin:0 -16px}}
+
+/* research articles, cut into chunks */
+.cuts{display:grid;gap:20px}.cut{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4vw;align-items:center;background:var(--yel);color:var(--black);padding:clamp(22px,4vw,52px);text-decoration:none}.cut:nth-child(3n+2){background:var(--sky)}.cut h2,.cut h3{font-size:clamp(28px,3.6vw,48px);margin:0 0 14px;max-width:22ch}.cut p{font-size:18px;max-width:56ch}.cut .btn{background:var(--black);color:#fff}.cut img{width:clamp(130px,20vw,260px);filter:drop-shadow(0 8px 9px rgba(0,0,0,.3))}.cut:hover h2,.cut:hover h3{text-decoration:underline}@media(max-width:700px){.cut{grid-template-columns:minmax(0,1fr)}.cut img{order:-1;width:120px}}
