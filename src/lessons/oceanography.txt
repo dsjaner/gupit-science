@@ -128,6 +128,42 @@ T Give teams tide tables and moon dates for one month and have them find the pat
 T Build a beach in a tray, make waves with a ruler, and test a seawall against sticks that stand for mangroves.
 M Seasons and distance from the Sun do not cause tides. The Moon does most of the work.
 S u https://oceanservice.noaa.gov/education/tutorial_currents/welcome.html NOAA: Ocean currents ; u https://oceanservice.noaa.gov/education/tutorial_tides/welcome.html NOAA: Tides and water levels ; u https://oceanservice.noaa.gov/facts/ripcurrent.html NOAA: What is a rip current?
+@ tsunamis-causes-speed-and-warning-signs | 8,10,11 | Earth and Space Science 3, Earth and Space Science 4 | Tsunamis: causes, speed and warning signs
+In the middle of the ocean, a tsunami can pass under your boat and you might not even notice.
+& A <b>tsunami</b> is a series of waves made when something suddenly moves a lot of water. About 80% come from earthquakes, mostly big, shallow ones that lift or drop the seafloor.
+& Landslides and volcanoes can make one too. The wind can't, because it pushes only the top of the sea. In a tsunami, the water moves all the way to the bottom.
+## Out at sea and near the shore
+| | Deep ocean | Near the shore
+| Speed | Over 800 km/h, like a jet | 30 to 50 km/h, like a car
+| Height | Rarely more than 1 m | Most under 3 m, a few over 30 m
+| Distance between waves | Can be hundreds of kilometers | Much shorter
+The front of the wave reaches shallow water first and slows down. The back is still fast and catches up, so the water piles up.
+## Near or far
+| | Local | Distant
+| Where it starts | Within about 100 km | Across the ocean, such as Chile, Alaska or Japan
+| Time before it arrives | As little as 2 to 5 minutes | 1 to 24 hours
+| Your warning | The shaking itself | Official alerts
+## Shake, drop, roar
+| Sign | What you notice | What to do
+| Shake | A strong or long earthquake near the coast | Protect yourself, then go to high ground once the shaking stops
+| Drop | The sea suddenly pulls back or rises | Go now. Don't pick up the fish
+| Roar | A loud, strange sound from the sea | Go now
+Any one of these is enough. With a local tsunami, there may be no time for a text message.
+## The wave at midnight
+Just after midnight on August 17, 1976, an earthquake shook the Moro Gulf in the southern Philippines. Waves up to 9 meters high hit the coast while people were asleep. Counts of the dead and missing run from about 4,000 to 8,000. It is still the deadliest tsunami in Philippine history.
+= wave speed = √(g × depth) | Use g = 9.8 m/s² and depth in meters. Multiply m/s by 3.6 to get km/h. It works when the wave is much longer than the water is deep.
+? How fast does a tsunami move where the sea is 4,000 m deep, and where it is 10 m deep?
+- 4,000 m: √(9.8 × 4,000) = √39,200 ≈ 198 m/s, or about 713 km/h.
+- 10 m: √(9.8 × 10) = √98 ≈ 9.9 m/s, or about 36 km/h.
+- It slows down a lot, but 36 km/h is still faster than most people can run.
+Q Why does a tsunami grow taller near the shore? | The front slows down in shallow water and the back catches up, so the water piles up.
+Q A trench is 60 km from a town and the sea between them is about 1,000 m deep. About how long until the first wave? | About 10 minutes. √(9.8 × 1,000) ≈ 99 m/s, and 60,000 ÷ 99 ≈ 606 s.
+Q The first wave came and went, and it was small. Is it safe to go back? | No. Later waves can be bigger, and they can come 5 minutes to 2 hours apart. Wait until officials say it is safe.
+L Does deep water make a faster wave? | A long tray or baking pan, a ruler, water, food color and a phone that films | Measure the inside length of the tray. Pour in water 1 cm deep. ; Lift one end about 1 cm, put it down gently and watch the wave go back and forth. ; Time four trips across and compute the speed. ; Repeat with water 4 cm deep. ; Compare with √(9.8 × depth), with depth in meters. | Depth (cm), Distance (m), Time (s), Speed (m/s) | The formula gives about 0.31 m/s at 1 cm and 0.63 m/s at 4 cm. Four times deeper is twice as fast. Your numbers may be a little off because the tray rubs on the water. | Mop up spills so nobody slips.
+T Draw a map of your town's coast. Mark high ground, then walk or measure the way there and compare your time with 5 minutes.
+T Give teams a depth profile from a trench to the shore. They compute the speed at each depth and add up the travel time.
+M A tsunami is not a tidal wave. Tides come from the Moon and the Sun. It also doesn't always look like a tall curling wave. Often it is the sea rising fast and not stopping.
+S u https://www.noaa.gov/jetstream/tsunamis/tsunami-propagation NOAA: How tsunamis travel ; u https://www.noaa.gov/explainers/science-behind-tsunamis NOAA: The science behind tsunamis ; u https://www.weather.gov/safety/tsunami-about US National Weather Service: About tsunamis ; u https://www.phivolcs.dost.gov.ph/tsunami/ PHIVOLCS: Tsunami ; u https://mb.com.ph/2026/08/17/moro-gulf-tsunami-50-years-later-what-phivolcs-says-we-should-know Manila Bulletin: The Moro Gulf tsunami, 50 years later
 @ deep-ocean-circulation-and-upwelling | 11 | Earth and Space Science 2, Earth and Space Science 4 | The ocean conveyor belt: deep currents and upwelling
 Some of the water off your coast last touched the air about a thousand years ago.
 & Wind pushes the top of the sea. Deeper down, water moves because of <b>density</b>. Cold, salty water sinks near the poles and creeps along the bottom of the whole ocean.
