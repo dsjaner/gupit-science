@@ -306,3 +306,17 @@ P No ruler? Mark a strip of cardboard every centimeter. For a real investigation
 D Use a plastic or wooden ruler, not a metal one, and keep faces away from it.
 V kwXr8odzDvY | Reaction Time: The Ruler Drop Test Experiment | Kids Fun Science | 2:19
 K anatomy/nervous-system
+@ bean-in-a-maze | biology | 30 | The bean that finds its way out
+Lock a seedling in a dark box with one hole and walls in the way. Come back in two weeks. It didn't need eyes.
+N A shoebox with a lid, cardboard, tape, scissors, a small cup of soil with a drain hole, water, and climbing beans such as sitaw or pole beans
+- Soak three beans overnight. Plant them 2 cm deep and keep the soil damp until one sprouts.
+- Stand the box on its short side. Cut a hole about 3 cm wide at the top. Tape in two cardboard walls, one from the left and one from the right, each with a gap at its end.
+- Put the cup at the bottom, close the lid and cover any other gap that lets light in. Leave the box in a bright place, with the hole facing the light.
+- Have the class draw the path they think it will take.
+- Every two or three days, open it for a minute, water it, take a photo and close it again. Give it two to three weeks.
+W The stem senses blue light. A hormone called auxin collects on the shaded side, and the cells there grow longer, so the stem bends toward the light. This is phototropism. The plant keeps doing it at every wall until it gets out.
+A If there were two holes, one big and one small, which one would it choose?
+P No shoebox? Any carton with a lid works, even a milk box for a mongo seedling. Put a second cup in an open, bright spot and compare the color and height of the two.
+D The teacher or an adult cuts the hole. Wash hands after handling soil.
+V IBRhDCb7dnM | Sprouts bending toward the light (phototropism time-lapse) | Brad Bryan | a time-lapse
+K biology/plant-reproduction-flowers-and-seeds
